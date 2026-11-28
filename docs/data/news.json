@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T12:41:45+00:00",
+ "generated_at": "2026-11-28T20:44:14+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,78 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "外国人材雇用の基礎知識を学ぶ 白河でセミナー 個別相談会も",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CLW5memFUYXJSRnZDRUp5S0VlbmZrVnhFYzJCc2RHWks3dWs4dmwwUVlhSzVsaXVvRXEyeFAxWXdJazZOTWFaNEJ6VQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-11-29 05:21",
+   "published_iso": "2026-11-28T20:21:00+00:00"
+  },
+  {
+   "title": "総会ファイル ◆東白川地区外国人雇用者連絡協議会",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1FdURMUmVSNDRYQmpzR1RWbS1YRm5LNUR6Q2Z3eU5CTVFOSENjbWd4ajFBalhTenVhQmJ2dEdHZGJFbzV5X29TX284Zw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-11-29 05:18",
+   "published_iso": "2026-11-28T20:18:00+00:00"
+  },
+  {
+   "title": "名古屋市中心部のとあるビル、在留資格不正取得の温床か？ 経営実態ない中国系の会社が複数入居",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5VdFVDU3M5bkl3QzZodXJ2R1p5bnIxbkNmci1PUDN6Nl9xV2hsV3ZIQWF6M3hwSmd4VjE0QlNYRGRXZ2F2MEdsdW5RRGZ4b2RVRnl4Nw?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-11-29 05:10",
+   "published_iso": "2026-11-28T20:10:00+00:00"
+  },
+  {
+   "title": "「何をしているか分からない外国人ばかり」 名古屋市中心部のとあるビル、入居者はこの10年で様変わり",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tdERpbGZPOHNkTFI3TXptQmF6ckI0TGY3akUxdGFFUjQ1UktIR1lYRjJacTV5WGtmN3JTb09EMEdXMHJ1ZmdOZUVGQzRtUUdfT25KTg?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-11-29 05:10",
+   "published_iso": "2026-11-28T20:10:00+00:00"
+  },
+  {
+   "title": "（２０２６年熊本地震）外国人被災者、支援どうつなぐ 相談会、給水所分からず 車なく買い物苦労",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83RWZobUFHdHNGZzB1QS1FSm5KRE12TU5SNHV0M3NkSUZsVlF0SVpVS3FUSnBjdGxGMU1ueUluSmQ2ZWljYUc2RkdTZ2RmWmFXbm5OZG5MLWJvbjFM?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-11-29 05:00",
+   "published_iso": "2026-11-28T20:00:00+00:00"
+  },
+  {
+   "title": "山梨：伝統文化を外国人観光客に、大月駅前でイベント：地域ニュース",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83M3NXOGkyYjVlaExZX05lWGdKbm5XYXFCeWlIbnJYaGEwQ09QT1VIQ24yQmttNWEwTnFhLS1zdF9pMlJHanhmdTFXRlp2RVNSWVZvTWR2SnNCTGRydlY0MjkwMFg0dVdyT3FGREFhWjBmY0FpQlE?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-11-29 05:00",
+   "published_iso": "2026-11-28T20:00:00+00:00"
+  },
+  {
+   "title": "スペイン総選挙、29日投開票 住宅・移民争点、サンチェス政権に逆風",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lc0RUYmtpQWVwTjJ6eVNPZVFwbFZCQVJhTEJjQ2praEVPekE1c1lnejV0eC15N2tYdjIxdHkwWnRYMTR0UHV1SlIwM01RR0Fwd2xOaU9vTW1ibDV5cTJKQ0VjSmh1S2MwLTV1MQ?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-11-29 05:00",
+   "published_iso": "2026-11-28T20:00:00+00:00"
+  },
+  {
+   "title": "兵庫：ユダヤ難民命つないだ神戸、８６年前一宮神社で写真…米在住の孫初来日 同じ場所立ち「圧倒」：地域ニュース",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QR3p2U1UtSnI3LTdvR2tlbUZyTDJRckR6TFVBTUFmVGxsQ0hrZXlZWUEwMnE5eEhyU3g2eGpzZk9fMXFyVUJhX0FJNjRmWmtVejBmUFE2eHFHMXh1X280SEI0MXhkdTI4aW1xcjBrZTk?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-11-29 05:00",
+   "published_iso": "2026-11-28T20:00:00+00:00"
+  },
+  {
+   "title": "スペイン総選挙 中道右派と極右優勢 移民頼みの成長、岐路 住宅難が主要争点",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOU0dfWHFSb2l4LWhlWkpOZVVqN2FZblBKOS1pUzdKXzF6cVpUU3ZidThHX3NoQURDRjVyMV80NjVpM0hmX1laRV9SaWtXZGpUeEhrb082bTVBUzVrbk1VLWJrSkFscVR5?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-11-29 02:00",
+   "published_iso": "2026-11-28T17:00:58+00:00"
+  },
   {
    "title": "20か国の外国人が射水市で交流パーティー 歌や楽器演奏などで互いの文化に触れる",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE56aXBKdHpGQ3R5dXFhR2xtV2NEWWVJTjNSZHZYcTIxdW5YcVVpWVRReUU2bG5rOW9pUi1HNFRfQ0xfR1FKOUdYTGFtandYQQ?oc=5",
@@ -56,28 +128,12 @@
    "published_iso": "2026-11-28T02:00:00+00:00"
   },
   {
-   "title": "ヤマト、特定技能で初の外国人運転手 ベトナム人3人が業務開始",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TktFUXhabjVERGVhVENHQWRnTXBpWXlHVlVMQjdZTkxQU2JIQTFmQ0FHX3hLd1Z2WEpmYmRmVlFVSDV1RDI3cHlpVTdVVk83cTlpLWJYMlgtWXRZQzRqaUpwQ05fdUdW?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-11-28 08:36",
-   "published_iso": "2026-11-27T23:36:12+00:00"
-  },
-  {
    "title": "ガザの漁師、極寒の国境…「難民」を一人ひとりの人生から描く映画祭 [東京都]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fRWttdHVBaTE4Mm9vbVh4V1N4SEZ6dzZ3ZGNibGlRZ1Z0aldKVExfQXI5bmFBN3NHdFlLVjZmYXU3bmdBUnRWbHNWRkYzWjJ3b0hybzAtUl8xSGlqT09pM2paYnpKQWs?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
    "published": "2026-11-28 08:00",
    "published_iso": "2026-11-27T23:00:00+00:00"
-  },
-  {
-   "title": "深夜に「外国人がドア開けようと…」 民家侵入疑いで46歳米軍属の男を逮捕 沖縄署",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yYnZ2ZDBZRVF0LVczVkNvX0VmZG11OTFqWjFVbzItaGwyVUctRFdmWk9IUGtWbm1oNDktQWQtc3dybGpqMUJOQmJvNA?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-11-28 07:52",
-   "published_iso": "2026-11-27T22:52:00+00:00"
   },
   {
    "title": "〈どうする？激甚豪雨〉（下） 外国人支援 命守る情報を伝える工夫",
@@ -96,28 +152,20 @@
    "published_iso": "2026-11-27T21:00:00+00:00"
   },
   {
+   "title": "定住後押し、資格取得を企業支援 特定技能外国人「介護福祉士」目指し奮闘",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QYWRXdEI1LTdzekNXTzBXcEZFVGNOamlLTUZkTlFWX1ViZnd3OXVOV1MwZWpqZm1QQlBmcHVXR1VHdDdmZkQxT2l1aw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-11-28 05:05",
+   "published_iso": "2026-11-27T20:05:00+00:00"
+  },
+  {
    "title": "介護の貴重な担い手 外国人材…施設側、定着へ暮らしも支援",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ta2l3cDNnc1ZpSnp1OURFWW5PMDZ6WWsyNVhNcTN0QmJTWTVyblpPZ2w1OE1aYzhNODNMQ1c1VjJCSW5BWC16Q3AxdXhLRHpNeUdpd1AyVFYxLV92S2RsUg?oc=5",
    "source": "読売新聞",
    "source_domain": "yomiuri.co.jp",
    "published": "2026-11-28 05:00",
    "published_iso": "2026-11-27T20:00:00+00:00"
-  },
-  {
-   "title": "外国人材受け入れの注意点は 浦河 建設関係者ら20人学ぶ",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBmWVQtT1lLUFptZ3BSTVJOZ0NzQk1weFd0NVowTlBRLWZPZEo4c3VfbnhBMkstUm1vX3g1MTk0NDBhSlVhT01KaVQ0SEFGd1h6WDFlOVRXTWRKUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-11-28 04:00",
-   "published_iso": "2026-11-27T19:00:00+00:00"
-  },
-  {
-   "title": "移民と社会：介護人材、獲得競争激化 円安、ベトナム人欧州へ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBzdjFKSW1hNXhTcl9oWmFrWkM3endBVGs0TzFWNTVNMDZHQVYtVW1rbHg3VFktOUZjZzlWanQwdHQ2dWM0UGNTZnF4Z0JiV3Zfd2FRNDdwTmhBRUY0LUZYY2lzeG5zZkdj?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-11-28 02:00",
-   "published_iso": "2026-11-27T17:00:46+00:00"
   },
   {
    "title": "約6600人が行方不明？技能実習生はなぜ消える",
@@ -192,14 +240,6 @@
    "published_iso": "2026-11-27T07:05:05+00:00"
   },
   {
-   "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBXNVV3bE12NjJBM2lIWUxuT05yT2Nha3plNzk2OGdvZ0lwSDlCaWE2bkoyTmgzZzNBX28yV0w1WW5qcjFWTUs2cG1weFM0cURCOFJONGNfQlpadnJ5ekVucVpXXzdwTlpOcHFv?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-11-27 14:46",
-   "published_iso": "2026-11-27T05:46:00+00:00"
-  },
-  {
    "title": "外国人差別への反対署名28万件超え、統一地方選に向け人権団体が選管などに対策を求めます",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TWxKUHkyLUt1a0tYZHFkLXE0YVVZZGRqSHR4dFY2Wng2RnVmNFJGMHJCTkJlb2JESGJWd0NDaEZxZllmeGhFNDI2RGZBcmtOZHE1ajh4ZXlZLXZXTnVZeWgxWEFfOEU?oc=5",
    "source": "やさしい朝日新聞",
@@ -270,14 +310,6 @@
    "source_domain": "47news.jp",
    "published": "2026-11-27 07:38",
    "published_iso": "2026-11-26T22:38:44+00:00"
-  },
-  {
-   "title": "「最低賃金で雇う意識はなくして」 外国人労働者257万人 「選ばれる職場」の条件とは？",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OM0ZURnB4alFwM2ZHVEpNd29TU3Fqell3LU16a0FjR2ZjYlZtVnhQM3dUTjZiWHpxak9CTzRGOEgxQlluVmt4eVFWZ1NDTnV5VkhjZUln?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-11-27 06:00",
-   "published_iso": "2026-11-26T21:00:00+00:00"
   },
   {
    "title": "難民支援に子ども服9003着 名張市の英心高桔梗が丘校生、1カ月で集める",
@@ -352,6 +384,14 @@
    "published_iso": "2026-11-26T10:25:00+00:00"
   },
   {
+   "title": "地域共生社会とは 宮城・南三陸社協がフォーラム開催",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NRlE2MmVhUHhDSmM1Z3FqcHkzaEpuU1MxTHFrV0FLdmtRNnh0SkhYUFBZVnhRVXJaOE1wWlVTcFZsZTc4RHptcUl4M0pTd2dWTWhPdVVrZjNmSFU?oc=5",
+   "source": "河北新報オンライン",
+   "source_domain": "kahoku.news",
+   "published": "2026-11-26 19:00",
+   "published_iso": "2026-11-26T10:00:55+00:00"
+  },
+  {
    "title": "「高額医療」目的で入国の外国人 国保利用を防止へ 厚労省が対応案",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWX2U5V3pQVVdndXlaM2l4RnNrMEpTenZPOTVqc0FZV3hiVmNxZzc1UzNzLU01UklxbThJdVNGd08tV1duUDdWSU1xVUJFR2trT1ZCMDR3NnVfcU01NVJ4anVnZm9jT00?oc=5",
    "source": "朝日新聞",
@@ -366,46 +406,6 @@
    "source_domain": "sankei.com",
    "published": "2026-11-26 18:30",
    "published_iso": "2026-11-26T09:30:09+00:00"
-  },
-  {
-   "title": "高額治療目的の入国対策強化 外国人、保険適用せず全額負担も―厚労省",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9sZkkzcXY0bkdVVEhKa1dhUWpKc2RaZmRrU012b3BsbjExYThGVUhxTk1sMnVsZC1COUx1TTdYQUV5dHlCT25TTlFnT3ZYVVM3UDExbVVERWVLRjl6ZjFWdE93WQ?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-11-26 16:41",
-   "published_iso": "2026-11-26T07:41:00+00:00"
-  },
-  {
-   "title": "外国人労働者も地震で職失う 勤務時間や給料減少 転職や帰国選ぶ人も＜2026年熊本地震＞",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5BS3hWOFFIYzRwNjlfa0Fta3FpUzlfeWpWUHdtUEE0NGNwc0VIUkZCS2ZDaE9sRV82Z0xQWEVpeEtDdlZrcUNfSVpKSQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-11-26 15:51",
-   "published_iso": "2026-11-26T06:51:18+00:00"
-  },
-  {
-   "title": "沖縄移民125年の記録 撮影の成果を報告",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzaFg1UFRmdk9fWWlwVWZqckIyNnBUV2VmVWZfbGlQa3hZSVRBWDFpdjI5di1kSWZnemFEcXVGRlg3NzRHTjd4MHljamJKQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-11-26 11:40",
-   "published_iso": "2026-11-26T02:40:00+00:00"
-  },
-  {
-   "title": "高額な保険診療目的の外国人、在留資格取り消し可能に 厚労省",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0teWtmaFpMMERDZ3p5Q1BFeHI4SUNzNmFVeUpjd3VwdUxmbDNJc25ZalJVVXJDaXNtazNoaWhyY1ZvQkxwZEo2czdMNjZHTDZ3MklrVkJZaDVVNHZBWExkYWZRVzNYM1lCaXFVdg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-26 10:09",
-   "published_iso": "2026-11-26T01:09:10+00:00"
-  },
-  {
-   "title": "建設業の8割超が「技術者不足」 外国人受け入れの支援求める 群馬 [群馬県]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xRWIxYjhqcjRNX20wOE9FRGphQTlFN1NoaDBYQkZWajN2Tm5YVkppZkhJblk5ejVZSHhGTTZvR292SHB2NGdJMV9UUjV1NnF5el82U1h4Y291QnFXbFc1WGMtNkhnTmM?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-26 10:00",
-   "published_iso": "2026-11-26T01:00:00+00:00"
   }
  ]
 }
