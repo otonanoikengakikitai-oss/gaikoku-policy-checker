@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T20:44:14+00:00",
+ "generated_at": "2026-11-29T01:51:28+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,22 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "韓国、外国人労働者の定住促進へ「移民政策未来戦略」世界ワースト超少子化で革新・李政権",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41SmhrWEpnbGJLbklUaTZUVVVmVEU1LWRNVzViM3I4dkcyQWt0dU1qZ3ZoZlQ4SzBNcHM1UlkwaFVGM18wUWRsUllRd0xYeUNzc3RtTVZWMmxpOVItZEI4SElPT2VwcDUzN1A1RzUyNEh2RWozbVE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-11-29 10:00",
+   "published_iso": "2026-11-29T01:00:00+00:00"
+  },
+  {
+   "title": "特定技能労働者に暴行疑い 新たにミャンマー人男性が刑事告訴",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5TZ21QenpLQ3lyTTlSR3ZYenJkS3VoZHRBMXhUT3A0aE1HNWFLVXRQbTMtVGI0N3RsTkRGakxLWkZocjZBYzJxOG9oTGYxY3pQbHVkemF2OG51RXgzSWE3LURHclRVUXozTGpPR0tBRkRnZw?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-11-29 06:31",
+   "published_iso": "2026-11-28T21:31:37+00:00"
+  },
   {
    "title": "外国人材雇用の基礎知識を学ぶ 白河でセミナー 個別相談会も",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CLW5memFUYXJSRnZDRUp5S0VlbmZrVnhFYzJCc2RHWks3dWs4dmwwUVlhSzVsaXVvRXEyeFAxWXdJazZOTWFaNEJ6VQ?oc=5",
@@ -72,6 +88,14 @@
    "published_iso": "2026-11-28T20:00:00+00:00"
   },
   {
+   "title": "［あすへの考］【権威主義から逃れる人々】移民と共に流出する民主主義…米ジョージ・メイソン大学教授 ジャスティン・ゲスト氏 ４４",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1WaTF3UXgwNm1mcWVtV0NISzg3b2g2aTBTdnV1dE82cTQ2QXhLc2R2Q0w0UXlFTFNiVUNuTWpCWVkwa0ctQTIwWVVhX0RFWUVUR0J6ZTV5aUV2M29RQnZGelBR?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-11-29 05:00",
+   "published_iso": "2026-11-28T20:00:00+00:00"
+  },
+  {
    "title": "スペイン総選挙 中道右派と極右優勢 移民頼みの成長、岐路 住宅難が主要争点",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOU0dfWHFSb2l4LWhlWkpOZVVqN2FZblBKOS1pUzdKXzF6cVpUU3ZidThHX3NoQURDRjVyMV80NjVpM0hmX1laRV9SaWtXZGpUeEhrb082bTVBUzVrbk1VLWJrSkFscVR5?oc=5",
    "source": "毎日新聞",
@@ -104,7 +128,7 @@
    "published_iso": "2026-11-28T06:17:44+00:00"
   },
   {
-   "title": "岐路に立つ移民主導の成長モデル 29日にスペイン総選挙",
+   "title": "模索する欧州：岐路に立つ移民主導の成長モデル 29日にスペイン総選挙",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAtVGZONm5KdGU1dmo2QU1IU1pNdHBqOE4wNHpKa3RhcXJyX0lfTDVxcHF5VDNsbXlLRVZtaThMNDhETnh5ejlkYS1Lb3RsT3lUb2V3ei01bnhXd2lQcTNDSVAtajZzc2Vj?oc=5",
    "source": "毎日新聞",
    "source_domain": "mainichi.jp",
@@ -153,9 +177,9 @@
   },
   {
    "title": "定住後押し、資格取得を企業支援 特定技能外国人「介護福祉士」目指し奮闘",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9QYWRXdEI1LTdzekNXTzBXcEZFVGNOamlLTUZkTlFWX1ViZnd3OXVOV1MwZWpqZm1QQlBmcHVXR1VHdDdmZkQxT2l1aw?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdG1hWHJ6dHpoUXlMakZvZTdIeGVtZWJib0hUNmF4NEFOMlZsRzgxYWNsRGZtbTBjZ2JBbDAzd2kwQk1vLUtYLUV1YjFKZVZrQUxwUA?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
    "published": "2026-11-28 05:05",
    "published_iso": "2026-11-27T20:05:00+00:00"
   },
@@ -174,6 +198,14 @@
    "source_domain": "tv-asahi.co.jp",
    "published": "2026-11-27 22:22",
    "published_iso": "2026-11-27T13:22:01+00:00"
+  },
+  {
+   "title": "食文化通じ、外国人との共生に関心を 松本市の女性、12月に2つの催し",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBwUkhQLUtneHNpeUlOcWJGRmppS1NiTzRRazB3NElOOVlWUlZQZTU4QmNPeURoZUdLYzJqNkhFbkVkaG5hNF9vS0N2a3V0QmdIcElMNDlwV0pubWJiQ2J3Y29jQ0Y1Z296aENxNE1BTmE?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "source_domain": "shinmai.co.jp",
+   "published": "2026-11-27 20:39",
+   "published_iso": "2026-11-27T11:39:00+00:00"
   },
   {
    "title": "京都・祇園 舞妓に“迷惑行為”外国人が“待ち伏せ”撮影も",
@@ -224,28 +256,20 @@
    "published_iso": "2026-11-27T08:00:00+00:00"
   },
   {
+   "title": "ロヒンギャ難民キャンプにうどんを 試作を重ね3年間で約3万6千食を提供できる体制づくりを目指す「小さい一歩をやってみようと」【岡山】",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pbi1qX3pxc1JNOG5OX081UXYyaDRRbXlRdWpwd215dzNsNnNyb0F3UVlJWEtCT1dGX1o5UTFpLWtYcnd6TDZ0bkxUNDFKTlVIVWdKNm9waGtrcHNHSnNjc0NWa2w?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-11-27 16:58",
+   "published_iso": "2026-11-27T07:58:00+00:00"
+  },
+  {
    "title": "ヤマトHD子会社 ベトナム人ドライバーが乗務開始 特定技能制度を活用（2026年11月26日掲載）",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5JZVN5VWxrMjg2N2VXZlJsYTViWDl1NzRHcGxkd05LeTVubi05RWNLekdPQUF2NVU5eFZOaEFKWWhKczdmSnl1UzJmU1ZLUGZyR3VFMHNYQWwtbUdpdVkzaGpWNzVGNkdSMmVvNHJiZ3NMYU5wOC1xQm56YjQ?oc=5",
    "source": "日テレNEWS NNN",
    "source_domain": "ntv.co.jp",
    "published": "2026-11-27 16:32",
    "published_iso": "2026-11-27T07:32:00+00:00"
-  },
-  {
-   "title": "雄武町で初の外国人スポーツ大会 技能実習生ら80人が親睦深める",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbmZyMW9ucG5iRFZpOVRySU5nODQ5cjlObTBRZFJ0MVM4LXZUVU5lUXlMRWk2bUd1Z0Q5anBSZkphaVNvRmY4RzJ6WlE3QXJMNTdYajJUeUNhUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-11-27 16:05",
-   "published_iso": "2026-11-27T07:05:05+00:00"
-  },
-  {
-   "title": "外国人差別への反対署名28万件超え、統一地方選に向け人権団体が選管などに対策を求めます",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TWxKUHkyLUt1a0tYZHFkLXE0YVVZZGRqSHR4dFY2Wng2RnVmNFJGMHJCTkJlb2JESGJWd0NDaEZxZllmeGhFNDI2RGZBcmtOZHE1ajh4ZXlZLXZXTnVZeWgxWEFfOEU?oc=5",
-   "source": "やさしい朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-27 14:44",
-   "published_iso": "2026-11-27T05:44:27+00:00"
   },
   {
    "title": "道内インフル、異例の長期流行に？ 外国人観光客増が影響か 春まで続く恐れ",
@@ -270,14 +294,6 @@
    "source_domain": "asahi.com",
    "published": "2026-11-27 11:15",
    "published_iso": "2026-11-27T02:15:00+00:00"
-  },
-  {
-   "title": "終わりなきアフリカの「ドローン戦争」 スーダン難民、危機の現場",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OTi1pSG96OGwzNk80M2JaZVNMajVMYlYyNE9qaTZKZFRvYzh5X05uNmYtQUxSTWRrd0VDbjBYWlI4RUNfTUk1UzJGa2FtbmM0dUt6TzJSbVh6WG4xQ0hMZFh0Qm5DY0E?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-27 11:00",
-   "published_iso": "2026-11-27T02:00:00+00:00"
   },
   {
    "title": "外国人の新たな防犯ボランティア団体発足 警視庁戸塚警察署 世界各国の学生34人参加",
@@ -390,22 +406,6 @@
    "source_domain": "kahoku.news",
    "published": "2026-11-26 19:00",
    "published_iso": "2026-11-26T10:00:55+00:00"
-  },
-  {
-   "title": "「高額医療」目的で入国の外国人 国保利用を防止へ 厚労省が対応案",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWX2U5V3pQVVdndXlaM2l4RnNrMEpTenZPOTVqc0FZV3hiVmNxZzc1UzNzLU01UklxbThJdVNGd08tV1duUDdWSU1xVUJFR2trT1ZCMDR3NnVfcU01NVJ4anVnZm9jT00?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-26 18:45",
-   "published_iso": "2026-11-26T09:45:00+00:00"
-  },
-  {
-   "title": "外国人の高額保険診療目的の来日に対応強化へ 虚偽申請なら在留資格取り消しも 厚労省",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb0pidlRQWU56X25DRmg2Qkh4VUdodWdxVmIwZ3FWQlJuU29peXpTRGt2bHhieGFZUi16V21RSGFZT2g1TVVOQjVRcENINUhOcFg3V1ZxZjZiSWtEbUhqVHdtRHdUV0hVaHgyN0hoeUs3akNJQ1BMNlFKODlVQ0Y1bjQ2R1NCSThKNFRacw?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-11-26 18:30",
-   "published_iso": "2026-11-26T09:30:09+00:00"
   }
  ]
 }
