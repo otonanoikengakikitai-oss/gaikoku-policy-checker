@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T18:30:14+00:00",
+ "generated_at": "2026-11-30T01:05:00+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,100 @@
  ],
  "items": [
   {
+   "title": "日本の交通ルール知って交通トラブル防止へ 外国人観光客に呼びかけ",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1kRE5CcUVSaHFpX3NDc2dER3dKVW8yaVFqc1V5dUNkeVJiMmVBTWZOOHNHNkJjc1dxOHVPUFlqbW1vVlo4VWdFbnZEY2x4NnFIa0VhbGtlVXFRYnJjWTJwX3NlTWdJWi1oSDNrX0RVN3VxQQ?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-11-30 09:56",
+   "published_iso": "2026-11-30T00:56:43+00:00"
+  },
+  {
+   "title": "初の外国人飛行士、地球に帰還 中国宇宙船に搭乗、パキスタン人",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfVnRXbU1ZZHJERUNreXJwQ1JaX05KbFUzd1BSS1lOaEg5eU9aRWdwRmpYbU56bERCNEY0SG8wY1ZaekZMVXo2QWUwX0FiLXNKZjV0YW9B?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-11-30 08:53",
+   "published_iso": "2026-11-29T23:53:56+00:00"
+  },
+  {
+   "title": "スペイン総選挙、右派が勝利 反移民の極右躍進、政権交代も",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aYzVCUXoyZW0ycUdXMjVlWjV4OE9qVk51WFJDaEJTdVp5dTF3VHdZeG9QVjFFLV92T08zN2wyNkNtMkpVbFd5TlEteGZla3dyOUdFZG5HekdDZVB0WFA5cg?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-11-30 08:52",
+   "published_iso": "2026-11-29T23:52:00+00:00"
+  },
+  {
+   "title": "スペイン総選挙、右派勝利 反移民躍進、政権交代も 欧州政治に影響",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9aUEFTV2ttZG1RVE1ISE40M1QwbmpDemM2Smp4dWRwUnU3X3FBRGRESEVKeDFTYnZKYXhqTloyRi1ZbEVBNGVtdndBM2Z5c0hTWmp2WEJiVDRtR044cU1tSEdjM29nMmZWVjNJczlSVExreFcwWUE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-11-30 08:49",
+   "published_iso": "2026-11-29T23:49:44+00:00"
+  },
+  {
+   "title": "ベトナム国籍の技能実習生の男性（32）の平屋住宅が全焼 在宅中も逃げ出し無事 | 岡山・香川のニュース | 天気 | RSK山陽放送",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wV0N3OFRCNkl6em9zU3owb3ZYc1BXQVp0cEtnVGVKSmQ2eThzMmVGZ05aYmkwWTRRSmZkZnlmdWQwbDUzM1dUVEpFZkFmVExrSEE0QXhZNndpUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-11-30 07:55",
+   "published_iso": "2026-11-29T22:55:00+00:00"
+  },
+  {
+   "title": "ベトナム国籍の技能実習生の男性（32）の平屋住宅が全焼 在宅中も逃げ出し無事",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4d0gzRHZMWHBnN3lXa0pjS2o1S1FKbjJHdGZLMExidjl3cktlQzFEaWhkb1NDYXVDM0ZFSjh4WjMwSGZNRjRfZTc1QV9EdER3TTV1NmV6QQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-11-30 07:55",
+   "published_iso": "2026-11-29T22:55:00+00:00"
+  },
+  {
+   "title": "90歳の女将のいる長野の旅館に「再生」のヒント 外国人客ゼロ→1500人に AIを導入しても「効率化しなかったもの」とは",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9FVm5BM0Q5SHFvQmN3N1pISmRJZ2xkeV9EdnEwUW9HLXBFTUVNTEdNcmtpYTd0TXR3WjhXTnUzM3NFYXN1ZEJQRFptOG5DbFhR?oc=5",
+   "source": "AERA DIGITAL",
+   "source_domain": "asahi.com",
+   "published": "2026-11-30 07:30",
+   "published_iso": "2026-11-29T22:30:00+00:00"
+  },
+  {
+   "title": "スペイン総選挙 投票終了し開票へ 住宅高騰と移民対策が争点 右派政権誕生の可能性も",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Ucl9PdjhHa25VbGlHMHphanZsUFBKYm1pcEN3RjJxSWZweDIwa0gyQjUweWkxSjg0bERvSHM3WWhyTDJiSnhCMElJel9nOGJyc1pkM2FLS3pEYy1EeTdENXo4Vkc5WElaQWlzQklEd3kzZWxnSHhIQWVR?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-11-30 05:53",
+   "published_iso": "2026-11-29T20:53:52+00:00"
+  },
+  {
+   "title": "大津市国際親善協会が半世紀の活動に幕 外国人向けに日本語教室や交流事業、財政悪化で解散へ",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYd0ExUlJSNWNoWURMV0ZldU05bGFBa3pWVVdtX1ZEZ0lhX2dWRGtWaGlYUDhuaDdTTllDaVZHazJ1VGpUN0hBYkV5SDlfRFFYdUNBLVg1YUQ?oc=5",
+   "source": "京都新聞デジタル",
+   "source_domain": "kyoto-np.co.jp",
+   "published": "2026-11-30 05:15",
+   "published_iso": "2026-11-29T20:15:00+00:00"
+  },
+  {
+   "title": "外国人就労定着が課題 人手不足で意見交換、室蘭市中小企業振興会議",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ES0hreThqWmkzQlZweWVIRTI1OUhsNUV5MXBCZ3oxeksxenYwYnlPenFuUGJrLW1vdnpqTlZYY3gzb3dNd2ZqWlk1dw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-11-30 05:00",
+   "published_iso": "2026-11-29T20:00:00+00:00"
+  },
+  {
+   "title": "働く外国人 日本語でカラオケ ベトナム交流協 稚内で初開催",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aUWs2WGE3aGFFWlJjUmpSY0NlSllkMHRmY3NPblR3dVdsTDhZZXRETE94a3hxdXAyTkotQ2w3NnliNWtiVC1VZnNSeWMtbWFJMnJubzVpcE1Sdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-11-30 04:00",
+   "published_iso": "2026-11-29T19:00:00+00:00"
+  },
+  {
    "title": "スペイン総選挙 サンチェス政権の存続かけて…29日に投開票 家賃の高騰などで 国民の不満が高まるなか住宅問題や移民政策が大きな争点",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1iQWFaMDdZelZBOEtjeGxrUXB4ODZzQjRSYndRVW14Mk5SV0U3MUVEWXJOWE1Uei1TVlZCRHRaWXJlakF2UEZTbjRfZ3JTQWE5a1R0UDVaNA?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-11-30 02:06",
    "published_iso": "2026-11-29T17:06:26+00:00"
-  },
-  {
-   "title": "「何をしているか分からない外国人ばかり」 名古屋市中心部のとあるビル、入居者はこの10年で様変わり",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tdERpbGZPOHNkTFI3TXptQmF6ckI0TGY3akUxdGFFUjQ1UktIR1lYRjJacTV5WGtmN3JTb09EMEdXMHJ1ZmdOZUVGQzRtUUdfT25KTg?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-11-30 02:01",
-   "published_iso": "2026-11-29T17:01:50+00:00"
   },
   {
    "title": "ともに・共生社会へ：MOTTAINAI 不要なものに新たな価値を 廃校リノベ施設でアクションフェス開催",
@@ -72,14 +152,6 @@
    "published_iso": "2026-11-29T07:31:00+00:00"
   },
   {
-   "title": "【中日】「マクウィリアムズもウォードも期待してますよ」「たのしみすぎる」新外国人正式契約にファンも興奮",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SbUdsaEZkTWZXODFaNXRMWHZfZEZ6M1c2S3E3RG9ZTHNfTi1ydXZRU2l2cWNlbk0yRGwwSHN4VWRWUlRrS0ZDZ25GSGFHbTAxSE0zSw?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-11-29 15:30",
-   "published_iso": "2026-11-29T06:30:54+00:00"
-  },
-  {
    "title": "【写真】中日が発表した“私服”の新外国人マクウィリアムズ投手＆ウォード外野手：中日スポーツ・東京中日スポーツ",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9qUmprblpNbFBCaC1WNXQyRDhlek1YVVh2RHJlOUZsa3NsOHJYa1VBaGI2dUxMb2o5b1hucGY2VlFveUFqZnJ6cWJCcHl0SDk5Wm10Yg?oc=5",
    "source": "中日新聞Web",
@@ -94,14 +166,6 @@
    "source_domain": "ntv.co.jp",
    "published": "2026-11-29 15:00",
    "published_iso": "2026-11-29T06:00:00+00:00"
-  },
-  {
-   "title": "学校でフードドライブ実践 宇大付属中３年の関さん「隣歩く支援者に」 食糧や難民問題に関心",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96T2ZUeVQ3T0RYcjlMdTJuTUZ5aGEtSHl6MTRObUdvd3dZMGhIYnh5SzFkaVh1VVI1SGRHbHhrQXpVREZUUUJJdG5MQQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-11-29 11:30",
-   "published_iso": "2026-11-29T02:30:00+00:00"
   },
   {
    "title": "積雪期の十勝岳噴火対策急務 避難誘導、外国人交え訓練を",
@@ -144,6 +208,14 @@
    "published_iso": "2026-11-28T20:10:00+00:00"
   },
   {
+   "title": "「何をしているか分からない外国人ばかり」 名古屋市中心部のとあるビル、入居者はこの10年で様変わり",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tdERpbGZPOHNkTFI3TXptQmF6ckI0TGY3akUxdGFFUjQ1UktIR1lYRjJacTV5WGtmN3JTb09EMEdXMHJ1ZmdOZUVGQzRtUUdfT25KTg?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-11-29 05:10",
+   "published_iso": "2026-11-28T20:10:00+00:00"
+  },
+  {
    "title": "（２０２６年熊本地震）外国人被災者、支援どうつなぐ 相談会、給水所分からず 車なく買い物苦労",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE83RWZobUFHdHNGZzB1QS1FSm5KRE12TU5SNHV0M3NkSUZsVlF0SVpVS3FUSnBjdGxGMU1ueUluSmQ2ZWljYUc2RkdTZ2RmWmFXbm5OZG5MLWJvbjFM?oc=5",
    "source": "朝日新聞",
@@ -152,28 +224,12 @@
    "published_iso": "2026-11-28T20:00:00+00:00"
   },
   {
-   "title": "山梨：伝統文化を外国人観光客に、大月駅前でイベント：地域ニュース",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83M3NXOGkyYjVlaExZX05lWGdKbm5XYXFCeWlIbnJYaGEwQ09QT1VIQ24yQmttNWEwTnFhLS1zdF9pMlJHanhmdTFXRlp2RVNSWVZvTWR2SnNCTGRydlY0MjkwMFg0dVdyT3FGREFhWjBmY0FpQlE?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-11-29 05:00",
-   "published_iso": "2026-11-28T20:00:00+00:00"
-  },
-  {
-   "title": "スペイン総選挙、29日投開票 住宅・移民争点、サンチェス政権に逆風",
+   "title": "スペイン総選挙29日投開票 住宅・移民争点、サンチェス政権に逆風",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lc0RUYmtpQWVwTjJ6eVNPZVFwbFZCQVJhTEJjQ2praEVPekE1c1lnejV0eC15N2tYdjIxdHkwWnRYMTR0UHV1SlIwM01RR0Fwd2xOaU9vTW1ibDV5cTJKQ0VjSmh1S2MwLTV1MQ?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
    "published": "2026-11-29 05:00",
    "published_iso": "2026-11-28T20:00:00+00:00"
-  },
-  {
-   "title": "スペイン総選挙 中道右派と極右優勢 移民頼みの成長、岐路 住宅難が主要争点",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOU0dfWHFSb2l4LWhlWkpOZVVqN2FZblBKOS1pUzdKXzF6cVpUU3ZidThHX3NoQURDRjVyMV80NjVpM0hmX1laRV9SaWtXZGpUeEhrb082bTVBUzVrbk1VLWJrSkFscVR5?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-11-29 02:00",
-   "published_iso": "2026-11-28T17:00:58+00:00"
   },
   {
    "title": "22種のパラスポーツを体験！「インクルーシブ・スポーツ・フェスタ広島」スポーツ通じて共生社会の実現を",
@@ -208,28 +264,12 @@
    "published_iso": "2026-11-28T03:00:00+00:00"
   },
   {
-   "title": "台東区の生涯学習センター再開 外国人相談窓口や託児サービス新設 [東京都] [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtcElnZEpnZlQtQ014N0xLOEZJWFNnb2l5NEpuS1lfeEptZVp2ZnFJZWFWMHhlVDJvUllCUTNiQmowdjQ2LTEwTjlOZjBzZUQ2QTd6ZVkxdzdQME5qNlRwWlRDZ3J4VlE?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-28 11:15",
-   "published_iso": "2026-11-28T02:15:01+00:00"
-  },
-  {
    "title": "自民「外国人の無制限な受け入れは阻止」も、量的マネジメントは盛り込まず 維新と温度差 日本を守れるか 人口戦略と外国人①",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5IZm90ckM1Wlg4Nm1ITkNraTlZRm45OU1qQ20yVDhHQTRiYXBTNGFPRDlvdlIySThfTW5nNmdnRkJtSnZiRHV4OTRZZXZ2dHhRMXpCQ3FPNkpWR29FTU5uS1JJMWdJMXBQVWxHVlFkUzUzeG9vbEE?oc=5",
    "source": "産経ニュース",
    "source_domain": "sankei.com",
    "published": "2026-11-28 11:00",
    "published_iso": "2026-11-28T02:00:00+00:00"
-  },
-  {
-   "title": "ガザの漁師、極寒の国境…「難民」を一人ひとりの人生から描く映画祭 [東京都]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1fRWttdHVBaTE4Mm9vbVh4V1N4SEZ6dzZ3ZGNibGlRZ1Z0aldKVExfQXI5bmFBN3NHdFlLVjZmYXU3bmdBUnRWbHNWRkYzWjJ3b0hybzAtUl8xSGlqT09pM2paYnpKQWs?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-28 08:00",
-   "published_iso": "2026-11-27T23:00:00+00:00"
   },
   {
    "title": "〈どうする？激甚豪雨〉（下） 外国人支援 命守る情報を伝える工夫",
@@ -288,20 +328,20 @@
    "published_iso": "2026-11-27T09:28:00+00:00"
   },
   {
-   "title": "第3子以降出産に1000万円給付 自民、人口減対策で提言案 外国人「量的管理」見送り",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMUhYOXNUOS1sTTdsTVNaOHE3b252LTlyTGJGOEtWUGdaOFEwakwtT3puQl9iYVJ2VkNPQXQ4eEtmUGl0MUxZelFnUHdoS0hPdnVLdHZsQ3BhMURuVGxLbmJFVl9Xb1ZqNHhMcjNORVlySFQyUDN2N3hIaWhuWjh2WDgyUElPX0hKaGhEZA?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-11-27 17:24",
-   "published_iso": "2026-11-27T08:24:58+00:00"
-  },
-  {
    "title": "「自分事として考えて」演劇通して“難民”学ぶ 劇作家・平田オリザさんが高校で授業 福島・広野町",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1sakFuVktxZWhlU1gyQzVSWE5FeExMYWswcmhVSjB2WUFzYmd5QkdLWmhMTndQV29oZU8wLTBvQVRMdExGWTdRVWZWNWxkdThIYmdtUGlFRQ?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-11-27 17:22",
    "published_iso": "2026-11-27T08:22:00+00:00"
+  },
+  {
+   "title": "NHK名古屋 多文化共生キャンペーン",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OdzBmVVZMZGRvT2lQSUtnWDRtSFhBSjB4YjM0S3dpakpjd3lEcjVienl3UUhxSHdleHB2QlpoaHFWMGVvMThTSElwczVvbXl5M0tTVlAzc29fMTBua2FLT0YzLVI?oc=5",
+   "source": "NHK",
+   "source_domain": "nhk.or.jp",
+   "published": "2026-11-27 17:00",
+   "published_iso": "2026-11-27T08:00:00+00:00"
   },
   {
    "title": "海渡った日系移民の物語が問う SPAC「ニホンジン」静岡で上演 [静岡県]",
@@ -320,12 +360,12 @@
    "published_iso": "2026-11-27T07:05:05+00:00"
   },
   {
-   "title": "外国人差別への反対署名28万件超え、統一地方選に向け人権団体が選管などに対策を求めます",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94TWxKUHkyLUt1a0tYZHFkLXE0YVVZZGRqSHR4dFY2Wng2RnVmNFJGMHJCTkJlb2JESGJWd0NDaEZxZllmeGhFNDI2RGZBcmtOZHE1ajh4ZXlZLXZXTnVZeWgxWEFfOEU?oc=5",
-   "source": "やさしい朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-27 14:44",
-   "published_iso": "2026-11-27T05:44:27+00:00"
+   "title": "岩見沢市が市営住宅を外国人就労者に貸し出し 空き住戸16人入居へ",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tZ1FPWWZYMXlBeGxrSFd5QmJrOEJGQmtFeXVObVI2QzRLY05MUm1vczBUeVlIN3N2ZVU5ajdXVXphZnFBV1QzdW5xVXh1NDVBOWF4bE02TXN5UQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-11-27 15:50",
+   "published_iso": "2026-11-27T06:50:00+00:00"
   },
   {
    "title": "【広島東洋カープ】外国人選手の来季契約を発表ハーンとファビアンが退団、ターノックとモンテロは残留合意",
@@ -366,46 +406,6 @@
    "source_domain": "asahi.com",
    "published": "2026-11-27 10:45",
    "published_iso": "2026-11-27T01:45:01+00:00"
-  },
-  {
-   "title": "２８日、多文化共生テーマにフォーラム 岡山学院大・岡山短大などが倉敷アイビースクエアで",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9BNDJ2N3ppZ3pkSkhIR1NQOFFwMDRUYmFqMmx2R1hRdzVxYTNjZGlFbFpERjA2d2VrdWhJaVMyNFFVODJSMGJUcHhEWQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-11-27 07:38",
-   "published_iso": "2026-11-26T22:38:44+00:00"
-  },
-  {
-   "title": "難民支援に子ども服9003着 名張市の英心高桔梗が丘校生、1カ月で集める",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ldlhRaXIwYWZELVdmS21wUEJYbjdQdmtPWlpDZVdOYzFTbEdrZ3NYNFlwV1ZVWm9adUpiT1lqbTRqeWctLXNOU2NHdHVjMmQwMHVhTw?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-11-27 05:05",
-   "published_iso": "2026-11-26T20:05:00+00:00"
-  },
-  {
-   "title": "Plan・Do・Seeが海外人材育成で脚光 1700人輩出、八芳園や三井不が頼る",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5GOC1FVnB6OTRWSWZWa05laXc4MmR4THlrWVZxaDgxT21fTFd2YjNkM2h6aG5sTXFld1d6M0lHWjZ3X2NpXzM1emRScERLYXdpMVZlYWNCN0J6ZzZka1V0QUpkUzR3SlE?oc=5",
-   "source": "日経ビジネス電子版",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-27 05:00",
-   "published_iso": "2026-11-26T20:00:00+00:00"
-  },
-  {
-   "title": "特定技能「運転手」わずか800人、上限枠の4% 育成費重く受け入れ停滞",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FakpMTkh5Vmt5eTNMX1lFU0xzbmNwemVaWjlLcWxoNXFRVzVFR0pYLWU0VHRncWxJd2RGMWoxWGZNX05CaGxqSDNXVzlkRXJhNDdvckY5WUMwVmE5Um5VNmIwUm9QbFhITXdJOA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-27 05:00",
-   "published_iso": "2026-11-26T20:00:00+00:00"
-  },
-  {
-   "title": "「幹部候補に外国人」東北企業が求む 海外展開視野、理系人材は不足",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1acGNxODdBR29BUGducC1XYUdyLWhxaVc1UGtwVmphQmEzMjE4OGtGUG8zVkhESnNEeG5ta29vSXhIQ1FyVGtjSUh0Y2I4azVwdERLNjVGMzc2bFFZVlZTbkFMNGRfNnF2WDZaSg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-27 01:49",
-   "published_iso": "2026-11-26T16:49:00+00:00"
   }
  ]
 }
