@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:42:20+00:00",
+ "generated_at": "2026-12-05T01:31:27+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,54 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "回転寿司店が日本語学校設立 外国人社員を育成「単なる労働者ではなく一人の人間」ゴミ分別など生活支援と地域交流で定住へ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03TExUYzlFZlFvZUxLT1FzMnlpSDBFYXhId3FKZDdpWHVSS3ZYVmJERlNzd0daeWExN2VZRDFibTNQRHBZZ0NvLTNySk16V2c1WklSdXhmSWF0VE1BXzU5YkF6OGNEcVU?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-05 08:00",
+   "published_iso": "2026-12-04T23:00:00+00:00"
+  },
+  {
+   "title": "大雨の中川下り 男性をICE拘束 捜索騒ぎとなり消防が批判 米・ロサンゼルス",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBoZUprNk1ZVTFGaEk3Qkp6emdHT091NFc4YWkzMDlmWDFQazBlOVg1OEZ5elozVTRGNHdZeGJjYU41YjNkalpxMEhwV1J0WjBrV1g5b3EwamJIVlJDM3V6T1pQTjMtVHB1RUpuY1VhV3JJRE5fS2Vqb0F3?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-05 07:09",
+   "published_iso": "2026-12-04T22:09:36+00:00"
+  },
+  {
+   "title": "在留資格「高度専門職」、要件を厳格化へ 最低年収やポイントめぐり [外国人政策 高市早苗総理 自民党][外国人]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YUm5vaU5qNDdqblBpeHFBbFk2b2xOYzdHc0tYTmNnOUItMGZtZVFWRnhXeTZ3SlluVHI0Z3kxcVdjeFN1cHp4NWxKWHc4blJlcFlzQTczUFV6YkdXQlVCQzYwSEZfaUE?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-05 07:00",
+   "published_iso": "2026-12-04T22:00:00+00:00"
+  },
+  {
+   "title": "馬喰町事件に韓国も関心「外国人排斥」警戒 新大久保で邦人救助の韓国人留学生にも再注目",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lSERwdHZnWjEydmszeEZ2RFU0UEZsbjBNMG95azBZSXoybG04ZXRja3BGSURMNjh3RjZCUldRWFE0MURXbmJuRUQ0TkY2dzh6SFlJWVRjcUxvbjdmUHpWdGYtS3pHYjBxYkFzZlhtb0JubzY1eFE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-05 07:00",
+   "published_iso": "2026-12-04T22:00:00+00:00"
+  },
+  {
+   "title": "移動スーパー、高まる需要 中山間地の「買い物難民」高齢者ら支援へ 生鮮食品、菓子など販売 |西播",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQ1dPSWd6Y1FDTUplYnoxc1pPRENaX1UxalVQMHJyLWRzbjUzLVJfUGRZNkZsOTZyS2dyZE1vdDhsZjRKZzl3b0FTNkRYaWNsdGJQa3FtNGZTbVlMLWx5b296c1RHcVJwb2d6dg?oc=5",
+   "source": "神戸新聞",
+   "source_domain": "kobe-np.co.jp",
+   "published": "2026-12-05 05:10",
+   "published_iso": "2026-12-04T20:10:00+00:00"
+  },
+  {
+   "title": "外国人相談窓口に171件 恵庭市、昨年10月に開設",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5meTB2UkJZX2FfMmZWN0Q4UWtzWk0yOXFIU212Y0o1UjZnRFpPaFdOcjBqOGFzaGtBV3FTWkJJVnVld0ppY2lkRkhUbzVJQkpTY3d5WHJQcVhDZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-05 04:00",
+   "published_iso": "2026-12-04T19:00:00+00:00"
+  },
   {
    "title": "東南アジアの食品大人気 ラルズマート長万部店 外国人労働者の需要に応える",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50enNZcDd1WDJLbUhXcDlXYXlMVDFUWFhseUZGakttYVNpd3lGWno4MDhtM19ubDdfTkluVjJPZ29tZW5Ga18wMS10bw?oc=5",
@@ -17,7 +65,7 @@
   },
   {
    "title": "バスケ・神戸ストークス 新外国人ケーシー・プレイサー獲得 35歳、欧州各国などでプレー|スポーツ",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1kamtLNUI5bDNDbkpzT0hXeUI1aU5ubktHQU5yM3F2REhlRnA5Yndkc1ZVZ0ZxbFVhYjJ0LW9MQzY3VzFtXzVZS1ZDaUw3S29USUxYZXhMc2lidmg3OGZjcDc5d1VwWUkxWGVYQ0Fn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KMkhSMEo2NUNJQW8xSm9ha00tUjVDVld6bDVvQU9EVElhakxqNVVIVm5EeW44R2lUSDN3ZlRuRm9sQWdrLTItVHAySFZwN1FGbUNqcXlrUUpUUmptLXppcjdpUDE1cS1JTnhIWQ?oc=5",
    "source": "神戸新聞",
    "source_domain": "kobe-np.co.jp",
    "published": "2026-12-04 20:15",
@@ -64,24 +112,8 @@
    "published_iso": "2026-12-04T08:23:26+00:00"
   },
   {
-   "title": "豪雨後の濁流をゴムボートで下ったインフルエンサー、米移民当局が拘束",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9HR3YyR1JlQnVHeFlhVmxmME10cENPcFJVMHpKSWJYdFk3SG5BX2dWZ3p3bWp5aVNiSnA2UVJ6eXlFOThHWmZyNWFFRFlmbjNISFJwX1Z1V3NMSDRUU3ZvUzJXMmJQdw?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-04 17:16",
-   "published_iso": "2026-12-04T08:16:00+00:00"
-  },
-  {
    "title": "多文化共生「日本社会に根付かせる」 集住都市会議、25周年で宣言 [外国人]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAydFhmdFNJa0pVQ3N3aXR5QjEyM1phMVd2NFZxRDlCWF9XRjZOM0lzbXVjT0QycFJtLVIyTEhBNDZVei1BSUxJTjZhdmV2Z0U5clFFVHl2U3RTUHY0ZHpYOHgzNEZGOVE?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-04 17:00",
-   "published_iso": "2026-12-04T08:00:00+00:00"
-  },
-  {
-   "title": "インターンで来日したのに皿洗い ベトナム人女性が仲介企業など提訴 [大阪府] [外国人政策 高市早苗総理 自民党]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SczJCZGdKajRCaF9zd3pkR3JWSGt0Rzk0bWxLMmtQVDljOTNUU2ltUE82RkN0RXdIb09PU2ZVQ0RsQTNzekllSzhPdGVQU2J6WGpVUnhSZjFiaHhGYU1IMTNfUTRaMmM?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
    "published": "2026-12-04 17:00",
@@ -184,20 +216,20 @@
    "published_iso": "2026-12-03T12:43:07+00:00"
   },
   {
+   "title": "一斗缶が破裂、技能実習生2人やけど 下野市の工場",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RbjU3bkpUbWk4Zy1mYWJXYk5LSHNuU3NmQW5oX0FCVUEwcGtvRlpEc2EwQk02eDFLT2tuUHB4aGpZaktSVWNSMUpDQQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-03 20:14",
+   "published_iso": "2026-12-03T11:14:00+00:00"
+  },
+  {
    "title": "外国人材が定着し活躍する職場に見る、「誰もがいきいきと働ける組織づくり」セミナー開催のお知らせ - 写真・画像(1/1)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15aFZEX1hKanZZVlpjNjA0eUZWa2xRQVJYZzgzR1pyUWVsUDJvY3lVdlBjUlVhM1o5ejdLTXlyNWJ5TWhTVW82Z2Uzdnd1eUZUQXpTMXhxaw?oc=5",
    "source": "西日本新聞me",
    "source_domain": "nishinippon.co.jp",
    "published": "2026-12-03 16:17",
    "published_iso": "2026-12-03T07:17:52+00:00"
-  },
-  {
-   "title": "「ふれる」テーマに京都市左京区で「ＣＯＮＮＥＣＴ⇄＿」開幕 共生社会を考える機会に",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTWGk4M3d5czlWNG1LaHc2VnFXV24yaWRtOUdzeVdBMi1GTktOMGtzUXdKQmVZUDFrclJ2XzVwRzBFT0xpV2pScVVYZDZMRXlYbDg1eHpweGc?oc=5",
-   "source": "京都新聞デジタル",
-   "source_domain": "kyoto-np.co.jp",
-   "published": "2026-12-03 14:00",
-   "published_iso": "2026-12-03T05:00:00+00:00"
   },
   {
    "title": "外国人受け入れの群馬県内事業場、7割違反 昨年の監督指導結果 安全基準違反が最多",
@@ -256,14 +288,6 @@
    "published_iso": "2026-12-02T17:00:45+00:00"
   },
   {
-   "title": "「日本は災害が多い中…」紺綬褒章受章のアビスパ福岡・見木友哉 寄付に込めたペットとの共生社会構築への願い",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WN01xVVNLaE1BTDltcFEtVkt1emNSMDBFX2JNdUhtNmM0Wm03ajFMZ1VxX1VKazRvRi1yaGlSZlNrd2lUYkx2NzRPLVo0X3p5TVdDTTJzRG15dXB5RzlB?oc=5",
-   "source": "西スポWEB OTTO!",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-02 20:19",
-   "published_iso": "2026-12-02T11:19:08+00:00"
-  },
-  {
    "title": "米国の人口、２０２６年に史上初の減少か 移民抑制響く―シンクタンク報告書",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8ybk5SdjBLSWd6Rzl3a2U5bzJCU0E1RWV1bTZrVFNYUjVrVTBRM2dmQW1Kb3JMZlo3TFlvX3Y3QmdmWHFodU9PYmRXbmZUMlpTR3VmNXpiM2wyMGYxRGZ1bk11WQ?oc=5",
    "source": "時事ドットコム",
@@ -304,7 +328,7 @@
    "published_iso": "2026-12-01T23:00:52+00:00"
   },
   {
-   "title": "米国の人口、2026年に初の減少の可能性 移民規制強化で",
+   "title": "アメリカの人口、2026年に初の減少の可能性 移民規制強化で",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wLTVJOXVpRUpHUkRFeE43VlpCajBScnVnVXZPOG1pWlRYVFpZbHA3VXptX1hDNzFDNnBudXd6UVFHLTNMeE5EbUt6T185czFiVlRHMnhjZE1BQUVfSUJPcDc0UHpBdjNBR3RtUA?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
@@ -340,8 +364,8 @@
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeUd2ZHcyQ2tPRHpFSHZIay1DSGtrYVk1ZDFxb3pmMlYtVXd5V1BmSDBxU2VNR29VUElOcThpbmpSQTE4ZE5KZTFOYkhZQlpzTzRYTlphQXQ5QklrazlJanN3aTdVTFptREFEZjNXcVltLWRGTVNUODVxbkZDemdkZ0tqTU9JaGc?oc=5",
    "source": "日テレNEWS NNN",
    "source_domain": "ntv.co.jp",
-   "published": "2026-12-01 07:00",
-   "published_iso": "2026-11-30T22:00:00+00:00"
+   "published": "2026-12-01 07:04",
+   "published_iso": "2026-11-30T22:04:03+00:00"
   },
   {
    "title": "スペインに右派と極右の連立誕生か 移民・環境政策、ICC支持…左派政権惨敗の影響は",
@@ -382,30 +406,6 @@
    "source_domain": "nikkei.com",
    "published": "2026-11-30 18:47",
    "published_iso": "2026-11-30T09:47:55+00:00"
-  },
-  {
-   "title": "欧州覆う「極右の波」スペインにも 移民・住宅危機で左派政権が敗北",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE41N2thSXdwUURnSWNiWDRFZDRfeGprcHdUSUptUjB2eXdUbzRPWXNHZl9rV1FRaUFpa29XUFdHWUxHS01salV6c294Y00wamlrbWJvWHhNQmEzT0lna3l6WERES3ZjMkN3ekZ3Tg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-30 18:00",
-   "published_iso": "2026-11-30T09:00:00+00:00"
-  },
-  {
-   "title": "“殿ご乱心！”トランプ大統領の感謝祭メッセージに波紋 移民、記者、議員など次々攻撃 職務解除求める声も",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9CUXZMZmRaR3pBMUlBT1BQMGhYckE3eWZXeUJWUlhQV0tnbDZRX283N19vRXg2Q0ZNd1EwMUduRFcwUkhEOU94SlZGdWMtZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-11-30 16:30",
-   "published_iso": "2026-11-30T07:30:00+00:00"
-  },
-  {
-   "title": "「条例制定の必要性も含め検討」 多文化共生条例めぐり新田知事、自民党議員会の再検討要求に “県民の協力規定” 見直しも 富山県議会",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YSHJGbWhvU19DMS16U29NR3NMRC0waWtHcjd6enN5UU9PekRaMmZhaGZVTlBUZ3U5by1XRlpENk5JNWFrSWdWeEpJM29mUVRoU1o2ekxIcTFsMkZJeGVCN3oxY2hPLUU?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-11-30 15:35",
-   "published_iso": "2026-11-30T06:35:00+00:00"
   }
  ]
 }
