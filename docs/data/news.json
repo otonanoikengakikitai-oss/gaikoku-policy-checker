@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:28:03+00:00",
+ "generated_at": "2026-12-06T09:52:20+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,60 @@
  ],
  "items": [
   {
+   "title": "パキスタンの鉱山関連施設が襲撃され外国人ら８人死亡、当局が人質救出…分離独立求める武装勢力が犯行声明",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5ZWmtxS0g0b21MUlo1Zy1rN3V4Si1EaXoyekxGWWlEVXp5UzNacHcwNkdEOUFRaUhFVF9QSmRaNkRsNUpzS2pnN0VLSEN0a18zMVdaZmNNdlFTZndDWHJEdmNB?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-06 17:33",
+   "published_iso": "2026-12-06T08:33:00+00:00"
+  },
+  {
+   "title": "参政党候補者「茨城県は税金使って外国人流入」に知事反論…「参政党はずるい」「大きなうそだ」",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE93TndvZUwyWTROSlNBV3pHVkFFU0VIREhKU2dEbUZDOUhZbHlmNXNLbnRsRVhhbzRGUEZpbzVydGVPRVBBejZpVml1bXY1a0JRQVhMY3VsMVV1ZkJlZ1JENmFDeDhjQQ?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-06 17:00",
+   "published_iso": "2026-12-06T08:00:00+00:00"
+  },
+  {
+   "title": "ごみ分別、正しく 技能実習生向け講座、30人が参加 女川町",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01bkZMTEhBVVFIcGhzVEhxY3pLVWxhVUR2eE51TmV3N0VYQW1idGNYQXpRak9NSHk1RWlRRHFaNmtMdDJrQ01YUVpUYnlHNTBfM2pzM295bUJlUTQ?oc=5",
+   "source": "河北新報オンライン",
+   "source_domain": "kahoku.news",
+   "published": "2026-12-06 12:00",
+   "published_iso": "2026-12-06T03:00:00+00:00"
+  },
+  {
+   "title": "パキスタン鉱山襲撃 政府“人質1000人超の救出完了”発表 外国人労働者ら8人死亡",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oSE9tVGRvZl9tdnhKZkdRX1EyT0tIMHFzMHpKSG83Q1pzRWxRQkNrdDhtZEJ6Z1U5Wk5PdU82MThNTlJnM0lTWk52aHIxNFd5Y0xkOUdtdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-06 11:37",
+   "published_iso": "2026-12-06T02:37:21+00:00"
+  },
+  {
+   "title": "中国人移民襲撃事件に抗議するデモ参加者＝5日、米ニューヨーク・ブルックリン橋（共同） - アジア系市民の安全求めデモ 米NY地下鉄襲撃事件 - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oZkhMaDFGN21CT0JmR3FJa0E4clVILXRmVDE3UGtfRjBHWkpTdmlNeHBab3JIOXVYMHNtYWZSSEdhUVMzbDRVejVZTzJUWVVaem52OXUtaw?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-06 10:44",
+   "published_iso": "2026-12-06T01:44:45+00:00"
+  },
+  {
+   "title": "長崎県の外国人材 ４４％が県外転出 「育成就労制度」見据え 対策急ぐ",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE83ZVRtRXg1S19IY0w1b0EtQ0pjcmxEaW5QZVhJNG5jNk1zS2ZZZlAwc1FVcTlscFZYZjJpUk5zNHg3QkNyVzU1UEhaYw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-06 10:30",
+   "published_iso": "2026-12-06T01:30:00+00:00"
+  },
+  {
    "title": "日本社会を変貌させる「外国人増加」2070年に24％推計、社会分断の深刻化 田中秀臣",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44V2lwQWtrbkdJWTZLbFpsRmUyaHhUaVZWeUd2R1dDemNXT1ItZ20xcU40SmJTcl9jbFdpLWktNjRkclJuWjYzNlBJb213MlhWSU9NdTI1eU1JVEtZMHNYX1FQbkRiZG5VUkF0a3BaLWtUWmJIWkE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX1BiOVhpbE44SmJid1JwMFpMSlpGM1ZQdjRsSUdUTW1WdzExdG1JdVgwNzV6NjlQZFNTVHpGTjVTS29HLUJLT2lOZkJSMC1xWmdLSGc1cm80d0F2ay01dGY4SVZvQmZjUjFKNGlvenp4SjlWWmFSZUNJMWpYeDRoMDZZRlo1V2x3ZlpUcTFkUW1mWTd3cnVKb01TekM?oc=5",
    "source": "産経ニュース",
    "source_domain": "sankei.com",
    "published": "2026-12-06 10:00",
    "published_iso": "2026-12-06T01:00:00+00:00"
-  },
-  {
-   "title": "茨城：知事「参政党はずるい」 県外国人施策への言及巡り ：地域ニュース",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GVWZmMVNmVEFWb2tmR0F5RkUzZno2bUxOOU02NjBYWUVNR1dQYkoxMlA5aDBrQVBXRWRkTm5jcHNyWlBLZGt0ZHZNQmpKZzc3bjZpcFU3YS1ITVNVU0pHem1PQzI4WXo4eUV6Tk9vdFRveG8?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-06 09:35",
-   "published_iso": "2026-12-06T00:35:00+00:00"
   },
   {
    "title": "パキスタンで鉱山襲撃 5人死亡 外国人ら約20人が人質に",
@@ -40,7 +80,7 @@
    "published_iso": "2026-12-05T20:50:00+00:00"
   },
   {
-   "title": "訪日外国人（インバウンド）、寿司・ラーメンより食べたいのはアイス？ 輸出額は過去最高",
+   "title": "訪日客、すし・ラーメンより食べたいのはアイス？ 輸出額は過去最高",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYZ2ROWEd5TW5MNUJvNkx5LW03TUx3QkdWQkc5cHZOcGpOajdJT1lURFR1bDBrUE1jRjUwNlJxaUVmRUFndkZxT181M0htQ01QWFVlTVZWelVqT2RyaXdRZk05d2lBVEF6TmVyQQ?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
@@ -56,14 +96,6 @@
    "published_iso": "2026-12-05T15:37:24+00:00"
   },
   {
-   "title": "武装勢力がパキスタンの鉱山施設襲撃 5人死亡、外国人ら20人を人質に立てこもり",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNTlJxeE84czdBX1dycko4elpvNGMtT2pXNks0QXg2VURsc0xlSWNSSl9sX1A3NHE4V0xMSjFUSUVuRW9qTFVDZnZMNjFWWGEyQXQ0a1hCSzl0UDFrZ1I2aWpKLVhVdDhKT0dCQS1pemRGcjREVGc?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-05 22:23",
-   "published_iso": "2026-12-05T13:23:42+00:00"
-  },
-  {
    "title": "多文化共生、「顔の見える関係が鍵」 札幌で講演会",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JWXZLaDQ5VWVSMDBNOF9qZS1FYkpRREhjSVVCb0VlaFJjZjBTYkFqUXlVa2wzc2FCdVEtWU82d2FFVzZwdkJOSFo5elFKNjlNci01aHZSb085UQ?oc=5",
    "source": "北海道新聞デジタル",
@@ -72,12 +104,28 @@
    "published_iso": "2026-12-05T11:45:54+00:00"
   },
   {
-   "title": "【ヤクルト】新外国人3投手と契約 前MLBツインズの長身右腕・アクトンを獲得「日本一を目指して全力を尽くします」",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zQTNtN1dtd1E1X2IyeGxfb2dndVN6b3o4QVBjdkZXLVZySl9QcEZCWXpoQVZGQkJPRVlRSlJaT0VYelBmeDJFamxEdTdyMUFmbmtpWDlGRGdCWWJTOVJGNFNpckh2czFSNE5qX19mcG5QbUdORHJwVlMydw?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-05 17:14",
-   "published_iso": "2026-12-05T08:14:00+00:00"
+   "title": "パキスタンの鉱山施設を襲撃 外国人ら人質に、分離独立派が声明",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydlhsSmFpdHNKalBSZlo5LWp5dnFnazlueUZVVWg3N3NleFNXUzlGQjVXbDZ3WkxfR0hxUHZ0T2djSFlTdFhFdnBEMGN2MXNUaWE2UEJwYlBQb0xNLTJmbTdTUVJUeW8?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-05 19:29",
+   "published_iso": "2026-12-05T10:29:57+00:00"
+  },
+  {
+   "title": "外国人「高度専門職」を資格厳格化 年収基準最大１５００万円に―入管庁",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPLUZEVl9QSE1qWGpQSzRZcENVbVY3cHlzTVZTSXMybzhXQmZwbklobHBvNFBmVHR5d2ZsWUpBUEJReHpsaHFyMjY4UEJLX2lnd0plazUtVldpV3Z1SmY5S2NLbw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-05 15:35",
+   "published_iso": "2026-12-05T06:35:00+00:00"
+  },
+  {
+   "title": "トイレ便座など窃盗容疑のベトナム人38歳技能実習生の男、別の空き家に侵入し金の延べ棒や腕時計など盗んだか 3度目の逮捕 北海道北広島市 | 北海道のニュース｜HBC北海道放送",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hM0luOHRkbWIxalJDUE1Pd2Q2cVh6cUJ5Y3NZVFR6aTJ2MWdPbWRUTTAzc25mNWdRUmxfQUVwSFVKTHVYRkV1aGlFZWxzWFYzLUNqNDl3Smludw?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-05 14:51",
+   "published_iso": "2026-12-05T05:51:00+00:00"
   },
   {
    "title": "中国人移民、襲撃受け死亡 米ニューヨークの地下鉄、10代男女3人を逮捕",
@@ -118,6 +166,14 @@
    "source_domain": "asahi.com",
    "published": "2026-12-05 07:00",
    "published_iso": "2026-12-04T22:00:00+00:00"
+  },
+  {
+   "title": "移動スーパー、高まる需要 中山間地の「買い物難民」高齢者ら支援へ 生鮮食品、菓子など販売 |西播",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIQ1dPSWd6Y1FDTUplYnoxc1pPRENaX1UxalVQMHJyLWRzbjUzLVJfUGRZNkZsOTZyS2dyZE1vdDhsZjRKZzl3b0FTNkRYaWNsdGJQa3FtNGZTbVlMLWx5b296c1RHcVJwb2d6dg?oc=5",
+   "source": "神戸新聞",
+   "source_domain": "kobe-np.co.jp",
+   "published": "2026-12-05 05:10",
+   "published_iso": "2026-12-04T20:10:00+00:00"
   },
   {
    "title": "外国人女性かたる人物「暗号資産でお金が増やせる」 71歳男性、2500万円詐欺被害",
@@ -184,6 +240,22 @@
    "published_iso": "2026-12-04T01:00:57+00:00"
   },
   {
+   "title": "京都府北部で外国人住民との交流の場を開設 「地域が分断されると危機感が募った」",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9heHhfVEFXRlBxMTF5Z0dEN25tb3N2MnJUcHU5bzVsWlRPQmtfdGsyOUNmYXBpVTJLWHY3ZFkzczN6bXR2VFlmaW5CM2NUaV9VTDZQZzZuMDk?oc=5",
+   "source": "京都新聞デジタル",
+   "source_domain": "kyoto-np.co.jp",
+   "published": "2026-12-04 05:35",
+   "published_iso": "2026-12-03T20:35:00+00:00"
+  },
+  {
+   "title": "多文化共生の若松に 市国際交流協会３０周年式典 外国人と地域づくりを",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4aEhyZ0pYRjJMTkNIQUpTQWJNaTItbXhOdWJxN19LbEZzTHR6bkd6a1Ryb3JMYnFDVkZXY0ZiVzQzNzdsSG5FVEI3WQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-04 05:18",
+   "published_iso": "2026-12-03T20:18:00+00:00"
+  },
+  {
    "title": "外国人在留資格の高度専門職、「年収要件」厳格化へ…「経営」は３００万円から９００万円に引き上げ",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rbkRtdG1ZY3FIUmlYblZyd21oSnFYYWdwUzY2T01TRnBGMWNaa2JONEdqZlZCbzZYU1hRZDJpV2NtMjdsZUpwS3NYdzMtUkJhbzRZcnFKTTJEekVhOVp2cFRDcktPQQ?oc=5",
    "source": "読売新聞",
@@ -240,12 +312,28 @@
    "published_iso": "2026-12-02T23:00:00+00:00"
   },
   {
+   "title": "農業派遣YUIME、外国人材30年に3倍 沖縄や北海道…繁閑で産地移動",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dDJsTE05akRaYXBzTHkwTWswS3cwVDdBZXFvYlV0RmhZcVpDZkNoWllKMHpraFFDc1IzaDVqalRhSDltQUZoU2tvM2N3cVZLeU9GR0xUejkwblpKM2FaQURqb2kzeGJmWktoeA?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-03 05:00",
+   "published_iso": "2026-12-02T20:00:00+00:00"
+  },
+  {
    "title": "移民と社会：難民から町長へ ドイツの32歳 社会溶け込む鍵は「公正な取引」",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVGdnWGdaaEtjaUQxaUItQy0zY2ZvQ1hPVU9pRnFNOFlhdEkxSjZDcmNaSWNvUDJnRmdkRkRzQUZWb1lwREtMVERlVnloSEdDSFUwMy1lSV9LNVFmemlVeWVERHc2OFdM?oc=5",
    "source": "毎日新聞",
    "source_domain": "mainichi.jp",
    "published": "2026-12-03 05:00",
    "published_iso": "2026-12-02T20:00:00+00:00"
+  },
+  {
+   "title": "「条例名に『秩序ある共生』を」 富山県・多文化共生条例めぐり自民県議が提案 パブコメでは日本の法令順守求める意見も 知事は国の動き踏まえ検討",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WR2QwU1RxNDdtQnFJVXl6MTJLTUZqdS1LbmdHOHBSTXNIUEFpcGFOYS15MkRmd0lOMnFwc0EzQjhUUXRFSktrX3FLMnJSVk1LUzIyQzRFcw?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-02 19:35",
+   "published_iso": "2026-12-02T10:35:00+00:00"
   },
   {
    "title": "米国の人口、２０２６年に史上初の減少か 移民抑制響く―シンクタンク報告書",
@@ -270,6 +358,14 @@
    "source_domain": "hokkaido-np.co.jp",
    "published": "2026-12-02 09:25",
    "published_iso": "2026-12-02T00:25:20+00:00"
+  },
+  {
+   "title": "米国の人口1世紀ぶりに減少か トランプ政権の不法移民対策で流入34万～89万人減",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNc014R1NkTEtCWmlqRE9FYkJxS0xiNDFOenJERFpSSEhMMndIR3hmRFFsR2UxTGM4czl6QWJkakNRQVBkVGJ3cGFEX0ZZbFNabW52eW9nM1NaNkdsN1Bqc0drYV82VWlpbkhMNk9pbzhzb2JjaktrbzAtUV80Q0ZRMGZITEp2UlFuVUN3bA?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-02 08:00",
+   "published_iso": "2026-12-01T23:00:52+00:00"
   },
   {
    "title": "アメリカの人口、2026年に初の減少の可能性 移民規制強化で",
@@ -310,86 +406,6 @@
    "source_domain": "tokyo-np.co.jp",
    "published": "2026-12-01 06:00",
    "published_iso": "2026-11-30T21:00:00+00:00"
-  },
-  {
-   "title": "NHK名古屋 多文化共生キャンペーン",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OdzBmVVZMZGRvT2lQSUtnWDRtSFhBSjB4YjM0S3dpakpjd3lEcjVienl3UUhxSHdleHB2QlpoaHFWMGVvMThTSElwczVvbXl5M0tTVlAzc29fMTBua2FLT0YzLVI?oc=5",
-   "source": "NHK",
-   "source_domain": "nhk.or.jp",
-   "published": "2026-11-27 17:00",
-   "published_iso": "2026-11-27T08:00:00+00:00"
-  },
-  {
-   "title": "海外事業・DEI推進… 高度外国人材の採用拡大、企業の5割に",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8xOFpEQndpMldCTXhzQ3RmZ1dQRFk1d3FIWHZ6ZVpOalJzWm1hSnB1YXpkVDBEc1p1dmhhRDlrSFRmT2I2S2FJT3hNV096d2dCRDFSdF9iRlRJbU0yZlRSRl8ySmVvXzcyc3E2dTYzQ1NRM2FT?oc=5",
-   "source": "日経人財グロース&コンサルティング",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-26 10:54",
-   "published_iso": "2026-11-26T01:54:36+00:00"
-  },
-  {
-   "title": "外国人材「育成就労」に募る不安 道内の日本語講習認定校はゼロ 教員も不足",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42azc5SjBGdl92UVlxQ2Nsb25sc2dnOGhpVWNYZnRyVWcxQTBqbU91MWR5NmlNd2Y2VmtKS3NISlYxdGpjZU94ZDBXa0tEclhOOXdXYUtOaDFxQQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-11-20 17:00",
-   "published_iso": "2026-11-20T08:00:00+00:00"
-  },
-  {
-   "title": "Ｚｅｎｋｅｎ[7371]：Zenken、国内在留の外国人材を特定技能人材として企業へ紹介 2026年11月18日(適時開示) ：日経会社情報DIGITAL",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZbXRFTnVpQ1dTVDRoSGlqLWJOSU9WUWdDLS1WcDl1RVNIMkNXS003ZzFUYnRERmlmR2dOaGdmal9mb2ZsSl9mVEdVazZsTUx6ejhUNUpGNTN3V3dPaVR3ZlY2alNqOVU3dnc?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-18 17:00",
-   "published_iso": "2026-11-18T08:00:00+00:00"
-  },
-  {
-   "title": "運用方針案、１２月閣議決定へ 特定技能・育成就労、分野見直し―外国人政策",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lVUQ0MW91aV9na3c1OEwxbUFaZFRFdlVncG5JUmh4YW83NWNyYzdTd0VZeHBTSExiUUxsWGMtc3JvLWdZeGVJcGxnQjJqWFBaMlFYSmkwd3pkTXBUM1pGNnJ2Yw?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-11-13 17:00",
-   "published_iso": "2026-11-13T08:00:00+00:00"
-  },
-  {
-   "title": "特定技能の運用見直し案、受け入れ区分の変更などまとまる 政府議論",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIYlNHWlJrV2xOSlBMX0Nibi1aaUFWckJCc25tY1RPcDBZSTE4SFFFT0dfRjl1QWVvbXFpell3VG5RV1RKTEE5VUUtUS1uMy0xNjB3c2N2ZEN0cHhUSHZnNVNoMFpXdEhiazhqdg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-11-13 17:00",
-   "published_iso": "2026-11-13T08:00:00+00:00"
-  },
-  {
-   "title": "特定技能「給食｣｢介護」の採用継続へ 政府が区分変更案、制度に綻び",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yd2c0R0lQejhFRG1MWF9oU2JXLXhienBhY3dPQlBucjBDY0MzUHJycmNlRjFXOU5TM256Rjd2NXhaVU9yMHB2N0NzT3dEc1RzMnowTE1UOVFtZ2t0ZlhmNXVTTDA1ejh5anpKQw?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-10-13 16:00",
-   "published_iso": "2026-10-13T07:00:00+00:00"
-  },
-  {
-   "title": "27年春開始の育成就労、日本語教育の受け皿7500人分 来日は年15万人",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mWmJRU0dUclotMHRnby1MWG1IWVVCSjJ3dkVlOHVobFlZYVVSZ0c4Vk9YY0NTbUVlNkZqNk9VSTlneFpBUjFpTllpWTRGSHNNczN1dnF5QWR3MzVVaUloM1pWNm1LRzJBZmNMVg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-10-05 16:00",
-   "published_iso": "2026-10-05T07:00:00+00:00"
-  },
-  {
-   "title": "外国人技能実習生の受け入れを仲介する「監理団体」が売買されている なぜ活発化？ 法の想定外で規制なし",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0xS3VCeXBpUmw1c1NjbXlxaTdZUDVvSXhNS0VUMEFqa3NQQTZSUmNDNGFaWE1jT2llZ0xoS0FqVS1lZFhQVm11THlqdTB3X3V5YlBv?oc=5",
-   "source": "東京新聞",
-   "source_domain": "tokyo-np.co.jp",
-   "published": "2026-09-22 16:00",
-   "published_iso": "2026-09-22T07:00:00+00:00"
-  },
-  {
-   "title": "激流にもまれる外国人労働者受け入れ業界 来年4月スタートの新育成就労制度、「嵐の前夜」の実像に迫る",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzOFp6Rk1kclAwY011aW1nYzFORUFENEkxOHl0NVVGSnBWMnVNWHo4Nk9sVHMwMHhIZzRLaTVjaG84amlPSVd4T1VxZWNIdEFkRDNWLQ?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-08-31 16:00",
-   "published_iso": "2026-08-31T07:00:00+00:00"
   }
  ]
 }
