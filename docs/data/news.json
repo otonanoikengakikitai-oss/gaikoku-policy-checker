@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T18:30:42+00:00",
+ "generated_at": "2026-12-07T00:56:19+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,68 @@
  ],
  "items": [
   {
+   "title": "祖国に残る家族への報復恐れながらも…在日外国人らが集会「恐怖は私たちを沈黙させない」",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xVVhtQUFraTMwcVNSLWIyS2hUNC1kejAtVWx5dmJXZTd6Qk1iQ3k4X3R1R1ZibVZHVTVUM0tXYU9scElEamo4aEVIYkRZMGVXVE05Vy1qSXBrVUdrUGhBaGFFdFB0anJzQVJVZE1LV29PR2tHR2c?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-07 09:12",
+   "published_iso": "2026-12-07T00:12:44+00:00"
+  },
+  {
    "title": "パキスタン鉱山施設襲撃 外国人含む8人死亡 治安部隊が武装グループ7人を殺害",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9JM2oxVVAzcUVuaUhld1RINXJCcThwbTBxX2hzSzc2a3pHZUppb0FfWGxpeGQyTGJUdmdoRDFSU2MzR3FXNnhwX2RwSUpLTkRpeDRnQ25SakdOOUN2ZkhrYmFOc3ZYMUw4anVxejNic3Z5VnRLUWwxTTN3?oc=5",
    "source": "テレ朝NEWS",
    "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-06 22:06",
-   "published_iso": "2026-12-06T13:06:46+00:00"
+   "published": "2026-12-07 08:13",
+   "published_iso": "2026-12-06T23:13:13+00:00"
   },
   {
-   "title": "日本語の試験 受験締め切られ… 日本企業にも影響が",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55ckp5dDItOEc5U09FWGN6ZC04Mm44TF92NVZTME1iZ2NjSDVRWlUxZXVCOFhrSjR2cU5xZ0RMREh0TnVlZ2lHMjZtMnlNR2VLT1RfVTdIV0xGMXdacE41b1ZpLWQxd0NxTTRxYzhJQUNWMHR4VDdYOERn?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-06 18:32",
-   "published_iso": "2026-12-06T09:32:09+00:00"
+   "title": "ニュースワード「ウィシュマさん入管死」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43WllRbHA1MVpLRGQwVkVXMml5RVFNSHNNZDNTcjJsVThIbzM4TjlITjB0SXV3Z2hYMm1wVkt3T284TFhIX1B5SHlIeFc5UTZqSFhLMw?oc=5",
+   "source": "時事通信ニュース",
+   "source_domain": "jiji.com",
+   "published": "2026-12-07 06:19",
+   "published_iso": "2026-12-06T21:19:00+00:00"
+  },
+  {
+   "title": "パキスタン 鉱山襲撃 武装勢力 外国人ら８人死亡",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5uOU1ZLXJmMV9PdlpVdkw3MGRrMzZ2RHRBMWtkX3dyWlJ3Y21aZy10d2MwdTBRbmswNkFIWlJZM1VVSENNM3R0YldoVHdHNUs4SzdtckJlczU0SzNYLXFpUHFFUQ?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-07 05:00",
+   "published_iso": "2026-12-06T20:00:00+00:00"
+  },
+  {
+   "title": "岩手：難民の子供たちに学びの場を…アフガン難民の若者2人の挑戦描く映画、盛岡大で16日上映：地域ニュース",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Uc09DYndhY0lhZ09KOWtfRVBXSUJiR2JYVW9BdDNlMVhZU1RCMUtmUG1XMHlZR3F5T1JfQWZjaG10VmY4dWR3aFpVV2ZxZEhmc2VyWFV6VUhNY0ZqOU5QMml1ZUVsSDNtWHVjamVXX3I?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-07 05:00",
+   "published_iso": "2026-12-06T20:00:00+00:00"
+  },
+  {
+   "title": "共生社会へ「顔の見える関係構築を」 札幌で専門家講演会",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zUmFTLWd5am92NFBFVWVPdVVubU42Sk42ODhKdHBMZ3ZDTlp6TFlZdjVacjltajNBSVEwaEFaSXoyS0VlRUlmT1p0YXNBLXpTT3A0QVNMSEVIdw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-07 04:00",
+   "published_iso": "2026-12-06T19:00:00+00:00"
+  },
+  {
+   "title": "模索する欧州：アルバニアに移民収容所（その1） イタリアから移送 EUの「実験場」に",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FU0xsN2ctRG1DVk02UkxTRE1PYk1RSktlSEwtOWRJUUUwSmItZzNuekhpaEZlRjBCWndKanNmTnRxLXg0NlBXTVdFb2FCZGlqd1ZzWGhTMzN4aEhWTDgycHlkTG5GdXYw?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-07 02:02",
+   "published_iso": "2026-12-06T17:02:31+00:00"
+  },
+  {
+   "title": "模索する欧州：アルバニアに移民収容所（その2止） 「透明性ない刑務所」 外部と連絡とれず 収容長期化も",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB3a2hjRlI5ZE9DVmxob2lYTkhwdUFzS2NZblNvbzN6Vmc3Yi14QnEzcHlObl9qVmZYX3AwLTF5bVl3Y0VDV0N0ZWNiYUxscXRxdUFTakNKak9LdzdDcUxiY2FQdWJZSGpy?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-07 02:01",
+   "published_iso": "2026-12-06T17:01:47+00:00"
   },
   {
    "title": "パキスタンの鉱山関連施設が襲撃され外国人ら８人死亡、特殊部隊が犯人射殺し人質救出…分離独立派が犯行声明",
@@ -38,14 +86,6 @@
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-06 17:00",
    "published_iso": "2026-12-06T08:00:00+00:00"
-  },
-  {
-   "title": "ごみ分別、正しく 技能実習生向け講座、30人が参加 女川町",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01bkZMTEhBVVFIcGhzVEhxY3pLVWxhVUR2eE51TmV3N0VYQW1idGNYQXpRak9NSHk1RWlRRHFaNmtMdDJrQ01YUVpUYnlHNTBfM2pzM295bUJlUTQ?oc=5",
-   "source": "河北新報オンライン",
-   "source_domain": "kahoku.news",
-   "published": "2026-12-06 12:00",
-   "published_iso": "2026-12-06T03:00:00+00:00"
   },
   {
    "title": "パキスタン鉱山襲撃 政府“人質1000人超の救出完了”発表 外国人労働者ら8人死亡",
@@ -112,22 +152,6 @@
    "published_iso": "2026-12-05T20:00:00+00:00"
   },
   {
-   "title": "パキスタン南西部 鉱山施設を武装集団が襲撃 5人死亡、外国人ら人質か 分離独立派の武装勢力が犯行声明",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PUE9MMTZCMEpmbzV2WURpbF9HTFBTTjRfZ1JnaTNwTFdqalhrc3I1a3dJTlZjeExucm9VQUhDVlRrRldLdGtlX3FZWDVCUzJ0VzQ3ckFTTQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-06 00:37",
-   "published_iso": "2026-12-05T15:37:24+00:00"
-  },
-  {
-   "title": "多文化共生、「顔の見える関係が鍵」 札幌で講演会",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9maFp6QzNsano1d2hRc0dJb3d5QUpodml1WUVOTjVYZFV0czdYaTZQTFJhTEpKT2MwYXVLdjJZMk83MFdjU0dnRzRZQQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-05 20:45",
-   "published_iso": "2026-12-05T11:45:54+00:00"
-  },
-  {
    "title": "パキスタンの鉱山施設を襲撃 外国人ら人質に、分離独立派が声明",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ydlhsSmFpdHNKalBSZlo5LWp5dnFnazlueUZVVWg3N3NleFNXUzlGQjVXbDZ3WkxfR0hxUHZ0T2djSFlTdFhFdnBEMGN2MXNUaWE2UEJwYlBQb0xNLTJmbTdTUVJUeW8?oc=5",
    "source": "朝日新聞",
@@ -150,14 +174,6 @@
    "source_domain": "tbs.co.jp",
    "published": "2026-12-05 14:51",
    "published_iso": "2026-12-05T05:51:00+00:00"
-  },
-  {
-   "title": "人気の「巨大フリーマーケット」に密着！ 漢字の時計、招き猫、お面…外国人を魅了する意外なもの『every.気になる！』",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5BT3FLMUlSbWx0WWh0RVZOQ3FSdnBpOUd3dVpFQzFSSzR1MkRxNzA1WElkVVY0YTZBSzZSajJlUTN0ZmIweVg1MjNsX2Vlc3Y5dnRjRUNPc1RUeG4xX3dOcFFEN2w5SDBxZGJLZm04QUJ3OUhmMU1HZXF3QmU?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-05 13:31",
-   "published_iso": "2026-12-05T04:31:00+00:00"
   },
   {
    "title": "中国人移民、襲撃受け死亡 米ニューヨークの地下鉄、10代男女3人を逮捕",
@@ -184,26 +200,10 @@
    "published_iso": "2026-12-05T02:00:00+00:00"
   },
   {
-   "title": "回転寿司店が日本語学校設立 外国人社員を育成「単なる労働者ではなく一人の人間」ゴミ分別など生活支援と地域交流で定住へ",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ROS0tZzlkeXNhTkRDUnl1a1VXdU1KOEI4QzJOa0ZtWnBjQ1hUcXU0bExZZ3U0eEV0aUpyWXBheTV1UC02M2F3Y3BaV3ZVemxoZy11R3daaGp5dw?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-05 08:00",
-   "published_iso": "2026-12-04T23:00:00+00:00"
-  },
-  {
    "title": "在留資格「高度専門職」、要件を厳格化へ 最低年収やポイントめぐり [外国人政策 高市早苗総理 自民党][外国人]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YUm5vaU5qNDdqblBpeHFBbFk2b2xOYzdHc0tYTmNnOUItMGZtZVFWRnhXeTZ3SlluVHI0Z3kxcVdjeFN1cHp4NWxKWHc4blJlcFlzQTczUFV6YkdXQlVCQzYwSEZfaUE?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
-   "published": "2026-12-05 07:00",
-   "published_iso": "2026-12-04T22:00:00+00:00"
-  },
-  {
-   "title": "馬喰町事件に韓国も関心「外国人排斥」警戒 新大久保で邦人救助の韓国人留学生にも再注目",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5lSERwdHZnWjEydmszeEZ2RFU0UEZsbjBNMG95azBZSXoybG04ZXRja3BGSURMNjh3RjZCUldRWFE0MURXbmJuRUQ0TkY2dzh6SFlJWVRjcUxvbjdmUHpWdGYtS3pHYjBxYkFzZlhtb0JubzY1eFE?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
    "published": "2026-12-05 07:00",
    "published_iso": "2026-12-04T22:00:00+00:00"
   },
@@ -214,6 +214,14 @@
    "source_domain": "kobe-np.co.jp",
    "published": "2026-12-05 05:10",
    "published_iso": "2026-12-04T20:10:00+00:00"
+  },
+  {
+   "title": "【12月16・17・18日開催】30分でわかる！物流倉庫分野の「特定技能」― 制度のキホンから最新試験情報、受入れ準備まで ―",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8wVjRBT0NLZmludFVkV2cwUUlIV3R1d0Vfc1JEa2NGVHJMLVdGeW9nZmpvMWE5OWhGWkt2Y0JVSTZESlJZakRXcWJ5eWNDQnZ5bjZrclhMdmxDS0NjLU1pUHhZVWNKR2JyN3Zn?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-04 23:10",
+   "published_iso": "2026-12-04T14:10:00+00:00"
   },
   {
    "title": "外国人女性かたる人物「暗号資産でお金が増やせる」 71歳男性、2500万円詐欺被害",
@@ -232,14 +240,6 @@
    "published_iso": "2026-12-04T10:03:40+00:00"
   },
   {
-   "title": "出入国在留管理庁＝東京・霞が関 - 外国人「高度専門職」を厳格化 最低年収要件を引き上げへ - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5RS3ExX3BhT28xWnBKMHBtdjNZOFJ5LUpiZDJhUmkyM2pqZnE0bmpNMnFGQjIzVFBsVUVkaHZYR1ZZSXdub1BzQzdOcTU1STBINXVzbms1aw?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-04 17:23",
-   "published_iso": "2026-12-04T08:23:26+00:00"
-  },
-  {
    "title": "多文化共生「日本社会に根付かせる」 集住都市会議、25周年で宣言 [外国人]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAydFhmdFNJa0pVQ3N3aXR5QjEyM1phMVd2NFZxRDlCWF9XRjZOM0lzbXVjT0QycFJtLVIyTEhBNDZVei1BSUxJTjZhdmV2Z0U5clFFVHl2U3RTUHY0ZHpYOHgzNEZGOVE?oc=5",
    "source": "朝日新聞",
@@ -249,19 +249,11 @@
   },
   {
    "title": "外国人「高度専門職」を厳格化 最低年収要件を引き上げへ",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Ta1RxMlZBdVdqZEc2R2pEa1lZSlJUbGdkMG5XMTRYZTlzbExiZ1pfSVVWbjkxTmlZYmJWal8yLWRZSnB5ZnRpd2Ezbw?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-04 16:52",
-   "published_iso": "2026-12-04T07:52:00+00:00"
-  },
-  {
-   "title": "外国人「高度専門職」を厳格化",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzTDlHQXNoM0lKdlBFU0tWM0RiUWtzSFN0QmRrRFlMbDdTZHlNaGJ2MWpYOHlCZXBwMVNldmxTcXhJUmZKSkE0R2hEdnVMc2pQYjF2ZnE1OWw?oc=5",
-   "source": "京都新聞デジタル",
-   "source_domain": "kyoto-np.co.jp",
-   "published": "2026-12-04 16:47",
-   "published_iso": "2026-12-04T07:47:44+00:00"
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DYWd4S05KalBpTWU3Y3lvbzZDNFlTZG41OFJQNWlJRGliVDRGa1NoTzhnSWhqUW9ldHJiV0oyUlFmMzdwci1EWmFrQVZUcDZQTzJvYUJPdktIZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-04 16:58",
+   "published_iso": "2026-12-04T07:58:20+00:00"
   },
   {
    "title": "訪日外国人に「法令守る」意思の有無確認、来年１月から入国審査で…「ない」と判断なら入国認めず",
@@ -270,14 +262,6 @@
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-04 15:00",
    "published_iso": "2026-12-04T06:00:00+00:00"
-  },
-  {
-   "title": "外国人政策の「秩序」やめるべきと立民・岸真紀子氏が主張 小野田紀美担当相は応じず",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNODkxcmZ0dWIxQl9YMi1yM1lrWTRBZDVsdXlPVmFkU3hIZTJqVHpTQi1uQ3AtWDZUOUtKZTlmWld6UkZNZ3RKX19vSUZ1QVdIMnRKeElsSlBqcmwtT3haYy1xSHdnWXFKQnNMOWIyTExqXzdXXzRDZU1BUjQxUEdwTTAzS3N5ZURNOFI5ag?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-04 12:41",
-   "published_iso": "2026-12-04T03:41:00+00:00"
   },
   {
    "title": "アメリカ国土安全保障省「強制退去の対象になる」 拘束されたロシア「第1チャンネル」記者 最終決定出るまでICE＝移民・税関捜査局に勾留",
@@ -294,14 +278,6 @@
    "source_domain": "kyoto-np.co.jp",
    "published": "2026-12-04 05:35",
    "published_iso": "2026-12-03T20:35:00+00:00"
-  },
-  {
-   "title": "多文化共生の若松に 市国際交流協会３０周年式典 外国人と地域づくりを",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4aEhyZ0pYRjJMTkNIQUpTQWJNaTItbXhOdWJxN19LbEZzTHR6bkd6a1Ryb3JMYnFDVkZXY0ZiVzQzNzdsSG5FVEI3WQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-04 05:18",
-   "published_iso": "2026-12-03T20:18:00+00:00"
   },
   {
    "title": "外国人在留資格の高度専門職、「年収要件」厳格化へ…「経営」は３００万円から９００万円に引き上げ",
@@ -328,20 +304,20 @@
    "published_iso": "2026-12-03T15:37:37+00:00"
   },
   {
+   "title": "外国人材が定着し活躍する職場に見る、「誰もがいきいきと働ける組織づくり」セミナー開催のお知らせ - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE15aFZEX1hKanZZVlpjNjA0eUZWa2xRQVJYZzgzR1pyUWVsUDJvY3lVdlBjUlVhM1o5ejdLTXlyNWJ5TWhTVW82Z2Uzdnd1eUZUQXpTMXhxaw?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-03 16:17",
+   "published_iso": "2026-12-03T07:17:52+00:00"
+  },
+  {
    "title": "また狙われた「高度専門職」 最短1年で永住許可、中国富裕層向け「移民ビジネス」確立か",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45SDcwM0FuTDB2UVNFU0VvTlFUd2NUYkFhaGxVczdQUVJ4eFlVMk9JOFhiSnd2eTBlM09KSWptYkZHTjBROVlBRGRKRmY4MlJERFgzSFRDY3UwajdaMmpyZ0l5SWVFQXZ0TG9hYjV5OGtkc2ttTkE?oc=5",
    "source": "産経ニュース",
    "source_domain": "sankei.com",
    "published": "2026-12-03 08:00",
    "published_iso": "2026-12-02T23:00:00+00:00"
-  },
-  {
-   "title": "農業派遣YUIME、外国人材30年に3倍 沖縄や北海道…繁閑で産地移動",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE96dDJsTE05akRaYXBzTHkwTWswS3cwVDdBZXFvYlV0RmhZcVpDZkNoWllKMHpraFFDc1IzaDVqalRhSDltQUZoU2tvM2N3cVZLeU9GR0xUejkwblpKM2FaQURqb2kzeGJmWktoeA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-03 05:00",
-   "published_iso": "2026-12-02T20:00:00+00:00"
   },
   {
    "title": "移民と社会：難民から町長へ ドイツの32歳 社会溶け込む鍵は「公正な取引」",
@@ -360,20 +336,20 @@
    "published_iso": "2026-12-02T00:25:20+00:00"
   },
   {
-   "title": "福岡市長選で「移民拡大ゼロ」を訴えた新人が3位に浮上 再選挙でも外国人対策が争点へ",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9NcS00cUFHaEtoNnp2dHJ1T05Rdjdzck9YTjVaVmR3d2dKMnptd2NGSkl6UFJlcm1Ic1FBOVJfNl9kS1FORkVfVlo0ZG1pbWRkZG1fMFFRNTRRR0tFNGQzX3l6OUxadWNkWFVmWk14Q1RmVFNwTmc?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-01 08:00",
-   "published_iso": "2026-11-30T23:00:00+00:00"
+   "title": "米国の人口、2026年に初の減少の可能性 移民規制強化で",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5wLTVJOXVpRUpHUkRFeE43VlpCajBScnVnVXZPOG1pWlRYVFpZbHA3VXptX1hDNzFDNnBudXd6UVFHLTNMeE5EbUt6T185czFiVlRHMnhjZE1BQUVfSUJPcDc0UHpBdjNBR3RtUA?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-02 04:24",
+   "published_iso": "2026-12-01T19:24:41+00:00"
   },
   {
-   "title": "スペイン政権交代へ、「反移民」掲げる極右政党躍進…総選挙で右派陣営が過半数獲得",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SWmI4VURrN0Y4Y3BITnEteDQ3OTB3eEtINnBtb1UwckdZOHpsRlN2Y2htSTM1NGJ0N2NLUTFvMC10S3pzSVE4TnE2SDhNY0xEVGJJamFKMlAwZ0FuREJWalp3?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-11-30 22:20",
-   "published_iso": "2026-11-30T13:20:00+00:00"
+   "title": "名古屋銀行、外国人材求める中小企業に向けセミナー",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MZldSTEtFNDU5SEh0OFlKVW5Temp6RzJnNkFyaXpFWlRMd0tLMWxKekxGdUh3Zk90NXpBYjg0MmpQWTlCOE83WHNULWhJU3ZLTEJFVXFyZ2kwdC1jeU5NNkJKbFRCc2stOUxSag?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-01 17:20",
+   "published_iso": "2026-12-01T08:20:50+00:00"
   },
   {
    "title": "欧州覆う「極右の波」スペインにも 移民・住宅危機で左派政権が敗北",
@@ -406,6 +382,30 @@
    "source_domain": "nikkei.com",
    "published": "2026-11-26 10:54",
    "published_iso": "2026-11-26T01:54:36+00:00"
+  },
+  {
+   "title": "Ｚｅｎｋｅｎ[7371]：Zenken、国内在留の外国人材を特定技能人材として企業へ紹介 2026年11月18日(適時開示) ：日経会社情報DIGITAL",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZbXRFTnVpQ1dTVDRoSGlqLWJOSU9WUWdDLS1WcDl1RVNIMkNXS003ZzFUYnRERmlmR2dOaGdmal9mb2ZsSl9mVEdVazZsTUx6ejhUNUpGNTN3V3dPaVR3ZlY2alNqOVU3dnc?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-11-18 17:00",
+   "published_iso": "2026-11-18T08:00:00+00:00"
+  },
+  {
+   "title": "運用方針案、１２月閣議決定へ 特定技能・育成就労、分野見直し―外国人政策",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9lVUQ0MW91aV9na3c1OEwxbUFaZFRFdlVncG5JUmh4YW83NWNyYzdTd0VZeHBTSExiUUxsWGMtc3JvLWdZeGVJcGxnQjJqWFBaMlFYSmkwd3pkTXBUM1pGNnJ2Yw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-11-13 17:00",
+   "published_iso": "2026-11-13T08:00:00+00:00"
+  },
+  {
+   "title": "特定技能の運用見直し案、受け入れ区分の変更などまとまる 政府議論",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBIYlNHWlJrV2xOSlBMX0Nibi1aaUFWckJCc25tY1RPcDBZSTE4SFFFT0dfRjl1QWVvbXFpell3VG5RV1RKTEE5VUUtUS1uMy0xNjB3c2N2ZEN0cHhUSHZnNVNoMFpXdEhiazhqdg?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-11-13 17:00",
+   "published_iso": "2026-11-13T08:00:00+00:00"
   }
  ]
 }
