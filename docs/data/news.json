@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T05:15:26+00:00",
+ "generated_at": "2026-12-11T22:51:10+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,364 @@
  ],
  "items": [
   {
-   "title": "ブリッツェン新体制発表 実力派外国人兄弟が加入 岡、谷ら主力級も残留",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HMjVCSVFva3R1ZlNfd2hSQnRjWnJ2bFdvUVVldTVZYUpZNjFWOHl2SEt0TEhjTWE1YlRsOHZ0WFYybFJrZGJjWHQxVQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-11 11:30",
-   "published_iso": "2026-12-11T02:30:00+00:00"
+   "title": "老いてなお、制度と言葉の壁 高齢化する外国人に追いつかぬ支援",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BQV9OYVVpU1psRUNLTHRPSVB1N0tEOVFRRHVBUW1jRUMxMXNjTUx1RFRmZzF3NndCNkx4ZG1PWVJxR1NSb3QtM3d3V0M5QllxRWhfSDJpelU5dUNmSFBIZmhMNHNGLUk?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-12 07:00",
+   "published_iso": "2026-12-11T22:00:00+00:00"
   },
   {
-   "title": "ブラジルの食卓に並ぶ日本でおなじみの農作物 日本人移民が伝え根付く",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCeXdpUTc0djlMYTF6SDVDUkxiVU1YQnZmZzNGUjFnVnFfTkE1Q1pubVZnN0FUUG9Bd2pOZEFMMnRGN1FnRWwtVGFPb09fSEVyal8yRm5WbzNla0ZnUmNUOVBremJEdlZXTkE?oc=5",
+   "title": "「デカセギ」の先に老いと死 日本に根付いたブラジル人の悩み [外国人]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdlN0a0tKaWZFUEIwNEtCczdWVzFINjFUdHJTT0RRUGxwVVZsbG03RHplczlKZFFnRWpHTGo1ZkFKX3o2blF4UlJiZExjSkpab3BRMXNaQnFxN3h3SFNfaHVCaUNCajQ?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-12 07:00",
+   "published_iso": "2026-12-11T22:00:00+00:00"
+  },
+  {
+   "title": "〈社説〉入管収容死判決 尊厳顧みぬ制度を正せ",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82VkI2R1M2U1lTOG5nVkp2ZmZwSGhOci1zLVBfakh2UVZ4SlRySVpINW5XdFNjRFVUOHhibHVuQ2hqUUpDdEFzZUs3cEFpbWk0QjVvcFlxNWtSVGxvcURuck9nelNQdmlLdnhlWXNDTFI?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "source_domain": "shinmai.co.jp",
+   "published": "2026-12-12 06:00",
+   "published_iso": "2026-12-11T21:00:00+00:00"
+  },
+  {
+   "title": "取材に応じる妹ら 入管死訴訟",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9fZGZQcFZUR3NGVzVNN1AwVnJoaGhidlF1c3F0TWJ4NEM3aWtoc1FRODkxbGlCQ1pOUFMzaFlpb3h6QkRkaV92Zm93eHhjTXQ1aDF1dk9OZ2k3a0RMUTNWSWVHNEY?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-12 05:02",
+   "published_iso": "2026-12-11T20:02:24+00:00"
+  },
+  {
+   "title": "入管で死亡、国に賠償命令 ウィシュマさん 地裁、因果関係認める",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KLWFlSjdkQlliWlJTR1hYSHhjNDJ1bEhhcmJibmZCN3BlYk84eWtnUDNKVFZDWnhraWlyanVLV29iNVZfNVVGbEIwTUJzc1BtSHJWakZWS1BFZ1lD?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-12 05:00",
+   "published_iso": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "title": "収容中の死、国の責任やっと 地裁判決、入管の対応「違法」 ウィシュマさん訴訟",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jZmJwZ3BnT3dBQm93X0xoSXF6bUVCTHFCd1YzTjROUWRiNjNaU1hFZU9WN3ZraGRrN1ZVQlYzNmpCNE56eDJocDRSS1ZmZTNzc2pRZmY2X2t0cmFR?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-12 05:00",
+   "published_iso": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "title": "スリランカ女性 収容死亡 国に賠償命令 「入管、医療対応せず」…名古屋地裁判決",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBqMERfandncXFmM2VtV1VmUFNBcTVKY0lHODJEY1FKMGhScTlSaXByeXJNb1ZURjk4eDhxc0VpT3BLNUZseno0MDdvd3NFQVlxb1gzTUpnYzJJTWNHa0diRGNzNGt4RzB5WWhxaGJNbTZsQQ?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-12 05:00",
+   "published_iso": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "title": "介護の貴重な担い手 外国人材…施設側、定着へ暮らしも支援",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE01VUdNSlpVVl83MWpZNXI1VlZFM0hDTEdqVXo4ejNWcmJfTTZMa3o5N2E0SUxTdTR5UXB1R2pKQ09qY3R4VnNIY2U5LUlZOTZOUmFOUkRHRlVOMmtPa3ZsUWc5WU9pNVU2OElZUmtB?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-12 05:00",
+   "published_iso": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "title": "「不安なく眠れる場所を」難民申請者のほぼ2人に1人が路上生活を経験…支援団体が調査",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9yWC04LWVtNU4yYlZaZlBvaU9LcElzQ2pFREVHWllVRklqY1pSQm1vMjE0eUpERmJ5WXA0RjkzODJVS09JSDJKZksyUWdYQ241S3BZ?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-12-12 05:00",
+   "published_iso": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "title": "（ひもとく）多文化共生を考える 重いテーマを軽やかな表現で 南信長",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82eDdfaDhFRXNLaFpyNExYRTNQMThiY3dwbVQ1MHBfMm43OGRCZmtsQ1V5a2tGR2o1VzA1c1plQVpZS1ZpTHd5dkNGR3RmdEUtUFFqNjNOblM4N2VU?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-12 05:00",
+   "published_iso": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "title": "【独自】人材確保と受容力、問われる両立 外国人「量的管理」制度設計に課題―知事アンケート",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtOTVOWHlWcjZVOGVOUUc1TXA0ODU4U3BvelcwNTBac3E2VmdHdk9CQkV4NXBIV2NDUVdTYWpISTZqM2V4MURxQWJPRHlXVUw1QU82eHNkNDh5bTl2ODhZVjJhaw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-12 04:11",
+   "published_iso": "2026-12-11T19:11:00+00:00"
+  },
+  {
+   "title": "【独自】外国人受け入れ、４割の知事が量的管理「必要」 国に環境整備求める―都道府県アンケート",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1KTkJqbHFkbFRpc1BVQXRocW1CZC03dkRJSjEtdW1vNGtfSE5xa0tyV3ZxZTJvS0JSM041MFVwYVpEYWR5MC03dGEtRGJTQTJfa1VLektUQXVCbmZFYU1hZy1YQQ?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-12 04:08",
+   "published_iso": "2026-12-11T19:08:00+00:00"
+  },
+  {
+   "title": "名古屋・入管収容女性死亡：入管収容死、賠償命令 「死亡と因果関係」安堵 医療対応不備 遺族「ほぼ100％勝訴」",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QTW11WWNoWUNjb1hmV0tiN1VXLWFlT3hLN01SYzNmdzlEdXR3cEI3UXdHaFIzcmpzeFJQMkhobVp3U29ma2dHMUJ3RjFGSnVKZEdXaVRfTlAwWkpTYTN4dEx0UTR0NFc4?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-12 02:00",
+   "published_iso": "2026-12-11T17:00:28+00:00"
+  },
+  {
+   "title": "外国人店長抜てきへ コンビニオーナーの奮闘記",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1Yc3VoQTJUaFp2aV9wMDNaM0xCMGtnT25JTDVvUUNEWUw1dU5wVFE0U0RTOVdPa1F5YnpEQjBFTjZaQnpFTm1XSEVFdjZLQmRVdU5nT2VRQmRwSV9XWUdLWkZnUjN6NlhjbmhINQ?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-12 02:00",
+   "published_iso": "2026-12-11T17:00:00+00:00"
+  },
+  {
+   "title": "ヘンリー英王子らの旅券データ一時流出か 6カ国入管システムに欠陥",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55R1FjRVBKOXNUdmtPYm05OHRIY0Y2dFlLV0pVM1BkUHU2MUtwMzdMMWU4RjJPa0xobFRDTW1DRHc4ZzlaeUlBLVF4TTVjZzl4M3BzWFJGQ1ZrSTV4aHA0YzR1b3B1MnVmRm9aNw?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-12 01:17",
+   "published_iso": "2026-12-11T16:17:40+00:00"
+  },
+  {
+   "title": "収容死亡 国に賠償命令 名古屋入管「医療対応せず」：地域ニュース",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnZiRF91NkxXVnFLUklFQ0djWlgtdHMyNS1jcm5FZjdVU1BxQ0VRVFRlOWhyYktMMUVDSElSNS1oVnJqTDFpWVZzQ1k1YnZPY1d3M1FzTGdlcncybjgzSmpsbWpsVm9vZExUZnRoR0V0TWFCRi1iWTl3ZjNRS0t6cnQwMA?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-11 22:20",
+   "published_iso": "2026-12-11T13:20:41+00:00"
+  },
+  {
+   "title": "「ほぼ100％勝訴」 ウィシュマさん妹2人「入管は変わって」",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mbFpXdXQya2d2SkkydnR6RDJzb3p6cHlrNjJ0d0NRamFCMWFjaVdNdGd5OGFqaTNmN2lqaDJLNE1EcndXZnZKdmROUmJOWGFSbzlaYmJoRXloNzZuZWtHTFpKcG5FWURl?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-11 21:40",
+   "published_iso": "2026-12-11T12:40:03+00:00"
+  },
+  {
+   "title": "秋田で暮らす外国人に異文化理解を 市民ら600人参加",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoZUhNdjV5VV8wSTNfQWRKVW9USjZwWGNEdDd3emRNLUUzeUVkTEIzSGh3bnZFVTIxS3hEdWRwTzJ6dERrUW41SUJvMk9kV1FRRGFkZUY3VmFtbFE?oc=5",
+   "source": "河北新報オンライン",
+   "source_domain": "kahoku.news",
+   "published": "2026-12-11 21:20",
+   "published_iso": "2026-12-11T12:20:00+00:00"
+  },
+  {
+   "title": "技能実習生同士が口論か...包丁でケガさせたベトナム国籍の男(39)を逮捕 社員寮の共有スペースでの犯行（山形）",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oazlQWUlWamhCNXVUbDFHNzZYbGw5OHdxaG94Q3ZMdEFDRUFsVGNtN1ptamtRVnM3ZW5UUkkxaFlzNG5lOEFfQnZGSlh0M0lDcWtoT3RrLVVMUQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-11 20:30",
+   "published_iso": "2026-12-11T11:30:00+00:00"
+  },
+  {
+   "title": "入管施設で死亡したウィシュマさん訴訟 医療対応の違法性と死亡との因果関係を認定 国に約2600万円の支払い命じる 名古屋地裁",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1wSlZYdThLMWVwOGplcTVXNC15a2VycS13Z1lKbEItWmxxeGE0UFJHT1JWbVhzcXJhWl9UMHhtMmpaTW9QRUhQUjBtNUxtUHh0c2wyUFpQejZobGh2UEVn?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-11 19:22",
+   "published_iso": "2026-12-11T10:22:48+00:00"
+  },
+  {
+   "title": "ウィシュマさん死亡 国に賠償命令 入管対応と死亡の因果関係認める 名古屋地裁（2026年12月11日掲載）",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XcnJCR0psY0liR3kxZmVkQW5kMkdTLTFNVXJFdGpkR013aUZncVpyMG9obmNIek9rcUIxRldWdVFwQ1psWEZjOEtWOEVpX1ZlcnloWkw2Y1JpYlBrZnNlMXlBWkNUZ1ByZU5SckNRZkthQkk3VFpha0ZVTDI?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-11 19:12",
+   "published_iso": "2026-12-11T10:12:00+00:00"
+  },
+  {
+   "title": "妹ら喜び「よかった」 提訴から４年半、声詰まらせ―ウィシュマさん入管死・名古屋",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE03NktQcU9DNFE2ajloLXhLUWtnVlNPVmNZWTFicVp2SndOVzAtempycjEzU1FWV0o0X2tiZ3pRZHpLZ3ZmSlBpZEpJemN6b19WdktmdkJJczNVWkdBU2F1VEdQaw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-11 19:07",
+   "published_iso": "2026-12-11T10:07:00+00:00"
+  },
+  {
+   "title": "ベトナム国籍の技能実習生（39）逮捕…社員寮で同僚に包丁押し付けけがさせた疑い 山形・東根市",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxaHkyQkJUeXRDYlBmMlJDT0V5cGFrMDB6LUxGbE9KeDJzd2NUX0VzN3JTWDFhQ2RUVUkzalowZ2hPWlljclNjOTR4UFlTUQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "source_domain": "fnn.jp",
+   "published": "2026-12-11 18:52",
+   "published_iso": "2026-12-11T09:52:00+00:00"
+  },
+  {
+   "title": "ウィシュマさん入管死、国に責任 必要な医療措置怠り死亡―２６００万円賠償命令・名古屋地裁",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1JVTBwcW16VDRvRUpySHZ6T0xONG5QUjJRRlFMNG1KcnRPYVhJaENBMlA1UWNKSWphbGJQLU5CMm93V2xqX0lQODlScHZHTGdsdlhCNHRWMUhYc2ZOS0ZaWEZjTQ?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-11 18:28",
+   "published_iso": "2026-12-11T09:28:00+00:00"
+  },
+  {
+   "title": "「死亡との因果関係」入管対応で初認定 ウィシュマさん地裁判決",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DYnFNZFN2a1JrTjRRYzZXMno5d3NfUXpIdzc3dWNTVVFUTFpMa0hiZVBOLXVmR0k5RFJPaXJmblFIbHd3aWY3NkdPOEFiNFMxeW9Bc0F1T1VpcW8wOFlTa21leDFQSG9q?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-11 18:22",
+   "published_iso": "2026-12-11T09:22:46+00:00"
+  },
+  {
+   "title": "愛媛県、レオパレスと連携 外国人材受け入れ環境整備で協力",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwdTVhUkpzV3d5d0J2c0x2bmpkYnY1SXJVT2dSaE8wbHJfWUhGQktIbnFtbkJHOTdycjRZNTNNWUFfSTlRY3Y4ak9BUk1ZdkFBc2ZBQVpfWnk0bEc1MDFSLUI3QjgzajFJR09FYQ?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-11 18:10",
+   "published_iso": "2026-12-11T09:10:00+00:00"
+  },
+  {
+   "title": "群馬県は、外国人をどのくらい受け入れるのがよいかを調べ、政府に提案します",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9qZ1p4SnVJSmpYT2NZNlFxblB2bzZ4VlRTTWMxSERibUZRZWpabF9hRmhrZWUycGZXSWtLeXNRWHNnWHZXVlBLbFhncjM4NkJ6bGFNcWVMMGhjQWZnTno5RGVLNHlUSWc?oc=5",
+   "source": "やさしい朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-11 17:14",
+   "published_iso": "2026-12-11T08:14:06+00:00"
+  },
+  {
+   "title": "ウィシュマさん死亡、賠償命令 適切な医療提供せず、名古屋地裁",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mSjJhOEFuZTB0SjRFbTRaeFJUNTdCNUVWOGw4ekVPdHB4V1EtTFdxcXVLUThFTjNIR0ZRVFIzQTBCcmwyNV9tVWRyV29HNGFCNThJ?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-12-11 16:57",
+   "published_iso": "2026-12-11T07:57:00+00:00"
+  },
+  {
+   "title": "中経連、外国人材活躍に向けフォーラム 育成就労開始ひかえ課題発掘",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iSTRjY2NQR2JfeXVTY0pia2ZCcFdqU3ZqVDNDVlliZzlWVzRpelF1Vl9kOFVRdTREVlhmcnJWN2lVMTFDai1ZVXViUmxUa0szY3p2Vm55RmFBeVlKVkljYlFrb0hvb2lMNGYtMg?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-11 16:54",
+   "published_iso": "2026-12-11T07:54:38+00:00"
+  },
+  {
+   "title": "入管施設で死亡のウィシュマさん訴訟 国に2600万円の賠償命じる 名古屋地裁",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hZ0UzRHVpRUtWQk9zVXVqeGxvbU0wellnSnc0bGNYY1Bub3MzeXJWRnRjeXpOUUdRWFZHN3Q4OXJMR1puMHhRekU1M3A3ck5qWEdJbE44ZW0tcmR4eEltM2VsTWE5LWw2UnhBdmRoWHR3UQ?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-11 16:47",
+   "published_iso": "2026-12-11T07:47:36+00:00"
+  },
+  {
+   "title": "入管収容死訴訟 国に賠償命じる判決「生命の危険を認識できた」 名古屋地裁（2026年12月10日掲載）",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUEsxLXhmT1hRODZEWGRDMHBXTHdubFBKNkhTUUduRUdCMGNLTnFKZnBuYkx6LXYyNThCOGVaVWtwNkN4dHdqaEVKTGtSd3VzRV9MV3V6ekJETkxTa1BJMHFNZmlkZ1JmR3J4QmRqTUtFcUtDQXFPMndTZTdPel9QZXlqWndJdTg?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-11 16:37",
+   "published_iso": "2026-12-11T07:37:00+00:00"
+  },
+  {
+   "title": "（取材考記）日本に貢献 アフガン難民の叫び伝えて 浅倉拓也",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DRy1BQk1kSGZUcnJTZEtFU2o0bVhpMWhBZ1RyV19DNGVYeG8teTk4cTBHbmRPUjBZX0Qwa3dWbVdQcHFHako5dWFZbDFDeF9aUXFxdGpXM3RYWVNQ?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-11 16:30",
+   "published_iso": "2026-12-11T07:30:00+00:00"
+  },
+  {
+   "title": "「入管は責任取って」 ウィシュマさんの妹、「正義の実現」訴え",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBKSjdqZi1RV0pGMjVUZERsdzJPUDEydGp5a0Myc2RoMTdvWTRGY1RmUEpmOEI4VFVOaDhydkgybC1aWVdDemh3Ry1MSkp4TXFUVHNHUUoycXM4T2h5N3F1bUlqa1E3aHZ0?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-11 16:06",
+   "published_iso": "2026-12-11T07:06:49+00:00"
+  },
+  {
+   "title": "【ドキュメンタリー動画】外国人と地域をつなぐ パラグアイ出身の日系2世",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ub055VXR3em1EV0NWTmtmbXRFNEVYTXdoZFhIYWJJRE1vWnh6cTlmTV9SZGcwOXFCZjA2V1ZoTDZ4dmZEYzhLWHNkRkY4RWpqbUR1V19kQWwwZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-11 16:00",
+   "published_iso": "2026-12-11T07:00:00+00:00"
+  },
+  {
+   "title": "中国移民死亡、社会に衝撃 SNSで論争、大規模デモも",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9NZmhYR05WWmo1UWJ3VDlocEMyNDBKSFoxNExUTU1KUmEta0ItYVJ5el9WSERtZFZUdjh4dUJ2VFdNdjNrNGkzQ3l1UHJmSUM0c194bVFBZ2NkZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-11 15:50",
+   "published_iso": "2026-12-11T06:50:44+00:00"
+  },
+  {
+   "title": "入管収容中のウィシュマさん死亡、国に賠償命じる 名古屋地裁判決",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IZnMzdDQ2RkM4RG0weU9NUmtyUDBuREpUYmpnQV9OZnUtaE1rWTdFVV9Ic3FfU1duRHpkMHZWR0Z0bDhRX2tsMV9jaXl1eHN1LXpvNnlTOTZvTVQ0NVF5WThGbC1KYkJKbkh3Vw?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-11 15:31",
+   "published_iso": "2026-12-11T06:31:50+00:00"
+  },
+  {
+   "title": "入管施設死亡で国に2600万円賠償命令 スリランカ人のウィシュマさん訴訟、名古屋地裁",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMYlczZGlQTUpacGlGUEdKTWpwWU16Z2pkOTFCb1VkNTB5NFYzZ0lEYVJxdElzc1RVcVpwMG1hbFR1dWk4V3hpY0NQN01IcjRRMHlQQnV2UmhnWDNIMl9qanNlS0NheS1Sc0FmZUdSVVFDaU1HREE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-11 15:24",
+   "published_iso": "2026-12-11T06:24:14+00:00"
+  },
+  {
+   "title": "正調よさこいで言葉の壁越える 北見の振興会、外国人労働者向けに体験会",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hRU9mQU5jdDhXTEEzY2N1T1N5QllEZHh1ZHhwdWFNWUZCdzl0NjBXUjFrcnZ6UEkwbEd5Z2lKSUZxdzdlWWlDZFVudTZheUFCbl91RjdkYkJTUQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-11 15:02",
+   "published_iso": "2026-12-11T06:02:48+00:00"
+  },
+  {
+   "title": "口論になり同僚を包丁で切りつける ベトナム国籍の技能実習生を逮捕（山形）",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IR2Y3T214UWFBSlZGckJpM092ZTNpVkR0MzJZU1pRbzg5UVpBbkZOLVNOLW15bFlhdnN4NkFWSWpHVkIyUXBJUWo2aElvU0NvbFpWcS1UVHNSZw?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-11 15:00",
+   "published_iso": "2026-12-11T06:00:00+00:00"
+  },
+  {
+   "title": "中国人移民が地下鉄で暴行受け死亡、トランプ大統領が習主席と電話会談…遺族の訪米手続き進める",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBqcnFRbGRJSDhJNm1PcUE2UlFUd0JkMXN5MDBFczRNbWpjeHJkQVpTTU42Sm9hNHhRQ1Vjb1hfTVdiOEFLblljT1ZsdUItdHM2cjhZVEJ4Z01NRklMalA2SktR?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-11 15:00",
+   "published_iso": "2026-12-11T06:00:00+00:00"
+  },
+  {
+   "title": "東根市の会社の社員寮で20代男性に包丁でけがをさせた疑い 技能実習生の男（39）を逮捕",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY204VzNJTmhvS3VjZUVzMDFGamxjVXpyVFFWeUlTWFRFTTlGek9xY0ZBRUttbDB3OVJ1WkNSX0NDTVBEYnJweHFBMjVpZVJrU3FZaUpzTmpJXzNJZU1IMnJKZHpqMmZiLUlMRHdFcmM5ZWlndVo3Tk1VS0YyenlEeFNnbXNiT1U?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-11 14:46",
+   "published_iso": "2026-12-11T05:46:00+00:00"
+  },
+  {
+   "title": "ウィシュマさん入管収容死訴訟、国に2635万円の支払い命じる 名古屋地裁判決",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05clBSaVB0VnJ6SDlxWk1QUmFZa2RxRU1tRFQ3eEh3d2dhMFBLZ19HNFR1T0pZT05PSVUweEh1VFVuV0NnVWRmRU5nZHJXb0Y1djNOUQ?oc=5",
    "source": "中日新聞Web",
    "source_domain": "chunichi.co.jp",
-   "published": "2026-12-11 10:23",
-   "published_iso": "2026-12-11T01:23:55+00:00"
+   "published": "2026-12-11 14:45",
+   "published_iso": "2026-12-11T05:45:15+00:00"
+  },
+  {
+   "title": "ウィシュマさんめぐり国に賠償命令 入管対応と死亡に因果関係 地裁 [愛知県] [外国人]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HQ0RQM2pORm5ZV25GeWRCaU5FQjNmS0RQT2xXQjI1NEZTRlg4SUgzay15UndaMGNtWGdydm5DZndRVnV3RWx4bnRILV9mUUJCZHNNVElYT0lOUkMwdkxVU0Vlcmx5QjQ?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-11 14:44",
+   "published_iso": "2026-12-11T05:44:00+00:00"
+  },
+  {
+   "title": "【速報】ウィシュマさん入管死を巡る訴訟で名古屋地裁は国に賠償を命じた",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92SENuTTRyeGZoM2libTN5Nlk3d2pBdDFQSUstWTVQM0pwOTBLdHRWYjBGbmJieEpmWFN3YlBTc2VIY2ZFb051eERXTUtiSTR6M0xWcE5qTXdhVTBJT1dtU0haZG95Zw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-11 14:43",
+   "published_iso": "2026-12-11T05:43:00+00:00"
+  },
+  {
+   "title": "33歳の姉が「おばあさん」に 入管でなぜ死んだのか、問い続ける妹 動画",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONU9FMFBaZ2ZFSUZIVmptaHloOEctVTMzSWhMUXVSQmxLNzRHc3NReE9HRGpHR3FfbUxHdUZ4bTBOaGRJYldLa01DckFGOWM5aW5UeUw4U0JQTHRHV1phUVNWZHdXc0Y0eDBBRVRDQkgxanBiWlVCbWc5SGJHdV85ckppdkoyZVc1MGJsc1ZybDE?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-11 10:12",
+   "published_iso": "2026-12-11T01:12:25+00:00"
   },
   {
    "title": "ウィシュマさん死亡、入管に責任は 国賠訴訟、11日に地裁判決",
@@ -62,350 +406,6 @@
    "source_domain": "asahi.com",
    "published": "2026-12-11 05:00",
    "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "岐路に立つ外国人共生 後れる支援、高市政権下で進む受け入れ厳格化",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAzV29hRDRVOHFWNHN2MklVNjVUaVRuZnJpOUtIc1VXY1d0M3ZJMVBQSWtHRUptSW1lTDdTNGNIVGhqZkE2Z3NXcGd5M3RwM183SHY1VnRUelZXVlNMWTVlMzN5ZV9ROHFWQnV0RQ?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "ウィシュマさん訴訟、きょう判決 適切な医療提供か争点 名古屋地裁 [愛知県] [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95T2xDbjkxSmFrbWxMX0gweFIzNm5TeDlBVUtRbGFfSXpFNi1TNEtQOVVUWnROT09LRXB5SDhBRXppZVlkX0IxSlZMM0pSc0VOU0MzeUxwblRGVnN3RjQ3aHhydkJWRk0?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "収容女性死亡 入管対応争点…名古屋地裁 損賠訴訟１１日判決",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BNTZHb05TbzJkMGsta2RlVE1hVjZhZEZSeDRYRU1uQjltVjMtOWQ0RzVzSlFCOGx4X1VOS1pCT1duWmdQbnZlZjVUdXR0T3VZNVZPc05uWHRSV3BveGNQNktBU1JXUQ?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "北海道：小樽商科大応援団初の外国人留学生団員 朴宰完さん２２（小樽市） ：地域ニュース",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBSRnNRaUk2M2c2WGJ5NGtBZTllTDdoa3ZOU3o5NUlnLV82WWZGTHdqaTlLZUQ5aWRKcUY3Qk9xRkdQelpDdW9QLWhyX1VwclR6dE1lT1JkOE1fU2l5U0RtcHpWQUxnMks1OGpwUjZwRFhJcGl2?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "「人口総合戦略」先送り 来年3月末に 外国人政策と整合性",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KTW0zaGlhcVNNQWlsZ2xTM2hrU21sUV9QQlJxMXRKLXhrT1JRaDFzaWpCMVpJaHJ1TkY4cWNWUlE0NTlZQzdfWkQ0Z2FkWkxBeEFJZ01mWGxuQQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "冬のニセコ 外国人労働者続々 倶知安 リゾートで勤務 1カ月で1700人増 265人転入手続きの日も 役場は混雑、担当者対応に追われる",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9wakcxclZNT015cGVsd0ltUWw3M1kwY3JUNHNIWXBOVUxoRlVCOC1nTGt1TDQtS2tqUWU5bzk0YUJBaWt4ckZoZldieWUxcXoySGdRUUV2M1c?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "恵庭の多文化共生 指針議論 国籍かかわらず暮らしやすく 外国人含め策定委員会 初会合 交流イベント 互いを知る一歩に",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZTF1SGlYRjNBbmpFOWFHTTZPVnk4eGFla1hEdjBxdWdjUzI3a0pfYl9wYWxyX2o1Ry0xbWV5eGJjdkFDZ1hyT093TXVFVnR2cUxXOUxsTGNQZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "米国で散った中国人移民「ジャッキー」の夢、広がる追悼の輪",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40MGRINURUTVlUU3Z4NmlIQ2pMcXZ3cFBxc3QweXhCZXM3SjhPaDVKa2t0WEhmUHRhaGZsUlJ2TENZZTlVSGJGdW9mT2djd0F3YzNpLW9rY2p5Tm5aaFVuc1BlU0hYZi1hd1ZRVw?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-11 05:00",
-   "published_iso": "2026-12-10T20:00:00+00:00"
-  },
-  {
-   "title": "NY地下鉄で中国系移民が暴行死 危うい「アジア系対黒人」の構図",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GQnctbUxibXNnNkt1R1EzdzQ2WmUwNzVaYWpGeXpXSDNkUzVuUFdaRnJpMXlicFl4eGZ3V0d6Tzltd3lGcm1Uc3NrNjQ0ZGdmXzRLbWRrT0R1SHVNUlZHZU9MYThOdU1CMUVERg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-11 04:00",
-   "published_iso": "2026-12-10T19:00:00+00:00"
-  },
-  {
-   "title": "33歳の姉が「おばあさん」に 入管でなぜ死んだのか、問い続ける妹 動画",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUGcwRnRUeUlIcTJnQTdFVGFSTTVNRElXLVlUR1NESWd0NDBlSzlvcGVPd3hyMGJQYXF5bTdPTjF3RDJuODN1eG13c3BwNXgxN0Jld0hXa2dIMU9FREMwcGhWZnE2R3kwWEx2MDJCdjBFdHh6eHd3Sy1fQlRBdHpBUEY2cVhEazJFZ1NCRVVjWHQ?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-11 00:19",
-   "published_iso": "2026-12-10T15:19:04+00:00"
-  },
-  {
-   "title": "「人口総合戦略」の策定、年明け以降に 外国人政策の影響踏まえ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01dlBVa3gtRUFWbmc0U2V6b09zNjFOeXdENlk3VFdOMTgwaXBGU1o0ZzJKU19PVk9JVDNfbkpIMmY4UURxeDVXWU9DVUhCUnBaaEdiaElQY0dRNXp0bndTdVNqUjdzTXJ5?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-10 21:00",
-   "published_iso": "2026-12-10T12:00:44+00:00"
-  },
-  {
-   "title": "ニセコ地域、外国人労働者の転入ピーク 冬のリゾートで勤務 1カ月で1700人増",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5OaE1IZVZxWTJ1MkFmX20zV3dwTzNWOVRpTUhUOUhZTlZxMENTT1ZhWllRM1o4ZXphMWlNQjVNTHRCdXl2aHJ5S1ZoMm9TOGN1SzN6NjJFdFFCZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-10 20:56",
-   "published_iso": "2026-12-10T11:56:32+00:00"
-  },
-  {
-   "title": "ベトナム人技能実習生2人が死亡した「立ち入り禁止エリア」の三国防波堤 福井県が侵入防止柵や看板設置も侵入者が後絶たず",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8yanJ2bE5JR3Y2cGhmNFZxZjNwTU05MURISHF6dkNIMW5KVHczMER4TDRBWFFVUzFWSjFycWh4ZEQwZ18yX3dvYkxNX3VNQQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-10 20:36",
-   "published_iso": "2026-12-10T11:36:00+00:00"
-  },
-  {
-   "title": "人手不足解消なるか「安心な運転で送りたい」外国人タクシー乗務員がデビュー（2026年12月10日掲載）｜KYT NEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObmladmtmZzhONG43Q245QnIwVlhxOWJ3Z0pRdmthNUl5OVpvTlFoZjdONnpnejllNmVGX1BubTJHOGVEVkVzSVBkODhZQXpMVURFWUo1bVJGWWticjZYVXhQeWR5X1g2ZWVNbGFIYV9hS2p0WHhzVE5uUHVmVTB1dVNHallFV1U?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-10 19:22",
-   "published_iso": "2026-12-10T10:22:00+00:00"
-  },
-  {
-   "title": "国内で働く外国人をめぐって「制度」が変わります…2027年4月から「技能実習制度」が「育成就労制度」に…国内の人手不足に対応、人材確保と育成が主な目的「前向きにとらえています…」 | SBC NEWS | 長野のニュース | SBC信越放送",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5uWDhYUW9SMXdNZ1Q1T2NTQV9YWkU1YUNpVWVVLTlpcFViaE9FWkdPV2Y1cE9iSjBKWXRmSElkbmVUOWZjVXVWcUtxb0ptaHpmWFZIcUZpaVlGUQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-10 18:16",
-   "published_iso": "2026-12-10T09:16:00+00:00"
-  },
-  {
-   "title": "人口戦略策定は来年3月末に 外国人基本方針踏まえ検討",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rQktyU3ZPZmxqeHlHMFBQc3A2ZVRxbF8xTEVqd2FPdUhCeXFua1IzeTRlNnZpQTRjc3Vvb3Y0eGJDNkVEeGZyRjhxOHBDTUlJczQtUURNQk9LUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-10 18:14",
-   "published_iso": "2026-12-10T09:14:25+00:00"
-  },
-  {
-   "title": "D－51やハンサムなど20組が出演 共生社会の実現目指すコンサート 那覇で12月13日",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0tRUgyb1JHVFh3NWtCUHFZQ1owcUVRcXA0LWhBMDBQaFVQdzNRYWU3bEJsZUZzR2cyRFFUTkYwWEc0WnZvMTd2YjRoQQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-10 18:10",
-   "published_iso": "2026-12-10T09:10:00+00:00"
-  },
-  {
-   "title": "政府の人口戦略、策定を3月に延期へ 外国人政策めぐる調整に遅れ",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BMFo4N3c3eWJXcTFUY0lyU09BdnItdmtVd2tjQS1GeldxTzNoSmY0S1FtRWZUVjFFdzdKcThRU1FlYW9QODFYcFFDbG1SdHV2RWJXMEJ5bjZ5ZG5zdEZ5LU5LaGlraUFIRWtqVQ?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-10 15:54",
-   "published_iso": "2026-12-10T06:54:26+00:00"
-  },
-  {
-   "title": "東京メトロ、初の特定技能外国人4人が業務開始 車両・軌道整備行う",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE91S3MzdzVIc1lrZjdZcTlwOXJCS2VLUWhmdXRFWDBsN2NPX1NHQkNiZ1gyUHJ4QVNYaTRsdy1lQTBPUTBzS2hrM2F0Z1pKS2pLaFctWlJhMWpFT2VMODRIb3lpUUtpWEh5LVgxQg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-10 15:15",
-   "published_iso": "2026-12-10T06:15:57+00:00"
-  },
-  {
-   "title": "外国人の「働く」幸福度、全国4位→40位に後退 「不法就労者数」は最下位 県独自の指標調査",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBmZ3JGZ3k5cjZTa0REa0trUzJrelFzWEJCMjFoam45MG5QSGh5YlNZd3dUS2lQM2RYVFh1VEwySndrV3M2c2VkazZ5MDRrQzR3Qktv?oc=5",
-   "source": "東京新聞",
-   "source_domain": "tokyo-np.co.jp",
-   "published": "2026-12-10 07:47",
-   "published_iso": "2026-12-09T22:47:17+00:00"
-  },
-  {
-   "title": "外国人受け入れ、「適正規模」を推計 群馬県「急増で不安広がる」",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtUzZ2cGtyV1N4YjhZWU9hX09sQ21MOEtHSjhxRW9raVJLVEJiTGxpYnB0SnYzUENYaUZmTUx2R1lsSlprREM0SDdvSGk5bTBGNkVrNTl6QnZESkVzV241VEEzYkpmdGs?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-10 07:00",
-   "published_iso": "2026-12-09T22:00:00+00:00"
-  },
-  {
-   "title": "麻生幾さん「リスク回避にならない」 外国人県職員採用取りやめ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9YRDd1Q3Q1MnJuQXZsVUt5OFE5SjREQzZCR2MtYVhhWG9uVlVDVkloMERyLUtpM19hRlBVb1k0U2RfbzlvcnhKMGV1bkk0NDhJMzR6WjRtTW03dUpybTBHUlFzYjJpNU54?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-10 07:00",
-   "published_iso": "2026-12-09T22:00:00+00:00"
-  },
-  {
-   "title": "米国では移民・税関捜査局（ICE）に抗議するデモが絶えない＝3月、東部メリーランド州ヘイガーズタウン - 米の強硬な移民政策、矛先市民にまで･･･ 拘束500件超、SNSにも監視の目 - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TNDN3SS1HSHFRQmV4UDVWaUZSSHgyNVBlakVmbDF0a2RFdEFvZGRGMTkxQnZNTWtqMXVBdkE2d190RU1ZNlJHUVhMUjdqRzZmYlJCVlNKbw?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-10 06:33",
-   "published_iso": "2026-12-09T21:33:34+00:00"
-  },
-  {
-   "title": "米の強硬な移民政策、矛先市民にまで･･･ 拘束500件超、SNSにも監視の目",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXM2FmS2kyMFQ5eTl6LTVIR3liVEZoVHUzb2RTMVBwckhLaDlEa0NPY2gxelJucDhMdE0xMVRnSUV3bUlfQnh3dHRpdWQxU1lpYktTalpB?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-10 06:00",
-   "published_iso": "2026-12-09T21:00:00+00:00"
-  },
-  {
-   "title": "33歳の姉が「おばあさん」に 入管でなぜ死んだのか、問い続ける妹 [愛知県] [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UN0pBWGZRRXVhbkp4TjZjY3h5S0pXY1RlbVB4ZHZTVW1MWXJpRWpJZ1hUSWV6OEhzcXNJcXVITmx3Um55NVgxU0daZGpOS3ZFMGo4V19VVUIzWEJveHl2UEx5X3JIZzQ?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-10 05:00",
-   "published_iso": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "title": "「外国人には頼れない」失った航空人材、愛知・岐阜で産学が育成奔走",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hTVhwaW9Tcnpia3BKU1Z6Y3R2U1B2eW9SV2xiOUNxU2ctaGNPVmdOYmxIYTBhVGhtUm5GdV9rZk14elBxVXlEdWFsZkRoZkFlMHV5aVZIcWVzTjhIRlJwTURSY095RWxSTXhIag?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-10 05:00",
-   "published_iso": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "title": "移民と社会：移民国家ドイツはどうやって寛容性を育んだのか 日本との違いは",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52NE01LVpmb0ZKRmtESWJXSjdjQlBzRnE4V2wwM0c0QjlUNVNyemt3MUpJV0M2M1JGRWpTTWoteTV1UzhOY1E0VEI2Vm9Hako0bzlJUzE1TWd3YzJZOG1UX2FuZ1ZKRkRM?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-10 05:00",
-   "published_iso": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "title": "「今年の写真」米トランプ政権の移民政策が引き裂く親子 「世界報道写真展」京都市の立命館大学で1月開幕",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53a1c3WlpNS1pjTXNic0JVZURCVEw1LVlMZmlJcUJuSU9FWHNPVzdpMHZPdFQ5dnFWazROTkZ1dmw4eGN4OE5xMkFjN2drSllFaWxIUF8yWXY?oc=5",
-   "source": "京都新聞デジタル",
-   "source_domain": "kyoto-np.co.jp",
-   "published": "2026-12-10 05:00",
-   "published_iso": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "title": "中国人移民の死、揺れるＮＹ アジア系へ暴力、抗議デモ",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lR25PS0JHc3Exb3dkODNZdnJfT0RwN0JNMmttYjR2SnRnMjdxT0RnVGR6b1VGS2xnaTFVc3pGNXJydWZJV0h3STNTWGEtNWRxSWR2b2xmNEJOYWt6?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-10 05:00",
-   "published_iso": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "title": "独「極右政党」議員が州首相就任、排他公約に懸念広がる…移民収容拡充や障害児教育見直し",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15akNXOTgtZ19MalVXOENGZF9DOHhnNHF0R09mU2VTekpDaUtrUWZPYVVKMEFIejVEUGt6cTV6bmNPWTN0TlBiYW9RVUZoN29WdG9XMDEwUEpUQnhKTTRDOFdB?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-10 05:00",
-   "published_iso": "2026-12-09T20:00:00+00:00"
-  },
-  {
-   "title": "米国では移民・税関捜査局（ICE）に抗議するデモが絶えない＝3月、東部メリーランド州ヘイガーズタウン - トランプ政権移民政策、米市民の拘束500件超 SNS批判投稿も監視対象に - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhTHU4MHBpeU82TmtxaW1taXZzck55T2Y1OFhCenlkR1ljMVRrZS1XYUloazZ3OC1SeE05N1ZDLWZEclN2TVlyRGt5SGZlVFh3QzZSUWVqcw?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-09 22:29",
-   "published_iso": "2026-12-09T13:29:47+00:00"
-  },
-  {
-   "title": "トランプ政権移民政策、米市民の拘束500件超 SNS批判投稿も監視対象に",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlcEhFTkppeDM1bGNHOTVBd204THRJbW8tQWhCak9icWJ4UHkyYWo3elR2TW4xUFFRWThjZ1JqcFU3Wk5nT2xoUno3NmpLejZBWWNkLTRB?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-09 22:00",
-   "published_iso": "2026-12-09T13:00:00+00:00"
-  },
-  {
-   "title": "「貴重な体験」 冬のニセコで外国人従業員が雪道の運転講習",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE40V0pyV251MlFsUGl3bGdBTGNhZXFPbEd3emYzMzlXRW45Q0dPYnJpd1E0dUVlT1FoNXhnQmN4ZGJ4MjRMdGRWdWhzaE9BSzdBZVpCYkswRnlMdw?oc=5",
-   "source": "HTB 北海道テレビ",
-   "source_domain": "htb.co.jp",
-   "published": "2026-12-09 17:46",
-   "published_iso": "2026-12-09T08:46:00+00:00"
-  },
-  {
-   "title": "「自国第一」の反移民右派、欧州政界で勢い 歴史教訓の「極右」排除戦略はもはや通じず",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tVy1YZ2ZKSndXWlpJb1NtMGI1REliMTBzNlF0N2FYdEZ3UXpwUWZvcHo0NjlyWURQTW8ySElORGNBdENrYU5lNE9EYlJSWWgwYS1MNE9qZl9mMXc1LUtlYVNjRmNHbkwzRTNicWVHbldMNURvbUE?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-09 17:19",
-   "published_iso": "2026-12-09T08:19:37+00:00"
-  },
-  {
-   "title": "北海道のニセコにワーキングホリデーで来た外国人に、日本の生活ルールなどを教えました",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA0WXBBcERQQ0ZFV1VHLXVEaGdyVnVnSzVzSlZmVzUxNWhzMGtvT2ZUTXhyazA5eVdWMmRhLUloNTdLb0E1WHVjbnBxNlA5WVJEQlVtTlFCSFlpWHItVFJfOHhfT2d0MDg?oc=5",
-   "source": "やさしい朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-09 17:14",
-   "published_iso": "2026-12-09T08:14:00+00:00"
-  },
-  {
-   "title": "ドイツで反移民掲げる「極右の州首相」が誕生 第2次大戦後初、歴史的な転換",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4RDN5Y0J6al9CMlg3MENLVDRIWlpCTjQ3dzBodUJqMkRPTGdtYTdNRWZoVzhwdmxFSXZCZG1neXRDN3Nha2tpejBDODRyZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-09 17:01",
-   "published_iso": "2026-12-09T08:01:00+00:00"
-  },
-  {
-   "title": "反移民「極右」政権が発足 旧東独にAfD州首相 メルツ氏「大きな転換点」と衝撃語る",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcmRHMmlHZW0xWDk1ZjRGMFN0dk95Z2VWVXNoWG1hem1TVGowTTRZR2dGXzFuX2NKMDE0NUhHMjhLY0dIYTZ5ZEcyLXBZam4wNHEwUUVaV01LUUdHaUpLMV9QQ1I4N2F0VEFVU0dYejAzVnVTVE5VemlzTjlZdmdSM05HOXM5VzVCZngzdw?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-09 09:04",
-   "published_iso": "2026-12-09T00:04:43+00:00"
-  },
-  {
-   "title": "日本語能力を重視「人材取り合いに」 近畿で外国人の求職登録増",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNkE1NFZHRHM2dWkxcmZZWllCeWJia0Q3ekNNRk00eTRjd3JMUDZlLWNHLWNsVEl0VnpNeC1mZzczSnpINHk1UEstbkxGUldtNnBnQU5jOGp3d0VRNFQzMDJhd0REVlZp?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-09 07:45",
-   "published_iso": "2026-12-08T22:45:00+00:00"
-  },
-  {
-   "title": "外国人の育成就労制度学ぶ 喜多方でセミナー",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaVUQ0d2lpVHQ3bXA2clgwUHFJV1NIVVVVd21XcEhhcTlqWmpxb185VVNtZGE0cDM3R25UV3hwejRkRDhwVm1CMnlTZw?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-09 05:12",
-   "published_iso": "2026-12-08T20:12:00+00:00"
-  },
-  {
-   "title": "技能実習生向け宿舎建設 遠軽・渡辺組 「良い住環境で自立を」",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JajV2T053SVhXRHR5ZmFoekdEYmxmX0RBenBnbUxjR1U5Snp1aVVQbGQ4S3Fsc3RiT0FRb3VQY0ctLXVJR3o1UkVtMXM4NUxqd2p6U0IyWmk2Zw?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-09 05:00",
-   "published_iso": "2026-12-08T20:00:00+00:00"
-  },
-  {
-   "title": "模索する欧州：ドイツに極右州政権 移民「この地離れる」覚悟 差別意識の高まり警戒",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlME4ybDl5S05mYXJrSVFMVEZQZEhnSlVsdU85T1FZMFcyaE1uVmxFSTE3Qkh1U1RYQWthbEVxZ0dNdVNpUFF0bDJqdHg3ajlqbjdrU0tXc0N0ZTRKVE15Mnc3N3YwRUNx?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-09 02:01",
-   "published_iso": "2026-12-08T17:01:26+00:00"
-  },
-  {
-   "title": "入管収容中に亡くなったウィシュマさん遺族「姉の正義のため、公正な判決を」 11日に名古屋地裁判決",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKc0NEUlRlMVRaWkY0Vm4yVGJuTHR1STZwVzlYdmFKdFFjRnFUdmtJS3VLdWxiTW1TZzJOakVoT05MNWhhVE9MVU52cU9NX2o3TGtN?oc=5",
-   "source": "東京新聞",
-   "source_domain": "tokyo-np.co.jp",
-   "published": "2026-12-08 20:14",
-   "published_iso": "2026-12-08T11:14:12+00:00"
-  },
-  {
-   "title": "「荷物をまとめるべきか」 ドイツ極右躍進、移民に広がる不安",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrYVNfdnJYcjdGWTJCRjV2Q0RNSElkbXVrdGpVOS1DczE5Z2trMGhQM3VWWFpSWFdwbDRtaWtVWXh0UlIzZHVhNFZvMkp1dTlHTmM3NHc1bktOYTZtQ2RqaWpQZDJ2VzRi?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-08 19:00",
-   "published_iso": "2026-12-08T10:00:55+00:00"
   }
  ]
 }
