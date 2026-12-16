@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T03:27:09+00:00",
+ "generated_at": "2026-12-16T15:02:55+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,228 @@
  ],
  "items": [
   {
-   "title": "小樽に留学生向け日本語学校開設 多文化共生学園が来年4月 道内産業支える人材育成へ",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE96QVRTamtqY1M0NjNWWHBVWVdaLXk1cF9VOFl3U1VmaDY3SnRUeTdTVTJSTGtId2pyY29JcnREcDF3LTJISVlLOWZ1OXlQRlVXZGgta2c0cExILUthR0RZRGd1QnA?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-16 12:17",
-   "published_iso": "2026-12-16T03:17:20+00:00"
+   "title": "訪日外国人客数 11月として過去最高 韓国からは年間初1000万人超に",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DdnB3WEtERmpOd0lPb0FTcUc5MjNFbmlFUEZuYXlPR3MxbVFZSjA1OG1BNElsVjdTYndjZXJoTDVKeXNTNkxWMXdiX1VoSDY4MHJCYlpwNHgtc3RaZ2J1Ql9laFd6cHJxZHhNdFlsVnZYZw?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-16 23:56",
+   "published_iso": "2026-12-16T14:56:17+00:00"
   },
   {
-   "title": "ウィシュマさん遺族が国に控訴断念するよう要望書 一審判決は国家賠償命令 入管施設で体調悪化も放置され死亡",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8zY19iR2tnWkFaMzgteG1uYzdQU01xYWozUHktU3RyM0UyVjBpWUNiM2RjUDYyLUlSa1hJeW05UVhvb1pMTWdXYkI5TXBlUQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-16 12:05",
-   "published_iso": "2026-12-16T03:05:00+00:00"
+   "title": "ロシア企業がAI使い外国人戦闘員採用か 勧誘文や渡航ルート考案 米大手3社が対策",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QSEdwVGxkeWgtbVR3VzRuUGU5OE5WTUhuQ09xUXY1UkRaV0NqMWstVjI2ZVRQbmh2S05JZUFGR3lUR0VVOVR3RlVTaFkwMkk3RFBSd2NQcEttdHZVZ2t4LTdNQ1BOUmRhSVBDSzBXUV9mQTk0SGpmU1J3?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-16 23:02",
+   "published_iso": "2026-12-16T14:02:53+00:00"
+  },
+  {
+   "title": "【やさしい日本語】「大丈夫(だいじょうぶ)」は 外国人(がいこくじん)にとって 難(むずか)しい 言葉(ことば)",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80VUt0dC1vTk1TNVBJRHR3MVJWUEdnRFNobklMZm1kOUNfVGw3NWRJX3o3M2ZleDNsUjVKMTN1cG9feUJXRGt4dnRoM3U1NEx5SXBGMFlB?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-16 22:00",
+   "published_iso": "2026-12-16T13:00:00+00:00"
+  },
+  {
+   "title": "ドイツのザクセン・アンハルト州首相、不法移民の強制送還進める専門部署新設方針…初の施政方針演説",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8yOTQ2dmhrWU8zWHdqbHRlbm1sT1JfQVkxZzByMDRydW5TdERyOXpzcVNnNlZldHZTWlZsTzV4R2xfNzhTRmZ1RndXRFN6RzZuaVBSRFZzbFR2MkF3QTRjTVl3?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-16 19:56",
+   "published_iso": "2026-12-16T10:56:00+00:00"
+  },
+  {
+   "title": "東京・銀座を行き交う外国人ら＝10月 - 11月訪日客、3・0％増 紅葉シーズン、誘客好調 - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LelNWdHh1STJBWUtvWXIzb3pET3dkZ3pka0dYcm5sZHRlTkZhTkc3U0VSQ3FLSmRYXzVqRS1ZQTlHWjA2RTVWUG83ejVjT2hpSHNlbnVyQQ?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-16 19:36",
+   "published_iso": "2026-12-16T10:36:05+00:00"
+  },
+  {
+   "title": "香川県在住の外国人は約2万人 2020年の1.5倍に増加（2026年12月16日掲載）｜RNC NEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkpFNUFLcFRhTjVLcXZQdW00R1FCU3ZmUVlweEtjNWhzMEJXZm45TndidGRDZ0ZacE9EU19jdWpmRTItT3BYUDdZdjh0MkVlZmJiWVhMQWhLaWJSV1REZEQ0c012Unp3UEVnX1dSOUhJZE5GX3YxZmlCR0pmdTB2Qnp5SmR1WVU?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-16 19:21",
+   "published_iso": "2026-12-16T10:21:00+00:00"
+  },
+  {
+   "title": "エヌビディアCEO、さらに複数の外国人女性と性的関係 米紙報道 [AIの時代][トランプ再来]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EUGsxUmJnVkJzcnRaRFNSREZJcDA5UnZnVjM3ZkNMcnNEM055UFptN1p4cjNkWlBYNDJMLVlyMmZJbUlIdzE2OXV6U2FmNzZlWjhGWDM2SWdsbFhHSHgyczk0TjY5bTQ?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-16 19:00",
+   "published_iso": "2026-12-16T10:00:00+00:00"
+  },
+  {
+   "title": "【動画】愛知県知事選挙、経営コンサルタントの山下俊輔氏が出馬表明 「移民政策を推し進める県政でいいのか」",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1OX3l5eWNEME56SmJ3YzF3UjBXdmd3RXNWd0N2R0F3T2h5MDRIRnVzaFMzbHQ2eVlKUDhhZVB5bnBIcmIxYy1IT21memFMQzJsOWRLRw?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-12-16 18:54",
+   "published_iso": "2026-12-16T09:54:26+00:00"
+  },
+  {
+   "title": "入管施設で死亡 「同じことを繰り返さないで」 ウィシュマさん遺族が国に控訴しないよう求める申し入れ 賠償命令判決受け",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Ya2RUMDBEM1BXVXRDT3pHNXcxN1c1RllmcF9GUWExWHFIM1VsS3Y4THRhVzgwODdrZFYwbXhxOHAtdlhxa0FSZ01DWGQ0RzZWcGFtU2ZCOA?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-16 17:40",
+   "published_iso": "2026-12-16T08:40:40+00:00"
+  },
+  {
+   "title": "ＮＹ中国人移民殺害、アジア系への暴力の長い歴史を想起「いいカモだと思われている」",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTm1Ub0d1ZlBhM1drRHN3WGF2TERFWFlkbjk2bTdTaFFqdGZVYmFkWU1GLW1TYXhKRGZYQVBJOGIyRnZucmFrZkhQLU9XNl9tUmFaWlVnendyci0zNG1Bd2IyVEFidw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-16 17:29",
+   "published_iso": "2026-12-16T08:29:00+00:00"
+  },
+  {
+   "title": "外国人の在留資格「特定技能」と「育成就労」について、ルールの一部が変わります",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUE5DYUFodURMZTg5MkhfNWNwbnNZSWgwWTZaeVBPREZ2b2szWTVIZmtlaURBbjVOQWN0RXdjOHYwd1lmTFk0cHdMaFFGVndkdzNjdUhPQ1REQ0wxc29EYjNjS1FDN28?oc=5",
+   "source": "やさしい朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-16 17:14",
+   "published_iso": "2026-12-16T08:14:11+00:00"
+  },
+  {
+   "title": "在日外国人が日本の地域づくり学ぶ JET地域国際化塾 四国で初開催【愛媛】（2026年12月16日掲載）｜南海放送NEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSGFCUzZYa2hRYm9McjFmREFKV3FZOGpfb1JxeDl5ckZ1eHJzN0xKOXlWYWt5aGxEWTExYWJNemJ4UlN1aE5UM29GREZQMGtnSDRCaEdkWUhiSWxZVS00bjRnM1c2MS14VTc5NnpRUGJ0QnhObjZjQkw5N1NsU0hUOUh4c1VJU1E?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-16 17:14",
+   "published_iso": "2026-12-16T08:14:00+00:00"
+  },
+  {
+   "title": "エヌビディアのフアンＣＥＯ、新たに外国人女性２人との性的関係認める…米議会が証言食い違いを精査",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5yQkNkVk82NHdGdXJQeGpoUXgyV0VKSnhIcDZxWFdERmU1MjltejRPd2dXNHVlR2RhV3pLa3liOUl6dzdpSm5CNHpWNlhncmNTT0NzT3RLbG0wZHdGRllSaWhKZEI?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-16 17:01",
+   "published_iso": "2026-12-16T08:01:00+00:00"
+  },
+  {
+   "title": "NY 地下鉄で中国系移民が暴行され死亡",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xOWgtakF2cWlJWW1lYVUza1FoVXZzZmtMbDNjQlhpcmdKUFdWZjU5XzlUcnpwNjRyMHV3XzJUc005VGdvcWNBQ1NLa1NJelMyUDNBY3Nn?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-16 17:00",
+   "published_iso": "2026-12-16T08:00:00+00:00"
+  },
+  {
+   "title": "香川県の小学生が外国人と一緒に、外国のクリスマスの文化を学びました",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZlZXUTY1TVVTN1FQeFBOX3dlM1IyY0RRLWVIZmdaRUFmOGNxbFJPb1RuWDVRZ2x5WDZkTHNyMExiOVVtWEtnNVIyVmVfRnc4VHZaNUdEUDBIRnFpYktvak1BZDVSSEk?oc=5",
+   "source": "やさしい朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-16 16:21",
+   "published_iso": "2026-12-16T07:21:07+00:00"
+  },
+  {
+   "title": "訪日外国人客数 11月として過去最高に 韓国からは年間初1000万人超",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4xZFdVeXRKUlhCbWZsZjFOWlRGYkZUbXl1OC1tVEdUZEZmV0VIUVUwX3JPOFFuaDBDMnNmZWhQRkNmYzYwT2ZsNHpyZ0hNR05ZMU5MbW5vaU5IYTN6aHNSdFVPWS1BOUo5aFVrclBkaEFCdw?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-16 16:15",
+   "published_iso": "2026-12-16T07:15:39+00:00"
+  },
+  {
+   "title": "１１月の訪日外国人客、前年比３・０％増の３６２万３３００人…韓国・台湾からが好調",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CenpZQUZWclB3U0hOMGh2UHQyaHl4RE00MlRsRWtCZFpxdllQZlctVnh5ejdLd3N1S0EyQnNRd3RFYTR5OWtib2pSQ2NaWVJiTFJTLXlOZEJrMWx2dG1qTGJpM3g?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-16 16:15",
+   "published_iso": "2026-12-16T07:15:00+00:00"
+  },
+  {
+   "title": "社説：入管収容死判決 命と尊厳守る責任問う",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fbG1uMlVlZVVkSVMyRDhHRDRUaVY1S2hEQ2stYURidWVNd2M3QWRxQ19JNlF1dF9XTm9ObFFwUmhGb1U4cTJLdDhOdVFMQXFCZkJBeGRtUm4?oc=5",
+   "source": "京都新聞デジタル",
+   "source_domain": "kyoto-np.co.jp",
+   "published": "2026-12-16 16:05",
+   "published_iso": "2026-12-16T07:05:00+00:00"
+  },
+  {
+   "title": "控訴断念、法相らに申し入れ 入管死賠償判決受け―ウィシュマさん遺族ら",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NTjBVS0F3aHJUTGZXNHFkNzBFcndUOTJMcUJCcmFJQW5Dd3RSUVNMeHZieVFmX0QzeGlhWm4tN0diTGVzNnZqaklzOTVTeXc3NHlOWEp2aS0wSW80VS0zRFlxbw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-16 15:31",
+   "published_iso": "2026-12-16T06:31:00+00:00"
+  },
+  {
+   "title": "金密輸に外国人トクリュウの影、香港で「仕入れ」大阪から「運搬」東京で「転売」…国境を越え役割分担",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MbXYtekxhVnN5N2R3OXVpemlDN2MxcXNUdGpUY0NIOVRxUkdHOG13OXM1ZXNHQ05DZHB1YVVKZ3RkWTMxazdCb19zUTBTRmN0a3ZXUXNiVFBMeHdubVdRZHI5M1FNdw?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-16 15:30",
+   "published_iso": "2026-12-16T06:30:00+00:00"
+  },
+  {
+   "title": "米ミネソタ州で市民に発砲の国境警備隊員、殺人容疑訴追 地元検察官 [トランプ再来]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56SDE1UVlsYUFKVVpTazQ4anN3M2l3X3QweWxnT2dGY0NRandmSXBvRjJmQ0tlUlhhTXp0WHNfaU9ub3NLMEVMTzl6UThjWVVKdk5Eb2FMU001ZFl6Tm9kc001Q2hpNm8?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-16 15:30",
+   "published_iso": "2026-12-16T06:30:00+00:00"
+  },
+  {
+   "title": "エヌビディア・フアンCEO 別の外国人2人と不倫関係と証言か 米下院での非公開聴取",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84bm5ZOUZzLWtpb09jNHMyVjdsR1ZXZV9pdGlQUFRWOTVGLVhfSmpPTFBDRU1fU3gtWDFzRXREMTB5aXhZRDB1UnVpV1FzOVJZNlNDbndlTQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-16 15:06",
+   "published_iso": "2026-12-16T06:06:43+00:00"
+  },
+  {
+   "title": "エヌビディアのフアンCEO、他の外国人女性との不倫関係認める－米紙",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FNE45aG9DTW4zd2p5VjdvaWhpaVkwal9Va0k1Wkpwb21PUFdJVjc5VGJmVWVrQ19iRmpiUmJPWFJ0N3ltb0FpbzV5aTF2Smx0ZFRBNDdZZXRqV0h2ekE1YmFwc3dyeUE?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-16 14:09",
+   "published_iso": "2026-12-16T05:09:00+00:00"
+  },
+  {
+   "title": "≪1/8開催≫ 新年！今年はどうなる外国人雇用！？",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SdmdibmlZSEhfTHdMbnRGX1NzdkhTeG1ZMTBDVEZ4OXRMazcyOU1LZWViODBUNHI2d3dlYTYyTWJwMTZMWE4zSmUxcEdiMkVLOE9Wck93?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-16 13:00",
+   "published_iso": "2026-12-16T04:00:02+00:00"
+  },
+  {
+   "title": "フアンCEO 別の外国人女性とも不倫か",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5xVTZxLS0wbV81TDF2TFg5QnFTclgtajBFTmlHcnVmSkhJbkpXODRzSnhHclRtbzlueWpIRUtOdU90cFhxSUF6SlczdGI5TG1pSk81MkY1cVZRQ1NaS3UtZTgyY0p0bGJvMFVUM2JfTFViUkFPcy0xR3NR?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-16 12:55",
+   "published_iso": "2026-12-16T03:55:32+00:00"
+  },
+  {
+   "title": "外国人や高齢者を避難所へ誘導 雄武高1年生がピクトグラム考案、町に提案 4言語表記、色覚への配慮も",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCOFRQUVFjTmlSdXFCWlVQOHAwbnlxLTRPMGUyNDVQSklMRUN5enJzNHFKeWlZTkQtS3NTZHNmSkhBSXJyb3RqSlZlVVJvWmE3YmJvN0JkaW5fUQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-16 12:50",
+   "published_iso": "2026-12-16T03:50:15+00:00"
+  },
+  {
+   "title": "NVIDIAフアン氏、別の外国人2人とも交際と非公開聴取で証言 米報道",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aYnUzR3hCTEFPUTYzMDRPVzRtVVNzQUhrX0FSMlZIUXJUTVctbVlNTzA0ZFRWTzhlRkJCQXlpS0Nsc2VYVjhvbTlzczJFeTkxTkJQSGYwLTZvQmEtY2hyNHdNVTcxMWE3R212Wg?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-16 12:39",
+   "published_iso": "2026-12-16T03:39:10+00:00"
+  },
+  {
+   "title": "小樽に留学生向け日本語学校開設 多文化共生学園が来年4月 道内産業支える人材育成へ",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE50UGxwbWh1WjN0NzM1clE0RkNjSEl6VU1vRGs5TVFiaWtKZklYRTU2eVpFbV9GZmRYamVVZXloekQtUkxNbzUtaFZqWQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-16 12:17",
+   "published_iso": "2026-12-16T03:17:20+00:00"
   },
   {
    "title": "別の外国人2人とフアン氏交際か 証言に矛盾も、米下院非公開聴取",
@@ -32,28 +240,12 @@
    "published_iso": "2026-12-16T03:01:19+00:00"
   },
   {
-   "title": "偽の書類提出しインドネシア女性を入国させた疑い 団体役員の男（71）を逮捕 山口・宇部",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwQnlTMkJYcmVScFpFWkx5N0xvMEt4NWtyNjRFV0xDTG5zcUZBRy02Q0FDaWJ4V1hFZDZOanJlZ2ptaWxIcFRtdjRxbU11S0VOTTU2SjlSZTc0bEU3NWRMSFZiRzNmUnc?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-16 12:00",
-   "published_iso": "2026-12-16T03:00:00+00:00"
-  },
-  {
-   "title": "外国人向け多言語医療ガイド「Japan Medical Press」、公開1ヶ月半で20を超える国と地域からアクセス｜医療機関の掲載募集を開始 - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1lUzRZczNMaXZUMHhmS0xpdkprNEFIV1g0Q25sWEFGMTg2NGVDRVY2MVRvRzkzQVd4bVVpZHFWMHhEVzk5anJiVjNxWWN6dGxyeVY3TjZpbw?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-16 11:41",
-   "published_iso": "2026-12-16T02:41:19+00:00"
-  },
-  {
-   "title": "独東部で不法移民「再移住」 極右政党の州首相が表明 難民申請者の就労義務化も",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiWnNiajNzckROMWhYRURPNXRqNGZNY3UxS3drREhEN0J5c2VqOGdHQnVVNkRJSm9RSkRXRUxObk50OHlOdF96Sm1rTFVJZ3pxVV9wVUYzR2YySDZGQThLbkRJSGhkLWNMUGJJbGk5T043UG9rUzFMcDln?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-16 11:39",
-   "published_iso": "2026-12-16T02:39:20+00:00"
+   "title": "偽造書類で在留資格取得疑い 宇部市の外国人労働者支援団体役員の男逮捕（2026年12月15日掲載）｜KRY NEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVW1GbmstRDlWeC1hdjBHSFlxY0ZJWS1ZcGZnVko3ODRZZHN2NnI3Tjd6d1dKdXVYQ04wX1Q2S1c4Uy16TU5GOXE3WjJWZHU4MXQxd0Y3bGV5cG1uaXN5NXZESldzUm9HRFJkOW9LUS1pRGNkR2ZmbHJKSEY3YlEwczh6WFhhVkE?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-16 11:53",
+   "published_iso": "2026-12-16T02:53:00+00:00"
   },
   {
    "title": "閉山後の池島炭鉱で技術を学んだ外国人は５７０人…インドネシア出身の通訳男性は一時移住「第二の故郷」",
@@ -62,14 +254,6 @@
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-16 11:30",
    "published_iso": "2026-12-16T02:30:00+00:00"
-  },
-  {
-   "title": "カープ、新外国人フェルナンデスと契約 小園海斗と坂倉将吾移籍後の左打ち強打者補強に 年俸は約1億2100万円プラス出来高払い",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SMl9zUEtGT2h3SDJGZnI2blJzMzNzRG5qZFJKX2VMS1F4MnU2Q2pMVnVNbzZwSFVjZnlQUTVLYVFzaU9RUm5vQmtBMA?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-16 11:03",
-   "published_iso": "2026-12-16T02:03:41+00:00"
   },
   {
    "title": "移民摘発抗議で射殺、捜査官訴追 米中西部州",
@@ -86,14 +270,6 @@
    "source_domain": "47news.jp",
    "published": "2026-12-16 10:43",
    "published_iso": "2026-12-16T01:43:34+00:00"
-  },
-  {
-   "title": "【入管収容死判決】制度の抜本的見直し急げ",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1oNXhzUkFtWDVlVVdhSnVzRHhYZmFBaUhMU0xybXVFTnByek9jMktQM2ZkV3VCaDlualpHcXVNMGNLWXNOaGZrSWRPNA?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-16 10:10",
-   "published_iso": "2026-12-16T01:10:18+00:00"
   },
   {
    "title": "移民当局職員を殺人罪で訴追 米ミネソタ州で米国人男性に8発発砲し死亡させたか 州司法長官が移民取り締まり強化のトランプ大統領を批判",
@@ -128,14 +304,6 @@
    "published_iso": "2026-12-15T22:58:00+00:00"
   },
   {
-   "title": "ドイツ 極右の州首相「強制送還促す部署を新設・難民保護申請者に就労義務」“100日計画実行” 分断深まる懸念",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBYVjdXRjFEa0dBV1dvMU51Tl9vczVjRFhjTHN1QlY0ZXVrd2Zval8wSWxyTDBJcHM4NDJ4cUVoYktpc1U1UWEzSFd4ZERSWmRJaVVfd29uVW9TdmtjRnBSQ2FSTU9tUHNvYWk4bDR0cURXSGlh?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-16 07:13",
-   "published_iso": "2026-12-15T22:13:21+00:00"
-  },
-  {
    "title": "ドイツ東部州が不法移民の送還部門 極右AfD州首相表明、実効性は不透明",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pTlJYeTBpQkJBSmxuTmdvMGhod09DS3NKR3RJMWljRXNtYkFvN1dLN05SV3RnM2RIdHNyOUJqQkxDYVRUMHUzR0xTV0xuS1hwMTVKaHVocFp1SW5SaDQzZWI1aTJtbDY4RzlGTQ?oc=5",
    "source": "日本経済新聞",
@@ -144,20 +312,28 @@
    "published_iso": "2026-12-15T21:49:13+00:00"
   },
   {
-   "title": "入管収容死訴訟 人権意識の希薄さを断罪",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5yajdmX2g0bHRKc3k3eWxsMC1IaG1admhMNm1vd3BvR3RLOExlbmE0OVNvMUFVUlZNN0M0RGg3ZmdwV3NoNVM5dm1GTQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-16 06:10",
-   "published_iso": "2026-12-15T21:10:00+00:00"
-  },
-  {
-   "title": "［佐賀県］外国人との接し方 実例から学ぶ 鳥栖・基里中 ブリヂストンが出張授業",
+   "title": "外国人との接し方 実例から学ぶ 佐賀・鳥栖の基里中 ブリヂストンが出張授業",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LQ1VWNExRM0Z1Z0lUR2lwU0VncV9ORDA5MW8yWExXZnhTMjBEN0Y5MUJOdWN1ZHhZX1RubHF0Y0NHU1BKOG9abFdpbHFWeUFLSmY5TkF3?oc=5",
    "source": "西日本新聞me",
    "source_domain": "nishinippon.co.jp",
    "published": "2026-12-16 06:00",
    "published_iso": "2026-12-15T21:00:00+00:00"
+  },
+  {
+   "title": "外国人向け防火啓発チラシを津市消防が作成 4言語で表記、子ども4人死亡火災受け",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QZW96VzduaGdQQlVQd3l4RHdVWktvUlJlUkhVUEF5QUdqTV9weTJhZEdqODhQRXB6d3NKbnF2Uks2T3VGOWZlazZpMjN1MmRPNkJWdQ?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-12-16 05:05",
+   "published_iso": "2026-12-15T20:05:00+00:00"
+  },
+  {
+   "title": "日本在住の外国人、ディープな歴史に浸る 春日井市の太清寺など訪問",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9QM1FVWlJxZnlLMElwYVVVUS1YMmhZSlpxQmtwa2t6QnBmdVM5Q3VsRW90YnZmeU9OUTZsRkNaaXIwTzVZV1Z2NTJiaGNyNGg4a0xGNg?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-12-16 05:05",
+   "published_iso": "2026-12-15T20:05:00+00:00"
   },
   {
    "title": "（社説）入管施設での死 人命と人権を守る責務",
@@ -176,12 +352,12 @@
    "published_iso": "2026-12-15T20:00:00+00:00"
   },
   {
-   "title": "在留資格：在留資格 運用一部改定 特定1号・育成就労 上限123万人維持 閣議決定",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE55U2dPTE1aQzU0NFF4QVpwcE5MQ1FNQy0zMHQ0Y3ZrWjZPWk4zUnRkdEtGdFl0emZEVFdXemhhYWt4WEtjUDFoUW10Wmx3UzRZbGxDcEtjUU1rZGFUVjVOUWpkZVJKdU9m?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-16 02:01",
-   "published_iso": "2026-12-15T17:01:31+00:00"
+   "title": "独東部で不法移民「再移住」 極右政党の州首相が表明 難民申請者の就労義務化も",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBiWnNiajNzckROMWhYRURPNXRqNGZNY3UxS3drREhEN0J5c2VqOGdHQnVVNkRJSm9RSkRXRUxObk50OHlOdF96Sm1rTFVJZ3pxVV9wVUYzR2YySDZGQThLbkRJSGhkLWNMUGJJbGk5T043UG9rUzFMcDln?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-16 01:34",
+   "published_iso": "2026-12-15T16:34:53+00:00"
   },
   {
    "title": "同居人切りつけたベトナム人技能実習生を家裁送致 札幌地検",
@@ -200,36 +376,12 @@
    "published_iso": "2026-12-15T11:29:53+00:00"
   },
   {
-   "title": "＜社説＞入管収容死判決 責任自覚し抜本改革を",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUU1Jpc1FDOGhXRVFZT09JLXlQcjVvdmVFcUxobU9YQVo1VkJYNEhJUVpEc09Ka2VJeWZfSGpudGRsV0lfbDBsOVR6a1AyaUlYLUpmMmZRM1VTQQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-15 20:00",
-   "published_iso": "2026-12-15T11:00:00+00:00"
-  },
-  {
    "title": "静岡銀行、浜松で外国人材の採用イベント 外国人採用支援会社と共催",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kT2t1aFotMENHenR3d0JLOXRjZl9lTUdNejZVNXpidWtHR0F4c3Rhc1BfQnJaZFJvdGtTZ0dyc2N5eG9TRjJfb2xVR2IyLUlKYzRmRi1yZ20wZDRSM3hKcG8ycmdORXBzVlBsSA?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
    "published": "2026-12-15 19:30",
    "published_iso": "2026-12-15T10:30:13+00:00"
-  },
-  {
-   "title": "3割が外国人受け入れ 名商が企業にアンケート：ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LZkFLOWVhanBzVXFURjJoRGpVYlFVR0hMY29vQmdQM1U3UlpfT1Vhb0x4YjY1N2lHZ2hlWHZYX0pQeTlPWmN0X1NkOG1HQmtCamEyTnlGNlJudDAzQkNN?oc=5",
-   "source": "中日BIZナビ",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-15 19:04",
-   "published_iso": "2026-12-15T10:04:35+00:00"
-  },
-  {
-   "title": "「ここ日本？っていうくらい多くの外国人客」世界遺産登録から30年の「厳島神社」がある宮島 現状とこれから",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB2NDFvZzA5VU11U2gxeUZqMEpFSWRrcm8zMWlzMEJHbUVvNklEX1NVcFZQQmx1YWczeWFCNTlteF9uT2RselBqX1ZscnByQW5KUXVoVFZNT3FFQQ?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-15 17:53",
-   "published_iso": "2026-12-15T08:53:00+00:00"
   },
   {
    "title": "入管で亡くなったウィシュマさんの家族が、国に再発防止などを求めました",
@@ -248,164 +400,12 @@
    "published_iso": "2026-12-15T08:06:00+00:00"
   },
   {
-   "title": "湧別で外国人と一緒に学ぶ防災ワークショップ 非常食試食やベッド作り体験",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBiZWdZQUlNZDFPSzkzSE1JcElYODJ2aDFFSGtITkZlMVphemtLZkpmUE1YVGJvUHg1VGpFSWFrLW9CRklkRms3RzRVN2RQRnc1ZTNXOFZ4V3ZEQQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-15 15:10",
-   "published_iso": "2026-12-15T06:10:11+00:00"
-  },
-  {
-   "title": "外国人が安心して働ける体制を 苫小牧で企業向けセミナー",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9LdDU5MmJuMm5RN1haNWpwZkZXMlJ1ZVU5YXI0VG5LZ0xJU2JjSTUzWFhJYzZMUWxjZUhVWHI1ZUhxOEEzMzNURlZBRkpNMk9IUTh3NUtkWEpJZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-15 13:14",
-   "published_iso": "2026-12-15T04:14:06+00:00"
-  },
-  {
    "title": "米NYの地下鉄で“中国移民暴行死” 少年（17）を成人の裁判所で審理へ（2026年12月14日掲載）",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdFZia0ZIQ0JrX1pGcGROVHlpWVpIVzJ4d3ZjNEdORHEteFM5WEktRGw5eGNmaVZJaWQtVFYwMFY3WS1RYlRNT0oyYTdKZWVGMkZxQWFYeUVVZkRlNU5XTl9qZHU1VFdWSXhkSVFfdF9ZbVFRV0ZFdm9ZekZBb2xIQVdFV3A?oc=5",
    "source": "日テレNEWS NNN",
    "source_domain": "ntv.co.jp",
    "published": "2026-12-15 12:23",
    "published_iso": "2026-12-15T03:23:00+00:00"
-  },
-  {
-   "title": "外国人労働者の育成就労に「空港グラハン」など追加 井林国交相",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Y25oTkdfMUREWjQwTU9FdGh5bFhrRUNuUUdSckZBNFFrUWpyOS0xNFZWOXBmU3FuQjFLOVBDRjlNc3YzY0VVaUdDSE1vVWNUN00taVZwZEtGWVFzblBKY0x4NDV0STB3?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-15 12:01",
-   "published_iso": "2026-12-15T03:01:40+00:00"
-  },
-  {
-   "title": "米ニューヨークの地下鉄で中国人移民の男性死亡 “主犯格”の17歳少年が無罪主張 全米で抗議デモ、遺族への寄付20億円も…波紋広がる",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBoVkN5MExKOG16b0VRa3BKZnVYajdnWUlUMXVGM3BHQzdTNkY4eGJFZnZ6SjJDQ3dsRVRHUWdwNi14TVR6M3dFR2dRX3NMY0pjUjEzOXNYcw?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-15 12:00",
-   "published_iso": "2026-12-15T03:00:44+00:00"
-  },
-  {
-   "title": "世界のクリスマスどう過ごす？ 香川の小学生、外国人と交流して学ぶ [香川県]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJZ0NSNm9QOU15VXBMYVJkSm90OVM2YllsVllCcG43Q2FUODE3RTZyVGJnMUw0Q0NyOERhOEc5Q2FQcEN3Q2VPUHpfMHVuLWNCQ1l3MWhVM2RCeUtsdlJ4dkZSSmNYNm8?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-15 10:30",
-   "published_iso": "2026-12-15T01:30:01+00:00"
-  },
-  {
-   "title": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yYUt3cFhxQzVKMGRud2lVaFNzX2hXdllLLXVEcE1PZ1VvZlZPWmJLWENKcmtueS1Nb3NyaVNMWHpkZS1hYWEtNGRBVEVkVkxCbXNSWFVUb25vR083QXg3UG84TEZPRVk?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-15 10:02",
-   "published_iso": "2026-12-15T01:02:14+00:00"
-  },
-  {
-   "title": "外国人労働者受け入れ区分、介護施設給食は「外食→製造業」に",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vTmhVanB3ZGwxaG5KY2laWndHZDNMUG9OZU1GQ2tsMGx2Q2tLLXgxZ1ExcGZuVldEQ25NV0J5TVkwR21BclRzZVBtcHBfQ1lyQ0dmcTItY3ZWem9DNTQ1NVJhMEZ6TkYxNEpEWg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-15 08:45",
-   "published_iso": "2026-12-14T23:45:00+00:00"
-  },
-  {
-   "title": "特定技能・育成就労、運用見直し 給食業の受け入れ再開へ",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nY3FXeTdhOXFGUFFTQW9ZbTJzSGdPX1ZoUXQyaHZGQ2VFYjdYZm1jVVFSN0FnSHMyVUx2Z3dfYjk0dW5lbFJrTW9BY005MFp0UllOLTZKTUQwbTBKa3NRbXViVQ?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-15 08:39",
-   "published_iso": "2026-12-14T23:39:00+00:00"
-  },
-  {
-   "title": "特定技能・育成就労の運用方針を改定 「給食」は来年4月再開へ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TVDFYbXVJZmI3aWJ0NFFyYlU0c2tJaFdpMHcwUWdmUEFkSUQyWk5KakhpamV2b3JMQnFrUnBRNkVvQmE3MW9JNDlCOGpkZFJBWGZSZEdSc2JSTW1KZFF5bDB0RHlVZFFM?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-15 08:31",
-   "published_iso": "2026-12-14T23:31:14+00:00"
-  },
-  {
-   "title": "3か国語を使いこなすタパさん25歳、初の“特定技能”バス運転士候補に 西肥自動車に入社、ネパール出身",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zYzFnbjd5WkxBRWhVdXdLZml1N0hFeXFVdE9MRzNjTVVIOW1TX2pKU194RFdZMi1pZDdJeWZJNl95OFV1elBSWnZlaUI5VklGeHdMTW1Ldzl5Zw?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-15 07:26",
-   "published_iso": "2026-12-14T22:26:00+00:00"
-  },
-  {
-   "title": "3か国語を使いこなすタパさん(25)「信頼してくださり感謝」\"特定技能\"バス運転士候補に 西肥自動車に入社、ネパール出身",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xb1JjNGsxRXI0UjVmaWlwM1d6VF9GMEk4MklWamdkVmlnSEYxRWxJcF8zMEM0MFdOa1p6QzNHc2VjUE9rb1QwTFVILWluUHdJb2FPQkpBT3VtR0RyRzNWa1kxNG9hTzA?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-15 07:26",
-   "published_iso": "2026-12-14T22:26:00+00:00"
-  },
-  {
-   "title": "参政党、統一選へ外国人・反グローバリズム前面 茨城県議選で初議席",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5LakE2Yy1WQkpYbno5MTZoVkpOazdtcXZleXcyMndHSzlvcjRJUjJzeHlUVDhIQmhjblBsRFVFQ2pubXAwUTRkbHJwX2xSZG1RQWRrUm1RMVZYNVVyUnp0RklsX2NUREw1YXpwTA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-15 05:00",
-   "published_iso": "2026-12-14T20:00:00+00:00"
-  },
-  {
-   "title": "「黒人対アジア系」あおる投稿拡散 ＮＹ、中国人移民暴行死の動画きっかけ",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE41WHBWc3E5dzVrQnItMXE2SXk5VGRtNE1kOWJVQTdRZ1pBeUxlZ2Y3d1R4XzdHNDQ4OFlheDdyUWFLUmd0R0JfTUFQTDJ3X3MwNUtfcHJNX0sxWW50?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-15 05:00",
-   "published_iso": "2026-12-14T20:00:00+00:00"
-  },
-  {
-   "title": "ウィシュマさん支援団体が名古屋入管に遺族への謝罪や再発防止求め申し入れ 12月11日には国に2600万円余の支払い命じる判決",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DaDAxVi10X1JlenRtQmdhUzAxblR2aU1RdHQ2X2VFeGpxemRUU3hFQ25UN3Y4MWFJeGNMblZpRkdKcmVLNG5McDVtX3RKU1pqdHBqYWtQYw?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-14 23:43",
-   "published_iso": "2026-12-14T14:43:20+00:00"
-  },
-  {
-   "title": "深刻化する運転士不足の救世主に… 県内初「特定技能の外国人バス運転士」西肥バスが採用《長崎》",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcktid1BoUElfWFMtNi1fVUhtM3ZjcDV5VENUcU1FcXc5WjFmejVQVE45blJQQW1Rd3liaXIwTTRVUzRSQ2JjVHJEVUljWmtwRFVsRHpxVmluVENVbFJydGVpRjRWQWp3bVlYbG12NDRUSG9PcUtWUXhEeWVtTUVqN00wWkNJX00?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-14 20:00",
-   "published_iso": "2026-12-14T11:00:00+00:00"
-  },
-  {
-   "title": "ウィシュマさんの遺族らが法務省に申し入れ 「判決を受け止めて」 [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BblJPTUNZM1Y5d0JISXVOblpyZWVMdEpSM19OVEU5RmVRdkxBTVhhNTlqdHVQSjNFTVhiS29ZbUNxbW5Mdml6bTdSUC1UaXQ0MENqOFVfNWJWOEFiUEZXdHV6dXBFaUU?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-14 19:15",
-   "published_iso": "2026-12-14T10:15:00+00:00"
-  },
-  {
-   "title": "【金沢ワンダフル】外国人観光客に“まだ知られていない”穴場 魅力あふれる金沢の美術館を探る（2026年12月14日掲載）",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zamg0VFlZZEgxZENwQk4xNU9PLVZIUzV5NHpCWkJDZ3hkT3lfNWhNZWFWODNwNGwyN3FOVDZEOFM3VVFwZ3htRm0xLXNTQ2RiRl9zZnVtNk9mM1FPcTUyMEJ5S3ZlN2RxdHlVOUVsZUl5ektnUENNdF9KSQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-14 18:58",
-   "published_iso": "2026-12-14T09:58:00+00:00"
-  },
-  {
-   "title": "ウィシュマさん遺族、法務省・入管庁に謝罪や再発防止措置要請 入管行政「いろいろ改善されていくと思っていたけれど、そうなっていない」",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4zVnFJSDRuRU94RHJHMERxNFBKaDJxQzJzcjhCclVMNjU0RDBzTmg0cHBQRHVTSURsSTRaZEx4NzdydjRZM3RLSWkwYmJEWFY4OFlTMg?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-14 18:27",
-   "published_iso": "2026-12-14T09:27:25+00:00"
-  },
-  {
-   "title": "ウィシュマさん遺族、謝罪と再発防止を法務省や入管庁に申し入れ「しっかり考えてくれると信じている」",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3cUtRaHNIajRlZ1o0N2NtWDVpUzVVS2J3Z3dpSkd6VXpQdVd3SFVPYXR5UUFFaDIwMGk5dXBkb2xCRGl3V0pGRm9lTmlIT1o4aEVB?oc=5",
-   "source": "東京新聞",
-   "source_domain": "tokyo-np.co.jp",
-   "published": "2026-12-14 18:20",
-   "published_iso": "2026-12-14T09:20:05+00:00"
   }
  ]
 }
