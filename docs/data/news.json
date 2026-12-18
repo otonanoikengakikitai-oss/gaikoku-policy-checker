@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T13:38:02+00:00",
+ "generated_at": "2026-12-18T18:37:51+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,28 @@
  ],
  "items": [
   {
+   "title": "子ども7人 女性8人死亡 不法移民船がイタリアの島で転覆 死者不明今年1200人超",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xY0RYSzZCM1c3NzJ3b1NubUpGNTNXb29HV1RnTjNhNVJNSVZjOUIxU2hNRmFwSHZCNW8zNTNRYmlORFVObVlEd0VmY01UT045VnFEYVZqQTdrcmpBODNiSnpIamppblJQcEZ5U0MzeHIycnd4aDktOE5B?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-19 02:07",
+   "published_iso": "2026-12-18T17:07:12+00:00"
+  },
+  {
+   "title": "外国人剣士が武士道学ぶ 全日本学生剣道オープン大会、19日開幕",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5FTDJPSjlUVnl6MU9BTUs2bExvYzNhOS10ajRWMFByWGE0eTQ2OUR4eDYyc3cxUDBiTGZlNm5tRXJBNTM4R2pSRHlaWW5Jc25Fa0h2VE11eEZzc2VhTGlUdHRvaHhhVGZn?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-18 22:58",
+   "published_iso": "2026-12-18T13:58:41+00:00"
+  },
+  {
    "title": "【事件】技能実習生として入国のベトナム国籍の男 不法残留で現行犯逮捕 東広島署",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44QVRrcy1xcm9zQW1IREUzNWNyVUh1M2s5WnM3eW80Z0dJRXhvZGJxeEFNamxHVHpIeVBqdnF0SzZfd2ZGTmRzcEl1OA?oc=5",
    "source": "47NEWS",
    "source_domain": "47news.jp",
    "published": "2026-12-18 20:05",
    "published_iso": "2026-12-18T11:05:05+00:00"
-  },
-  {
-   "title": "米への移民が72年ぶり流出超過 トランプ政権の厳しい移民政策が影響か",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1HX1JzMzg0WTVBdjM4ZzVLY2laYkF2Wl9GMm95UmJ5a0M3YnNSbWZWclhoOHVxTlBUVllOM0MxUzVhY3YyWjN6UlU4U1lCS2cwZjdldmVab2xBYW9ud1FCZ0xoajllc0RHOXlkYWwtNVFMNzI3OXFYM0JR?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-18 19:36",
-   "published_iso": "2026-12-18T10:36:13+00:00"
   },
   {
    "title": "外国人市民が住むこと「好意的に感じない」５年で２倍近く増 多文化共生推進図る大垣市のアンケート",
@@ -72,6 +80,14 @@
    "published_iso": "2026-12-18T08:57:00+00:00"
   },
   {
+   "title": "入管で亡くなったウィシュマさんの家族は、国に控訴しないよう求めました",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaR1R1eVBndlVVOEZOaGZOclVvVmNtZjFzTmdXd3JZOGFuSlBUcWhWTW1taTdjdldkaEMydURNUUM2UHUxdXV5TFZZSUUwdXdDN2JsSG55ODhna2JxVzhKdnp4a0EwaE0?oc=5",
+   "source": "やさしい朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-18 17:14",
+   "published_iso": "2026-12-18T08:14:14+00:00"
+  },
+  {
    "title": "日本語教育１１２億円で調整、来年度予算",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RWHdPNzdVODBUTXM0SWNHWlhpV1BJaWNwWGpYdUFnR0lZOFJobDZEWS0xdUNtVEstNU9xWklwZlV1dGNnLXNQQlk4cnAxRkwyRkxzLW9WVmw?oc=5",
    "source": "京都新聞デジタル",
@@ -94,14 +110,6 @@
    "source_domain": "jiji.com",
    "published": "2026-12-18 14:46",
    "published_iso": "2026-12-18T05:46:00+00:00"
-  },
-  {
-   "title": "入管で亡くなったウィシュマさんの家族は、国に控訴しないよう求めました",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaR1R1eVBndlVVOEZOaGZOclVvVmNtZjFzTmdXd3JZOGFuSlBUcWhWTW1taTdjdldkaEMydURNUUM2UHUxdXV5TFZZSUUwdXdDN2JsSG55ODhna2JxVzhKdnp4a0EwaE0?oc=5",
-   "source": "やさしい朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-18 14:32",
-   "published_iso": "2026-12-18T05:32:30+00:00"
   },
   {
    "title": "＜学びｅｙｅ＞日本語教育、高まる重要性 札幌の外国籍市民、10年で倍以上",
@@ -134,14 +142,6 @@
    "source_domain": "tbs.co.jp",
    "published": "2026-12-18 12:10",
    "published_iso": "2026-12-18T03:10:00+00:00"
-  },
-  {
-   "title": "過去最多！2025年の熊本県内の宿泊者数約844万人 消費額4196億円 外国人は2年で倍増",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhbmhIS1M4azZ1LVJRd2pJRlBQeldFMUlwdGdibVRST0N0Y2RXVHc0bUlmLUJsejBNT0tIVWQ3RGMtbm4wQnVwdHpUSnFXNXZpSkxfMnlPajRzR2hOM2I4Y1BBazRHZEk?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-18 12:06",
-   "published_iso": "2026-12-18T03:06:00+00:00"
   },
   {
    "title": "プレスリリース：外国人への日本社会の意識、「賛成か反対か」では捉えきれず（PR TIMES）",
@@ -256,14 +256,6 @@
    "published_iso": "2026-12-17T20:12:00+00:00"
   },
   {
-   "title": "米国の人口増加率、過去最低を更新－トランプ政権の移民制限が響く",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0wZVBaNncxY0lvaEtBdDZoTXhSVmJKS0taamJsRzRiVVJIT3YtQVdhY0NtNFpKZ1NyNkpwWXVRUUdJVmJYRHhZUGtFci1ILXZaX2U3R1VselE5NjhXSFZ4VEhYSm9DdVk?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-18 04:31",
-   "published_iso": "2026-12-17T19:31:00+00:00"
-  },
-  {
    "title": "米国の移民、72年ぶり流出超 人口増加は最低の0.15%",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNDhvVlR3WUVEWk8xcERNZDl1NXRKVGJ3UmszOU0yc0JFZXJ6MVd0aUFOc1ZQTmRqWkYzSTFDUWtQUWFmYUlxanE3Y2dfb2lzdzlTd0ppQXlfTGJBd0Q0V043SHlaZ0lYcGljZg?oc=5",
    "source": "日本経済新聞",
@@ -344,14 +336,6 @@
    "published_iso": "2026-12-16T19:00:00+00:00"
   },
   {
-   "title": "ロシア企業 AI悪用し外国人戦闘員採用か 勧誘文や渡航ルート考案 米大手3社が対策",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5QSEdwVGxkeWgtbVR3VzRuUGU5OE5WTUhuQ09xUXY1UkRaV0NqMWstVjI2ZVRQbmh2S05JZUFGR3lUR0VVOVR3RlVTaFkwMkk3RFBSd2NQcEttdHZVZ2t4LTdNQ1BOUmRhSVBDSzBXUV9mQTk0SGpmU1J3?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-16 23:02",
-   "published_iso": "2026-12-16T14:02:53+00:00"
-  },
-  {
    "title": "香川県の小学生が外国人と一緒に、外国のクリスマスの文化を学びました",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RZlZXUTY1TVVTN1FQeFBOX3dlM1IyY0RRLWVIZmdaRUFmOGNxbFJPb1RuWDVRZ2x5WDZkTHNyMExiOVVtWEtnNVIyVmVfRnc4VHZaNUdEUDBIRnFpYktvak1BZDVSSEk?oc=5",
    "source": "やさしい朝日新聞",
@@ -400,12 +384,28 @@
    "published_iso": "2026-12-16T07:05:00+00:00"
   },
   {
+   "title": "金密輸に外国人トクリュウの影、香港で「仕入れ」大阪から「運搬」東京で「転売」…国境を越え役割分担",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MbXYtekxhVnN5N2R3OXVpemlDN2MxcXNUdGpUY0NIOVRxUkdHOG13OXM1ZXNHQ05DZHB1YVVKZ3RkWTMxazdCb19zUTBTRmN0a3ZXUXNiVFBMeHdubVdRZHI5M1FNdw?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-16 15:30",
+   "published_iso": "2026-12-16T06:30:00+00:00"
+  },
+  {
    "title": "エヌビディア・フアンCEO 別の外国人2人と不倫関係と証言か 米下院での非公開聴取",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84bm5ZOUZzLWtpb09jNHMyVjdsR1ZXZV9pdGlQUFRWOTVGLVhfSmpPTFBDRU1fU3gtWDFzRXREMTB5aXhZRDB1UnVpV1FzOVJZNlNDbndlTQ?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-16 15:06",
    "published_iso": "2026-12-16T06:06:43+00:00"
+  },
+  {
+   "title": "多文化共生を考える 重いテーマを軽やかな表現で 南信長",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE94cF8tTF8tbEtWVHFaYlFLYmNLcmd4REp5SGY0VlB4UzJZd1N1Y3QzX3RnelZBeWFyekFzRFdWVDNzcEt6el9QUzJPSmE5TmxY?oc=5",
+   "source": "好書好日",
+   "source_domain": "asahi.com",
+   "published": "2026-12-16 14:11",
+   "published_iso": "2026-12-16T05:11:36+00:00"
   }
  ]
 }
