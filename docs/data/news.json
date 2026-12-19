@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:26:55+00:00",
+ "generated_at": "2026-12-19T13:50:21+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,30 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "外国人との共生へ“顔の見える関係”づくりを 長岡市で「ダイバーシティ研究所」田村太郎さんがセミナー",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GVGliY2lGWld0cTFRX19vQVJJWVJMMExHQmoyNktjMXNfd195bFhRZ2VuTlNnX1pmVTAwSTVJUW1sVkNoYTdfYVdhaw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-19 18:40",
+   "published_iso": "2026-12-19T09:40:00+00:00"
+  },
+  {
+   "title": "「ニューヨークにとっても大きな損失」地下鉄で中国人移民男性が少年らの暴行受け死亡 葬儀に大勢参列 人種差別への抗議広がる",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSTVkdGc1TUZnVjVFUklzRHRJSVVzTkU5TGZNSTRVQnZvNm9CUVVIV20xbk5FOF90YkViU0diWVh3bFhVTTJob0EtYzQ5QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "source_domain": "fnn.jp",
+   "published": "2026-12-19 17:20",
+   "published_iso": "2026-12-19T08:20:30+00:00"
+  },
+  {
+   "title": "外国人や雇用主らが在留資格で質問 室蘭で相談会とセミナー",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12cGpJa1BobWRMbWgteWhYMzN3Nkw2T0RHZk5VX2h6QnlaMUlFcGxZaDJmX1lzbGRlOFEycU5fbFNfWTZac3VTZU83akhRSEdIS19NajlYN0JGQQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-19 17:16",
+   "published_iso": "2026-12-19T08:16:51+00:00"
+  },
   {
    "title": "移民を乗せた船が岩礁に衝突 少なくとも14人死亡 イタリア・ランペドゥーサ島沖",
    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13c2RpNTJKcGFEamZhekNzN3JzdWNLdzRkTVhVdHRtV0dWWjZIOGdKbEstWXFyaXd2dzFTU0RIdzlIOEw1MEQtaVF0RG5qTVhXQlFfTHRzT3lJbnJ0bFZZ?oc=5",
@@ -48,20 +72,20 @@
    "published_iso": "2026-12-19T03:47:42+00:00"
   },
   {
-   "title": "「ニューヨークにとっても大きな損失」地下鉄で中国人移民男性が少年らの暴行受け死亡 葬儀に大勢参列 人種差別への抗議広がる",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSTVkdGc1TUZnVjVFUklzRHRJSVVzTkU5TGZNSTRVQnZvNm9CUVVIV20xbk5FOF90YkViU0diWVh3bFhVTTJob0EtYzQ5QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-19 11:21",
-   "published_iso": "2026-12-19T02:21:00+00:00"
-  },
-  {
    "title": "「全ての非正規移民に在留資格を付与せよ」と書かれた横断幕を手に行進するデモ参加者＝18日、パリ（共同） - パリで在留資格求め移民がデモ 国際移住者デー、1万人参加 - 写真・画像(1/2)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KNEFqWFVpckUwZzJYYll6MTVISTVvcEw2b3Y1SkJKNUZZbHVKUkJMT0dhckR4eWFHQ3BPdVpvN0licHY4UTJXeWh0UnB1NDVVUV8yNndpUQ?oc=5",
    "source": "西日本新聞me",
    "source_domain": "nishinippon.co.jp",
    "published": "2026-12-19 11:10",
    "published_iso": "2026-12-19T02:10:44+00:00"
+  },
+  {
+   "title": "非正規移民への在留資格の付与を求め、行進するデモ参加者＝18日、パリ（ゲッティ＝共同） - パリで在留資格求め移民がデモ 国際移住者デー、1万人参加 - 写真・画像(2/2)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlTktXRVN6TmFOQ0tUZktIWWVNWlRPVWNFQnltcGFuT1pUQ0NqSHZtX2RERTFNMldaN3BZaVdhUXJ0Y2h0TlVnTFJmZnRmWkxOMGNUY1k1QQ?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-19 10:56",
+   "published_iso": "2026-12-19T01:56:55+00:00"
   },
   {
    "title": "パリで在留資格求め移民がデモ 国際移住者デー、1万人参加",
@@ -78,14 +102,6 @@
    "source_domain": "tbs.co.jp",
    "published": "2026-12-19 10:22",
    "published_iso": "2026-12-19T01:22:21+00:00"
-  },
-  {
-   "title": "非正規移民への在留資格の付与を求め、行進するデモ参加者＝18日、パリ（ゲッティ＝共同） - パリで在留資格求め移民がデモ 国際移住者デー、1万人参加 - 写真・画像(2/2)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlTktXRVN6TmFOQ0tUZktIWWVNWlRPVWNFQnltcGFuT1pUQ0NqSHZtX2RERTFNMldaN3BZaVdhUXJ0Y2h0TlVnTFJmZnRmWkxOMGNUY1k1QQ?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-19 10:00",
-   "published_iso": "2026-12-19T01:00:00+00:00"
   },
   {
    "title": "地下鉄で暴行受け死亡 中国出身移民男性の葬儀に遺族やNY市長らが参列（2026年12月18日掲載）",
@@ -208,6 +224,14 @@
    "published_iso": "2026-12-18T06:49:00+00:00"
   },
   {
+   "title": "【採用担当者向け】2027年に向けた外国人採用戦略 特定技能・技人国の最新動向と育成就労制度をセミナーで解説",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WX2pUM2VPRGlfUVJJZWdUcmdHeDk3dFEtR25tQm5sQ054Q25VakNzR3VFbDhUc0FqU0M1a04wZ3hXeGlDblhWRnBWNDhxMWFPa3JraU5DVEtfTV9qWUszaFB3R0h6ZnRBU004?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-18 15:16",
+   "published_iso": "2026-12-18T06:16:00+00:00"
+  },
+  {
    "title": "米、７２年ぶり移民流出超過 人口増加率、過去最低０．１５％",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVDZoTHE0ZUtJQ0VPVUx1MUdjSnczX0RkNEpaZ294N3lPVTRuYmJ1Qm85dzNOYVpqbnNWOTdXakUwR1c0RVpWRE5FMkhCdWlsTVd0UmY5ZU94Rk8td0RHaVo1NA?oc=5",
    "source": "時事ドットコム",
@@ -232,6 +256,14 @@
    "published_iso": "2026-12-18T03:39:33+00:00"
   },
   {
+   "title": "米ホワイトハウスで、不法移民対策費用を確保する内容の法案に署名したトランプ大統領（中央）＝6月10日（ゲッティ＝共同） - 米移民、72年ぶり流出超過 人口増加率は過去最低 - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9FRGtYWjM3SWFIc1FKX1Y4SmVtZmJiWGNLUHVPX1FvYU8tU3hVSGYzV0w1NzRXRHFLYnRpbUtiNHluNzBWTWdzcHprcWM4U05RZ0tWenFESQ?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-18 10:19",
+   "published_iso": "2026-12-18T01:19:14+00:00"
+  },
+  {
    "title": "アメリカ移民 72年ぶりに「流出超過」に転じる トランプ政権の厳しい摘発で想定以上の減少",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PWlg3RGh5eVV4Wlg5eFF0Z0w1d3Fael83NHowRXJlaEVZU3ZvQ0x1VnBOM0s1YlFoWVU1RmxlSXR2aG5zSFJWaHdrS0k2UmplcGx5Qk5uTQ?oc=5",
    "source": "TBS NEWS DIG",
@@ -248,6 +280,30 @@
    "published_iso": "2026-12-18T01:03:29+00:00"
   },
   {
+   "title": "【地域の注目企業図鑑 “エール”】「北の酒蔵」海外に活路、明治15年創業 増毛町・国稀酒造、外国人材を採用",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VUXlyYTRlaGUwaUNBSkJfSnZWcTZ4UnRMQnBTbzhvTUNVTmtfN2E1OTlicV8tYzZGdjFhbld5QmZ6VXBnU3h5RFptUS0wenI4QnVtaQ?oc=5",
+   "source": "OVO [オーヴォ]",
+   "source_domain": "kyodo.co.jp",
+   "published": "2026-12-18 10:00",
+   "published_iso": "2026-12-18T01:00:00+00:00"
+  },
+  {
+   "title": "米国の移民、１９５４年以来の流出超過",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RYkFIR2lYd3kyTnhmVWRneUdYWG9BeERlejVYQk9uMllwT3ozRlFCMVhVS3lMVmVSQzZCQ1BWcGRvV1pEMVBINW9TaTdTSDd3bnhjdDlpZDU?oc=5",
+   "source": "京都新聞デジタル",
+   "source_domain": "kyoto-np.co.jp",
+   "published": "2026-12-18 09:08",
+   "published_iso": "2026-12-18T00:08:53+00:00"
+  },
+  {
+   "title": "【速報】米国の移民、1954年以来の流出超過",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5EM25MeVVtdjFkcWdwRC1HaHpMN2ZGRkxCeWswQU9Wcmx4RGVYY0FEM3daNEU1NEplOUxzN0c0Z0ZaQ0d2c2Y4d0s1VQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-18 09:08",
+   "published_iso": "2026-12-18T00:08:53+00:00"
+  },
+  {
    "title": "米国の人口、伸び率が史上最低に トランプ政権の移民強硬策が影響",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YejBXVVpka2RIODNiQ2JWbmFHa2s4Y1BkSnJxUGtnRFo2U0RiT0Q1TGV0SzlvbFRkY3ZxSGJiRTI5MmxRZU5wZDVVa3ZXQW1QR0ZTSVhLV0FhcmFXR3BmSG9ZSE8xalU?oc=5",
    "source": "朝日新聞",
@@ -256,10 +312,26 @@
    "published_iso": "2026-12-17T21:30:00+00:00"
   },
   {
+   "title": "にぎわい増す上高地 外国人客もぜひ訪れたい場所 コロナ禍以降で入り込み最多に〈山と人と信州と〉",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxQ0QtQXJ6RUQ4TGQzdDZ1VmlPeXhvZUxtTHVmR3VKS2ZmRjA5akRJYUJZSlZzcnJPT2tSMHV4blF3bmtaOE9HcFJtNHlKRFJ6bVROWVItNlFHdDUtVnpncTNDT2R5SWNWdmdPc2ZPSDY?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "source_domain": "shinmai.co.jp",
+   "published": "2026-12-18 06:04",
+   "published_iso": "2026-12-17T21:04:00+00:00"
+  },
+  {
    "title": "移民と社会：日本語教育は「一丁目一番地」 ICT活用だけでは不十分な理由",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMTlaZkVUWlQ0X0FPRGtzdzE1OHpmWi1IRFExQllmNDJOanl3bUdieVR0YlIwMXctNTZYTnR4Z21kc2ZQbk54T1FDS2JydVEwNHZpZlJKbDVzX0pMSUduWUZzQjdWLW5a?oc=5",
    "source": "毎日新聞",
    "source_domain": "mainichi.jp",
+   "published": "2026-12-18 06:00",
+   "published_iso": "2026-12-17T21:00:00+00:00"
+  },
+  {
+   "title": "満州事変以降、開拓移民政策が急展開＜強い国と東北 近代再考・第2部開拓(3)＞",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcGhIa3lkQVgxTlJTeS1zM0Z0Y3FVcDhtb3VuVEN0aWZnQzU4ZTItUXYyTGx1M0RBRGtDaFJWUWJkbUQ2bXBGRmt2WjJiZkhiMmdka1RlRnRXNEE?oc=5",
+   "source": "河北新報オンライン",
+   "source_domain": "kahoku.news",
    "published": "2026-12-18 06:00",
    "published_iso": "2026-12-17T21:00:00+00:00"
   },
@@ -278,6 +350,14 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-18 02:01",
    "published_iso": "2026-12-17T17:01:33+00:00"
+  },
+  {
+   "title": "外国人材受け入れ、定着「仕事、生活の支援大事」 室蘭でセミナー、胆振２０社参加",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1panFESW4zZUx3M2R2VWg3Uk12U0ZiYklOY2lPY0JQNm1IZFdqRHFGc3lfbTl0RWJLdjdCQlkzVFNPT3BuLVJMSGNiVQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-17 23:00",
+   "published_iso": "2026-12-17T14:00:00+00:00"
   },
   {
    "title": "司法判断ないまま長期収容…入管のやり方を認めた高裁判決を不服として上告 「自由権規約を無視」と原告側",
@@ -326,86 +406,6 @@
    "source_domain": "chunichi.co.jp",
    "published": "2026-12-17 12:00",
    "published_iso": "2026-12-17T03:00:00+00:00"
-  },
-  {
-   "title": "NYで中国移民の暴行死、人種対立あおる言説 背景にあるのは何か",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xWjlxMkxVeEMyWUlTRFJnbDEtX18xTDhqTzVmZml4OGhhRXhDZURMSXdSVjE4dWlJUk1pdlUtMXYtRzE5NThwUm1zQURaSkNZMmpwS1oxU1NvMEpzeTBhYVZBZFhQLWc?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-17 12:00",
-   "published_iso": "2026-12-17T03:00:00+00:00"
-  },
-  {
-   "title": "移民と社会：外国人が6割超 夜間中学が担う日本語教育 教員の負担重く",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE45cTBINnVCLS1pa2I0LUVFbC1ZaFRiWGZWdzhwRVpjWWg3XzFwN1VHeWNOQ0dTdVh4YW1CSG5samZjOXJFVzVNamhMUXhEZm1FOXB5TTFiSFNBZUNNWFVCU29zUjluQVVP?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-17 06:00",
-   "published_iso": "2026-12-16T21:00:00+00:00"
-  },
-  {
-   "title": "新しくなって生活便利 外国人向け英語版パンフ、金沢工業大生が改訂し野々市市が発行",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGSEQxOXM1WEJrYUxxVEN2eFJXZ290MFJkUVczTEZ1TkppTTIyQkpJdEpYUUh4bC1FSG40bUpvczIzRnlNY3UzNF9xenNiaGZZWUduaw?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-17 05:05",
-   "published_iso": "2026-12-16T20:05:00+00:00"
-  },
-  {
-   "title": "東京23区で賃貸難民？ ワンルーム激減、3LDKは一部狭小化",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb2trTnRzc2xqMmc0YXczbjFXNlR4N3VvV2ZGQnhUcXFPWTBpV1hrbXJfdzRPNzN3RllNN2h2VlJDRkp1eG9WQ3I0ZVF1RUpYdTBHSnlIUkwyeUpNNDUtWGRpWnotNXppbmNSSA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-17 04:00",
-   "published_iso": "2026-12-16T19:00:00+00:00"
-  },
-  {
-   "title": "【カープ】新外国人・左の長距離打者獲得 ヤンキエル・フェルナンデス選手（23）と単年契約 （2026年12月16日掲載）",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96dV9POEVNWF9nWEFQcE1LWFdVZXJoa2tjUTlPUUVTZWxNREFkbVo2X29aaGtfZTVMaWV6Y01WQWlVRkkxOUg1WWRBYThVVFdtWDdLaVh6Zm9weE5zemhfQ3daZEN3Q21qS2hlc25pclhHdDBUMFVpWGFSLXp3QQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-16 19:27",
-   "published_iso": "2026-12-16T10:27:00+00:00"
-  },
-  {
-   "title": "香川県在住の外国人は約2万人 2020年の1.5倍に増加（2026年12月16日掲載）｜RNC NEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWkpFNUFLcFRhTjVLcXZQdW00R1FCU3ZmUVlweEtjNWhzMEJXZm45TndidGRDZ0ZacE9EU19jdWpmRTItT3BYUDdZdjh0MkVlZmJiWVhMQWhLaWJSV1REZEQ0c012Unp3UEVnX1dSOUhJZE5GX3YxZmlCR0pmdTB2Qnp5SmR1WVU?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-16 19:21",
-   "published_iso": "2026-12-16T10:21:00+00:00"
-  },
-  {
-   "title": "エヌビディアCEO、さらに複数の外国人女性と性的関係 米紙報道 [AIの時代][トランプ再来]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EUGsxUmJnVkJzcnRaRFNSREZJcDA5UnZnVjM3ZkNMcnNEM055UFptN1p4cjNkWlBYNDJMLVlyMmZJbUlIdzE2OXV6U2FmNzZlWjhGWDM2SWdsbFhHSHgyczk0TjY5bTQ?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-16 19:00",
-   "published_iso": "2026-12-16T10:00:00+00:00"
-  },
-  {
-   "title": "ＮＹ中国人移民殺害、アジア系への暴力の長い歴史を想起「いいカモだと思われている」",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTm1Ub0d1ZlBhM1drRHN3WGF2TERFWFlkbjk2bTdTaFFqdGZVYmFkWU1GLW1TYXhKRGZYQVBJOGIyRnZucmFrZkhQLU9XNl9tUmFaWlVnendyci0zNG1Bd2IyVEFidw?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-16 17:29",
-   "published_iso": "2026-12-16T08:29:00+00:00"
-  },
-  {
-   "title": "偽造書類で在留資格取得疑い 宇部市の外国人労働者支援団体役員の男逮捕（2026年12月15日掲載）｜KRY NEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVW1GbmstRDlWeC1hdjBHSFlxY0ZJWS1ZcGZnVko3ODRZZHN2NnI3Tjd6d1dKdXVYQ04wX1Q2S1c4Uy16TU5GOXE3WjJWZHU4MXQxd0Y3bGV5cG1uaXN5NXZESldzUm9HRFJkOW9LUS1pRGNkR2ZmbHJKSEY3YlEwczh6WFhhVkE?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-16 11:53",
-   "published_iso": "2026-12-16T02:53:00+00:00"
-  },
-  {
-   "title": "（社説）入管施設での死 人命と人権を守る責務",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1maldEazlUU1o4cE5YYUpWQVhwcHgtTzJia3haMndxQWJHOUVxMnVzeEREZzdNd0lMWV9GMU1TN04ybnhOUFpoWVVEWWx1cXZjNWotM0h6b3FYY1FF?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-16 05:00",
-   "published_iso": "2026-12-15T20:00:00+00:00"
   }
  ]
 }
