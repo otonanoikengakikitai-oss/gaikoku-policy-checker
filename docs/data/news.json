@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:04:39+00:00",
+ "generated_at": "2026-12-19T21:52:32+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,46 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "イタリア南部で移民ボートが岩に衝突 女性や子どもら19人死亡",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWU9VUHVqOTNXd1Nva0JIVDNfY3ZKdnVUSFhBMy1VcmktMGtIdUFpa2NjaEdiclR2WkdmNzdQN3UxenVKUF9UWElocDFDVnFUSmtzUjRGQlZaMGY1eXo1NmtvLVl1YlNfQnBSRg?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-20 06:45",
+   "published_iso": "2026-12-19T21:45:07+00:00"
+  },
+  {
+   "title": "「外国人職員がいなければ回らない」介護現場、賃上げへの切実な願い",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xel93MnkyTDN2MVRHaDl0VlpCZTNLRUUtLWphcDdwZjlaRW43eFJ4cGJLMUZsaHgyNUtJcVBwMGRMQmd4OUdORURZVWRKSWtXNEI2X0VseG56REZnanhZdzlHaGdxeGM?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-20 06:00",
+   "published_iso": "2026-12-19T21:00:00+00:00"
+  },
+  {
+   "title": "「従業員が胸を刺された」外国人とみられる通報 神戸三宮駅近くの繁華街 料理店で殺人未遂事件発生か",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9adXVIYmdDcFpET0lSaFJSbGNubFJ2NUFsMjlBY1lpcWh3MS05RjVId2NhS1hPWGRrU2w0UXBWUVZ4ZENiVXJGYU56RHU4WmdyNGwwRVJnRGJ2Zw?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-20 05:28",
+   "published_iso": "2026-12-19T20:28:21+00:00"
+  },
+  {
+   "title": "賃金低い介護職、外国人が支える 高齢化率４７％の町、職員集まらず",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FMDI5Nkg4MldZRzZiMFRrUmxidThXWThRNFQwTDhORmFKWGhTeFltSDQ5TDdqdktKeWlBNHRVNXhWRVc4RWd2T3Y1cDhEeU0xSENBdzVjU2NEY3Ba?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-20 05:00",
+   "published_iso": "2026-12-19T20:00:00+00:00"
+  },
+  {
+   "title": "女性と子供ら計19人死亡 イタリア南部、移民ボート遭難 斡旋業者による密航か",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGbmQ0Q0s2WkQtd19BT2ZYdG1iQl9GTjMzNVdUeVFuYTVfTE1lMUJFZy03SWJVZ3pqckdITjVEdUdrN21kZ3N1VnhYYVYtckF1YTNSQ0poVXlqTmpPdWNCUGVlR194UWVrcGdoR2JzWGhIZ2M2Ync?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-19 22:28",
+   "published_iso": "2026-12-19T13:28:13+00:00"
+  },
   {
    "title": "外国人との共生へ“顔の見える関係”づくりを 長岡市で「ダイバーシティ研究所」田村太郎さんがセミナー",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9GVGliY2lGWld0cTFRX19vQVJJWVJMMExHQmoyNktjMXNfd195bFhRZ2VuTlNnX1pmVTAwSTVJUW1sVkNoYTdfYVdhaw?oc=5",
@@ -128,22 +168,6 @@
    "published_iso": "2026-12-18T22:38:01+00:00"
   },
   {
-   "title": "ボート沈没、移民１５人死亡 イタリア首相「人身売買阻止を」",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRXBpRWcxVXVETDFzWTBVYXY3Yl9BMkZUNzNnckpvREhzN0ZnNWt5UmZfd2pCWWdUOXNQenlUQWRhRngxcWFWRUotUVp5Q00xdzZMSDhYUllUU184eTJYckhPNA?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-19 06:44",
-   "published_iso": "2026-12-18T21:44:00+00:00"
-  },
-  {
-   "title": "女性と子ども計15人死亡 伊南部、移民ボート遭難",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tOUs0TUtHRzdJSGtDN2V0UjdfR3plOXdCZ2drVHdqaXhaR25ldEtzX3RmQVhFcnAySURBV0ZfdkZnQ0s4bnE0Mm91Rlk3MWxnZjlQX0dESlNnUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-19 06:13",
-   "published_iso": "2026-12-18T21:13:28+00:00"
-  },
-  {
    "title": "移民と社会：日本は「住んでよし」の国になれるか 岐路に立つ外国人受け入れ",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bWRuRmNYUHduaEtPY2NUYmUyVTFSTWhjbkdUbVRXNUlXRDFDUXJ3S1doNnQzeThvcTJBUE1fTXFDTFNobVhUMjI1c1kyUS1oMW9VS1ZIMHdlRE82S3BjYmlSU0RlcVZQ?oc=5",
    "source": "毎日新聞",
@@ -198,14 +222,6 @@
    "source_domain": "hokkaido-np.co.jp",
    "published": "2026-12-18 19:06",
    "published_iso": "2026-12-18T10:06:07+00:00"
-  },
-  {
-   "title": "伝統行事「男鹿のナマハゲ」の所作を学ぶ講習会 市の若手職員のほか技能実習生も参加 新たな担い手の確保を目指す 秋田・男鹿市（2026年12月18日掲載）｜ABS NEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTno2T2pRdVFjQzJlSDlRTl9BSW5ibkduTVVoRmZtcENhcGxQZFV2VHozRURaLUlwNi1XY3cxZ1RCUWhQMzlleXRxallMcWJqWXNUX1ZCWF85YXBKMzc0TWloUW9kSXlBaWZ4OGNlWnRZUGxpWVFGbXQtOFRFdzdkeGFHcjJqT3M?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-18 17:57",
-   "published_iso": "2026-12-18T08:57:00+00:00"
   },
   {
    "title": "入管で亡くなったウィシュマさんの家族は、国に控訴しないよう求めました",
@@ -304,6 +320,14 @@
    "published_iso": "2026-12-18T00:08:53+00:00"
   },
   {
+   "title": "「適切な医療提供あれば死ななかった」ウィシュマさん入管死で国に賠償命令 体重20キロ減で餓死状態も…届かなかった命のSOS【報道特集】",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wUUYtVUVJLVpPb2Jaa29FSUw3cmd6V3N1eFdfRE9fd2lPbHpLYVppS1puZHctS19Ud09ZYXgwOWdxR3RnMkhfUVFmR2NKVkxGYTJEUTlMdw?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-18 07:37",
+   "published_iso": "2026-12-17T22:37:37+00:00"
+  },
+  {
    "title": "米国の人口、伸び率が史上最低に トランプ政権の移民強硬策が影響",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YejBXVVpka2RIODNiQ2JWbmFHa2s4Y1BkSnJxUGtnRFo2U0RiT0Q1TGV0SzlvbFRkY3ZxSGJiRTI5MmxRZU5wZDVVa3ZXQW1QR0ZTSVhLV0FhcmFXR3BmSG9ZSE8xalU?oc=5",
    "source": "朝日新聞",
@@ -382,30 +406,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-17 19:11",
    "published_iso": "2026-12-17T10:11:02+00:00"
-  },
-  {
-   "title": "秋葉原の違法客引き防止へ 外国人観光客などに注意呼び掛け 警視庁",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjYXhDRWZOOE13bkwxQmtULWZLT19vMDluWHFraExNNm8yWmNmVjVQYkJQTjEwOFRmMDh3T2ZxclFRTVlIdUVlajU3Y1JpRnRoQm13LUVONEFBaEdYOGV6c1JsRko2a29STDgyQ20zTWw1UQ?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-17 18:30",
-   "published_iso": "2026-12-17T09:30:41+00:00"
-  },
-  {
-   "title": "馬喰町駅事件 入管庁と文科省、日本語教育機関へ生活指導を要請",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96SGRUTEU0NTZqeVVIWHN6RF81VzJYamdCeVB3T3V2UFJabldYZFN6THhpWXlYY25MUzN2OHcyakJHSHRncFIxOHpKNFYwcTBBbzc2TnNwQUdRbWFjNTYyelVUWTNXLVZz?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-17 16:59",
-   "published_iso": "2026-12-17T07:59:31+00:00"
-  },
-  {
-   "title": "外国人の在留資格「特定技能」と「育成就労」について、ルールの一部が変わります",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUE5DYUFodURMZTg5MkhfNWNwbnNZSWgwWTZaeVBPREZ2b2szWTVIZmtlaURBbjVOQWN0RXdjOHYwd1lmTFk0cHdMaFFGVndkdzNjdUhPQ1REQ0wxc29EYjNjS1FDN28?oc=5",
-   "source": "やさしい朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-17 13:01",
-   "published_iso": "2026-12-17T04:01:01+00:00"
   }
  ]
 }
