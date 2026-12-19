@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:50:21+00:00",
+ "generated_at": "2026-12-19T18:04:39+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -14,14 +14,6 @@
    "source_domain": "47news.jp",
    "published": "2026-12-19 18:40",
    "published_iso": "2026-12-19T09:40:00+00:00"
-  },
-  {
-   "title": "「ニューヨークにとっても大きな損失」地下鉄で中国人移民男性が少年らの暴行受け死亡 葬儀に大勢参列 人種差別への抗議広がる",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSTVkdGc1TUZnVjVFUklzRHRJSVVzTkU5TGZNSTRVQnZvNm9CUVVIV20xbk5FOF90YkViU0diWVh3bFhVTTJob0EtYzQ5QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-19 17:20",
-   "published_iso": "2026-12-19T08:20:30+00:00"
   },
   {
    "title": "外国人や雇用主らが在留資格で質問 室蘭で相談会とセミナー",
@@ -72,6 +64,14 @@
    "published_iso": "2026-12-19T03:47:42+00:00"
   },
   {
+   "title": "「ニューヨークにとっても大きな損失」地下鉄で中国人移民男性が少年らの暴行受け死亡 葬儀に大勢参列 人種差別への抗議広がる",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSTVkdGc1TUZnVjVFUklzRHRJSVVzTkU5TGZNSTRVQnZvNm9CUVVIV20xbk5FOF90YkViU0diWVh3bFhVTTJob0EtYzQ5QQ?oc=5",
+   "source": "FNNプライムオンライン",
+   "source_domain": "fnn.jp",
+   "published": "2026-12-19 11:21",
+   "published_iso": "2026-12-19T02:21:00+00:00"
+  },
+  {
    "title": "「全ての非正規移民に在留資格を付与せよ」と書かれた横断幕を手に行進するデモ参加者＝18日、パリ（共同） - パリで在留資格求め移民がデモ 国際移住者デー、1万人参加 - 写真・画像(1/2)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KNEFqWFVpckUwZzJYYll6MTVISTVvcEw2b3Y1SkJKNUZZbHVKUkJMT0dhckR4eWFHQ3BPdVpvN0licHY4UTJXeWh0UnB1NDVVUV8yNndpUQ?oc=5",
    "source": "西日本新聞me",
@@ -102,6 +102,22 @@
    "source_domain": "tbs.co.jp",
    "published": "2026-12-19 10:22",
    "published_iso": "2026-12-19T01:22:21+00:00"
+  },
+  {
+   "title": "アメリカ・NYの地下鉄で少年らに襲われ死亡 中国人移民の男性（42）の葬儀が行われる マムダニ市長が参列「胸が張り裂ける思い」",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zM3U5ZUVTQXB5SmtkX1ZoZ1prT3pwemhSYzdFU016MVJVUkt4aEJ3YkdSWGM1YUZETGxVRmI4NmVXNUlKV1M4VWw0XzRxb0RQZnNTM19NWXRfYy1VTkFNYlFkTWtpUm1VRlJ5cEVvbTg3a0JD?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-19 10:22",
+   "published_iso": "2026-12-19T01:22:21+00:00"
+  },
+  {
+   "title": "今年は入管職員も初参加 年末の埼玉・西川口駅前「クリーン」作戦 [埼玉県]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUHNUZmtlUmdOYnBiQmVjMTFZWVExcE12UWNObDJOQ0tDVFVHOE5WQTQ3dFdvSlI3QlBudUpTU0wtTm9NeFItdUdITEZ1RWpMV19oZzR0ZXdhdG9oN1lXRFdESEt4VW8?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-19 10:00",
+   "published_iso": "2026-12-19T01:00:00+00:00"
   },
   {
    "title": "地下鉄で暴行受け死亡 中国出身移民男性の葬儀に遺族やNY市長らが参列（2026年12月18日掲載）",
@@ -144,14 +160,6 @@
    "published_iso": "2026-12-18T20:00:00+00:00"
   },
   {
-   "title": "外国人への接し方 解説 市内で町内会役員ら研修会",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyTXB5QUVQVEhPUnFxUzJ6WVVWWmk0SmMxWmpNSnNsZG5Hc1dxZGpiUmV3YjgxeXNCQjE1ZWNDbE1LeWpXcjdfYjJrYkZnbExEVTEwcG1Bc1Vudw?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-19 05:00",
-   "published_iso": "2026-12-18T20:00:00+00:00"
-  },
-  {
    "title": "子ども7人 女性8人死亡 不法移民船がイタリアの島で転覆 死者不明今年1200人超",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xY0RYSzZCM1c3NzJ3b1NubUpGNTNXb29HV1RnTjNhNVJNSVZjOUIxU2hNRmFwSHZCNW8zNTNRYmlORFVObVlEd0VmY01UT045VnFEYVZqQTdrcmpBODNiSnpIamppblJQcEZ5U0MzeHIycnd4aDktOE5B?oc=5",
    "source": "テレ朝NEWS",
@@ -166,14 +174,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-18 22:58",
    "published_iso": "2026-12-18T13:58:41+00:00"
-  },
-  {
-   "title": "【事件】技能実習生として入国のベトナム国籍の男 不法残留で現行犯逮捕 東広島署",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44QVRrcy1xcm9zQW1IREUzNWNyVUh1M2s5WnM3eW80Z0dJRXhvZGJxeEFNamxHVHpIeVBqdnF0SzZfd2ZGTmRzcEl1OA?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-18 20:05",
-   "published_iso": "2026-12-18T11:05:05+00:00"
   },
   {
    "title": "外国人市民が住むこと「好意的に感じない」５年で２倍近く増 多文化共生推進図る大垣市のアンケート",
@@ -336,6 +336,14 @@
    "published_iso": "2026-12-17T21:00:00+00:00"
   },
   {
+   "title": "WSJ日本版：米国の人口、伸び急減速 移民が流出超",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GckE3Y3ZBNV90WWdTQUJLVHgwNEJuTy1ETWV1X0NXNEFoQkxOSVVfdWhWYzRBRXl2cTkwb29iTTB5aHB1TmFGMHEyOURjNDBFNjZUWmhyVEZ6cktsU2RtRXg1NGRHZldQ?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-18 05:12",
+   "published_iso": "2026-12-17T20:12:00+00:00"
+  },
+  {
    "title": "米国の移民、72年ぶり流出超 人口増加は最低の0.15%",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tNDhvVlR3WUVEWk8xcERNZDl1NXRKVGJ3UmszOU0yc0JFZXJ6MVd0aUFOc1ZQTmRqWkYzSTFDUWtQUWFmYUlxanE3Y2dfb2lzdzlTd0ppQXlfTGJBd0Q0V043SHlaZ0lYcGljZg?oc=5",
    "source": "日本経済新聞",
@@ -398,14 +406,6 @@
    "source_domain": "asahi.com",
    "published": "2026-12-17 13:01",
    "published_iso": "2026-12-17T04:01:01+00:00"
-  },
-  {
-   "title": "在留資格「経営・管理」厳格化 不法在留の封じ込めと真面目な経営者保護、両立が課題",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43YW8zMDhnZTB2a1FKZDd5UkNGU0JYTE9BUkgza0cyUDZ2azRVTHlNMHR1eUVoTl9UbzByWTNnT01JVzB5dWkycTBaUDRGOUd0OW1KQw?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-17 12:00",
-   "published_iso": "2026-12-17T03:00:00+00:00"
   }
  ]
 }
