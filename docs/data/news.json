@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T00:27:13+00:00",
+ "generated_at": "2026-12-20T05:53:25+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,14 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "ベトナム料理店で「従業員が刺された」外国人とみられる男が逃走中…現場には凶器とみられる包丁 神戸・中央区",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSRmoxblNDOGQ3TlFtTWRkeFl0RGxfNzE3ZFpFYkdnREFEU1d5QnVFRVdsdTVGR2dVZWVWU25tMkMycHc1M3J4RXVXdkpiRDJlM0JPX0hxQ29TVktOUjNBalVXLVZ5MUU?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-20 12:07",
+   "published_iso": "2026-12-20T03:07:30+00:00"
+  },
   {
    "title": "「外国人職員がいなければ回らない」介護現場、賃上げへの切実な願い",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xel93MnkyTDN2MVRHaDl0VlpCZTNLRUUtLWphcDdwZjlaRW43eFJ4cGJLMUZsaHgyNUtJcVBwMGRMQmd4OUdORURZVWRKSWtXNEI2X0VseG56REZnanhZdzlHaGdxeGM?oc=5",
@@ -48,28 +56,12 @@
    "published_iso": "2026-12-19T08:16:51+00:00"
   },
   {
-   "title": "移民を乗せた船が岩礁に衝突 少なくとも14人死亡 イタリア・ランペドゥーサ島沖",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13c2RpNTJKcGFEamZhekNzN3JzdWNLdzRkTVhVdHRtV0dWWjZIOGdKbEstWXFyaXd2dzFTU0RIdzlIOEw1MEQtaVF0RG5qTVhXQlFfTHRzT3lJbnJ0bFZZ?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-19 16:15",
-   "published_iso": "2026-12-19T07:15:40+00:00"
-  },
-  {
    "title": "あなたはがれきの中の人を助けるか 「難民」体験授業、高校生が考案 [福井県]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90R1dXaGVJYzlJcUZwLUFIc2NHajdqVjdoYTVoeXJfSzFkdEFHN0t4VVhXQmlSNW5TZlNzSWFsal9tczFBU3E5eUxTUWdpSV8zLThBME9kb3VvVy1faG85OFVUQzRTc1k?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
    "published": "2026-12-19 16:00",
    "published_iso": "2026-12-19T07:00:00+00:00"
-  },
-  {
-   "title": "ソマリア難民の退去可能に 米政権「公共の安全と国益を脅かす外国人を退去」と声明",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zWFp6bzZfd1Z5dlN6bWRhS0ltcmg1YnBhb290MkVzNGJndXQ3UVJTUnc1c0ZSNWJLZ2pQQkpoZGx6ZThlUlk2dFE5aEc2Unp5OEFLeVhnTFNhN2xTVlZIQTZqREdTOWlMTXB5RGRwdWEtNXJzSUE?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-19 15:21",
-   "published_iso": "2026-12-19T06:21:45+00:00"
   },
   {
    "title": "人材難の地方農業、支えるインドネシアの若者 技能高めて正社員にも [宮崎県] [外国人]",
@@ -96,6 +88,14 @@
    "published_iso": "2026-12-19T02:10:44+00:00"
   },
   {
+   "title": "パリで在留資格求め移民デモ 1万人参加 「移住労働者に平等な権利を」と横断幕",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pTXlTMUtGV2xZdmN1RjhhNkh6aGFoMXVEeGptMGJEOG1SWVIwTnlNZWxPbzZCaGktRURKWkVIcFpkbEFRRTZyUUVFbUlyZXBHNnA4S2ZrSTV5Z1FrUGR3REE5SDJOQXVBR0pEYUlFNFpoV1paU0E?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-19 10:58",
+   "published_iso": "2026-12-19T01:58:54+00:00"
+  },
+  {
    "title": "非正規移民への在留資格の付与を求め、行進するデモ参加者＝18日、パリ（ゲッティ＝共同） - パリで在留資格求め移民がデモ 国際移住者デー、1万人参加 - 写真・画像(2/2)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlTktXRVN6TmFOQ0tUZktIWWVNWlRPVWNFQnltcGFuT1pUQ0NqSHZtX2RERTFNMldaN3BZaVdhUXJ0Y2h0TlVnTFJmZnRmWkxOMGNUY1k1QQ?oc=5",
    "source": "西日本新聞me",
@@ -120,14 +120,6 @@
    "published_iso": "2026-12-19T01:22:21+00:00"
   },
   {
-   "title": "アメリカ・NYの地下鉄で少年らに襲われ死亡 中国人移民の男性（42）の葬儀が行われる マムダニ市長が参列「胸が張り裂ける思い」",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zM3U5ZUVTQXB5SmtkX1ZoZ1prT3pwemhSYzdFU016MVJVUkt4aEJ3YkdSWGM1YUZETGxVRmI4NmVXNUlKV1M4VWw0XzRxb0RQZnNTM19NWXRfYy1VTkFNYlFkTWtpUm1VRlJ5cEVvbTg3a0JD?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-19 10:22",
-   "published_iso": "2026-12-19T01:22:21+00:00"
-  },
-  {
    "title": "今年は入管職員も初参加 年末の埼玉・西川口駅前「クリーン」作戦 [埼玉県]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJUHNUZmtlUmdOYnBiQmVjMTFZWVExcE12UWNObDJOQ0tDVFVHOE5WQTQ3dFdvSlI3QlBudUpTU0wtTm9NeFItdUdITEZ1RWpMV19oZzR0ZXdhdG9oN1lXRFdESEt4VW8?oc=5",
    "source": "朝日新聞",
@@ -142,14 +134,6 @@
    "source_domain": "ntv.co.jp",
    "published": "2026-12-19 07:38",
    "published_iso": "2026-12-18T22:38:01+00:00"
-  },
-  {
-   "title": "ボート沈没、移民１５人死亡 イタリア首相「人身売買阻止を」",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRXBpRWcxVXVETDFzWTBVYXY3Yl9BMkZUNzNnckpvREhzN0ZnNWt5UmZfd2pCWWdUOXNQenlUQWRhRngxcWFWRUotUVp5Q00xdzZMSDhYUllUU184eTJYckhPNA?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-19 06:44",
-   "published_iso": "2026-12-18T21:44:00+00:00"
   },
   {
    "title": "移民と社会：日本は「住んでよし」の国になれるか 岐路に立つ外国人受け入れ",
@@ -174,6 +158,14 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-18 22:58",
    "published_iso": "2026-12-18T13:58:41+00:00"
+  },
+  {
+   "title": "移民を乗せた船が岩礁に衝突 少なくとも14人死亡 イタリア・ランペドゥーサ島沖",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE13c2RpNTJKcGFEamZhekNzN3JzdWNLdzRkTVhVdHRtV0dWWjZIOGdKbEstWXFyaXd2dzFTU0RIdzlIOEw1MEQtaVF0RG5qTVhXQlFfTHRzT3lJbnJ0bFZZ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-18 22:39",
+   "published_iso": "2026-12-18T13:39:00+00:00"
   },
   {
    "title": "外国人市民が住むこと「好意的に感じない」５年で２倍近く増 多文化共生推進図る大垣市のアンケート",
@@ -216,6 +208,14 @@
    "published_iso": "2026-12-18T06:49:00+00:00"
   },
   {
+   "title": "【採用担当者向け】2027年に向けた外国人採用戦略 特定技能・技人国の最新動向と育成就労制度をセミナーで解説",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WX2pUM2VPRGlfUVJJZWdUcmdHeDk3dFEtR25tQm5sQ054Q25VakNzR3VFbDhUc0FqU0M1a04wZ3hXeGlDblhWRnBWNDhxMWFPa3JraU5DVEtfTV9qWUszaFB3R0h6ZnRBU004?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-18 15:16",
+   "published_iso": "2026-12-18T06:16:00+00:00"
+  },
+  {
    "title": "米、７２年ぶり移民流出超過 人口増加率、過去最低０．１５％",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVDZoTHE0ZUtJQ0VPVUx1MUdjSnczX0RkNEpaZ294N3lPVTRuYmJ1Qm85dzNOYVpqbnNWOTdXakUwR1c0RVpWRE5FMkhCdWlsTVd0UmY5ZU94Rk8td0RHaVo1NA?oc=5",
    "source": "時事ドットコム",
@@ -254,6 +254,14 @@
    "source_domain": "47news.jp",
    "published": "2026-12-18 10:03",
    "published_iso": "2026-12-18T01:03:29+00:00"
+  },
+  {
+   "title": "【地域の注目企業図鑑 “エール”】「北の酒蔵」海外に活路、明治15年創業 増毛町・国稀酒造、外国人材を採用",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VUXlyYTRlaGUwaUNBSkJfSnZWcTZ4UnRMQnBTbzhvTUNVTmtfN2E1OTlicV8tYzZGdjFhbld5QmZ6VXBnU3h5RFptUS0wenI4QnVtaQ?oc=5",
+   "source": "OVO [オーヴォ]",
+   "source_domain": "kyodo.co.jp",
+   "published": "2026-12-18 10:00",
+   "published_iso": "2026-12-18T01:00:00+00:00"
   },
   {
    "title": "米国の移民、１９５４年以来の流出超過",
@@ -328,14 +336,6 @@
    "published_iso": "2026-12-17T17:01:33+00:00"
   },
   {
-   "title": "外国人材受け入れ、定着「仕事、生活の支援大事」 室蘭でセミナー、胆振２０社参加",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1panFESW4zZUx3M2R2VWg3Uk12U0ZiYklOY2lPY0JQNm1IZFdqRHFGc3lfbTl0RWJLdjdCQlkzVFNPT3BuLVJMSGNiVQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-17 23:00",
-   "published_iso": "2026-12-17T14:00:00+00:00"
-  },
-  {
    "title": "司法判断ないまま長期収容…入管のやり方を認めた高裁判決を不服として上告 「自由権規約を無視」と原告側",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqN2loR0tsaEJ4Tm9UUFJtMElxZmJYRXpBM0tuZ2JqYzUtcTFtM1phQkdnWUgyVGdBTmhsZmJFbFFVYTZNT2dmazFwS2hRYnZrZUJR?oc=5",
    "source": "東京新聞",
@@ -350,14 +350,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-17 19:11",
    "published_iso": "2026-12-17T10:11:02+00:00"
-  },
-  {
-   "title": "秋葉原の違法客引き防止へ 外国人観光客などに注意呼び掛け 警視庁",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjYXhDRWZOOE13bkwxQmtULWZLT19vMDluWHFraExNNm8yWmNmVjVQYkJQTjEwOFRmMDh3T2ZxclFRTVlIdUVlajU3Y1JpRnRoQm13LUVONEFBaEdYOGV6c1JsRko2a29STDgyQ20zTWw1UQ?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-17 18:30",
-   "published_iso": "2026-12-17T09:30:41+00:00"
   },
   {
    "title": "馬喰町駅事件 入管庁と文科省、日本語教育機関へ生活指導を要請",
@@ -392,6 +384,14 @@
    "published_iso": "2026-12-17T03:00:00+00:00"
   },
   {
+   "title": "兵庫：心温まる７２０９着難民の子へ ：地域ニュース",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1GSG5vMlY2SVl2MHRaMkhHOHRLM05ob2NvZEdSRmZnZU5mREYwbHF4S2htVHhLcGk1enhieklfUVdJSzdURk1ScWpid1hIMk1ndlppY3FMRUJrOGFQajlhVVBsVnVLcWV3M2YyNlhnc1A?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-17 05:00",
+   "published_iso": "2026-12-16T20:00:00+00:00"
+  },
+  {
    "title": "東京23区で賃貸難民？ ワンルーム激減、3LDKは一部狭小化",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb2trTnRzc2xqMmc0YXczbjFXNlR4N3VvV2ZGQnhUcXFPWTBpV1hrbXJfdzRPNzN3RllNN2h2VlJDRkp1eG9WQ3I0ZVF1RUpYdTBHSnlIUkwyeUpNNDUtWGRpWnotNXppbmNSSA?oc=5",
    "source": "日本経済新聞",
@@ -400,12 +400,12 @@
    "published_iso": "2026-12-16T19:00:00+00:00"
   },
   {
-   "title": "ＮＹ中国人移民殺害、アジア系への暴力の長い歴史を想起「いいカモだと思われている」",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTm1Ub0d1ZlBhM1drRHN3WGF2TERFWFlkbjk2bTdTaFFqdGZVYmFkWU1GLW1TYXhKRGZYQVBJOGIyRnZucmFrZkhQLU9XNl9tUmFaWlVnendyci0zNG1Bd2IyVEFidw?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-16 17:29",
-   "published_iso": "2026-12-16T08:29:00+00:00"
+   "title": "【カープ】新外国人・左の長距離打者獲得 ヤンキエル・フェルナンデス選手（23）と単年契約 （2026年12月16日掲載）",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96dV9POEVNWF9nWEFQcE1LWFdVZXJoa2tjUTlPUUVTZWxNREFkbVo2X29aaGtfZTVMaWV6Y01WQWlVRkkxOUg1WWRBYThVVFdtWDdLaVh6Zm9weE5zemhfQ3daZEN3Q21qS2hlc25pclhHdDBUMFVpWGFSLXp3QQ?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-16 19:27",
+   "published_iso": "2026-12-16T10:27:00+00:00"
   }
  ]
 }
