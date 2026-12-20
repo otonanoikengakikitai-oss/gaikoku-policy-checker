@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:52:32+00:00",
+ "generated_at": "2026-12-20T00:27:13+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,28 +8,12 @@
  ],
  "items": [
   {
-   "title": "イタリア南部で移民ボートが岩に衝突 女性や子どもら19人死亡",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWU9VUHVqOTNXd1Nva0JIVDNfY3ZKdnVUSFhBMy1VcmktMGtIdUFpa2NjaEdiclR2WkdmNzdQN3UxenVKUF9UWElocDFDVnFUSmtzUjRGQlZaMGY1eXo1NmtvLVl1YlNfQnBSRg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-20 06:45",
-   "published_iso": "2026-12-19T21:45:07+00:00"
-  },
-  {
    "title": "「外国人職員がいなければ回らない」介護現場、賃上げへの切実な願い",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xel93MnkyTDN2MVRHaDl0VlpCZTNLRUUtLWphcDdwZjlaRW43eFJ4cGJLMUZsaHgyNUtJcVBwMGRMQmd4OUdORURZVWRKSWtXNEI2X0VseG56REZnanhZdzlHaGdxeGM?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
    "published": "2026-12-20 06:00",
    "published_iso": "2026-12-19T21:00:00+00:00"
-  },
-  {
-   "title": "「従業員が胸を刺された」外国人とみられる通報 神戸三宮駅近くの繁華街 料理店で殺人未遂事件発生か",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9adXVIYmdDcFpET0lSaFJSbGNubFJ2NUFsMjlBY1lpcWh3MS05RjVId2NhS1hPWGRrU2w0UXBWUVZ4ZENiVXJGYU56RHU4WmdyNGwwRVJnRGJ2Zw?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-20 05:28",
-   "published_iso": "2026-12-19T20:28:21+00:00"
   },
   {
    "title": "賃金低い介護職、外国人が支える 高齢化率４７％の町、職員集まらず",
@@ -104,14 +88,6 @@
    "published_iso": "2026-12-19T03:47:42+00:00"
   },
   {
-   "title": "「ニューヨークにとっても大きな損失」地下鉄で中国人移民男性が少年らの暴行受け死亡 葬儀に大勢参列 人種差別への抗議広がる",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBxSTVkdGc1TUZnVjVFUklzRHRJSVVzTkU5TGZNSTRVQnZvNm9CUVVIV20xbk5FOF90YkViU0diWVh3bFhVTTJob0EtYzQ5QQ?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-19 11:21",
-   "published_iso": "2026-12-19T02:21:00+00:00"
-  },
-  {
    "title": "「全ての非正規移民に在留資格を付与せよ」と書かれた横断幕を手に行進するデモ参加者＝18日、パリ（共同） - パリで在留資格求め移民がデモ 国際移住者デー、1万人参加 - 写真・画像(1/2)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9KNEFqWFVpckUwZzJYYll6MTVISTVvcEw2b3Y1SkJKNUZZbHVKUkJMT0dhckR4eWFHQ3BPdVpvN0licHY4UTJXeWh0UnB1NDVVUV8yNndpUQ?oc=5",
    "source": "西日本新聞me",
@@ -168,6 +144,14 @@
    "published_iso": "2026-12-18T22:38:01+00:00"
   },
   {
+   "title": "ボート沈没、移民１５人死亡 イタリア首相「人身売買阻止を」",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HRXBpRWcxVXVETDFzWTBVYXY3Yl9BMkZUNzNnckpvREhzN0ZnNWt5UmZfd2pCWWdUOXNQenlUQWRhRngxcWFWRUotUVp5Q00xdzZMSDhYUllUU184eTJYckhPNA?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-19 06:44",
+   "published_iso": "2026-12-18T21:44:00+00:00"
+  },
+  {
    "title": "移民と社会：日本は「住んでよし」の国になれるか 岐路に立つ外国人受け入れ",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bWRuRmNYUHduaEtPY2NUYmUyVTFSTWhjbkdUbVRXNUlXRDFDUXJ3S1doNnQzeThvcTJBUE1fTXFDTFNobVhUMjI1c1kyUS1oMW9VS1ZIMHdlRE82S3BjYmlSU0RlcVZQ?oc=5",
    "source": "毎日新聞",
@@ -182,14 +166,6 @@
    "source_domain": "tokyo-np.co.jp",
    "published": "2026-12-19 05:00",
    "published_iso": "2026-12-18T20:00:00+00:00"
-  },
-  {
-   "title": "子ども7人 女性8人死亡 不法移民船がイタリアの島で転覆 死者不明今年1200人超",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1xY0RYSzZCM1c3NzJ3b1NubUpGNTNXb29HV1RnTjNhNVJNSVZjOUIxU2hNRmFwSHZCNW8zNTNRYmlORFVObVlEd0VmY01UT045VnFEYVZqQTdrcmpBODNiSnpIamppblJQcEZ5U0MzeHIycnd4aDktOE5B?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-19 02:07",
-   "published_iso": "2026-12-18T17:07:12+00:00"
   },
   {
    "title": "外国人剣士が武士道学ぶ 全日本学生剣道オープン大会、19日開幕",
@@ -240,28 +216,12 @@
    "published_iso": "2026-12-18T06:49:00+00:00"
   },
   {
-   "title": "【採用担当者向け】2027年に向けた外国人採用戦略 特定技能・技人国の最新動向と育成就労制度をセミナーで解説",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WX2pUM2VPRGlfUVJJZWdUcmdHeDk3dFEtR25tQm5sQ054Q25VakNzR3VFbDhUc0FqU0M1a04wZ3hXeGlDblhWRnBWNDhxMWFPa3JraU5DVEtfTV9qWUszaFB3R0h6ZnRBU004?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-18 15:16",
-   "published_iso": "2026-12-18T06:16:00+00:00"
-  },
-  {
    "title": "米、７２年ぶり移民流出超過 人口増加率、過去最低０．１５％",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVDZoTHE0ZUtJQ0VPVUx1MUdjSnczX0RkNEpaZ294N3lPVTRuYmJ1Qm85dzNOYVpqbnNWOTdXakUwR1c0RVpWRE5FMkhCdWlsTVd0UmY5ZU94Rk8td0RHaVo1NA?oc=5",
    "source": "時事ドットコム",
    "source_domain": "jiji.com",
    "published": "2026-12-18 14:46",
    "published_iso": "2026-12-18T05:46:00+00:00"
-  },
-  {
-   "title": "＜学びｅｙｅ＞日本語教育、高まる重要性 札幌の外国籍市民、10年で倍以上",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5melE4SUUyQ2hSR1NHY2hrTXNrbXBfdWl4SWlQa1pRbGt5TkNsX0stNlRzOFI4SDFHUUdWVkVoYlFnZS1CT3VxTzNLV0FYeGNUUGpMYTZwUHBiUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-18 13:24",
-   "published_iso": "2026-12-18T04:24:34+00:00"
   },
   {
    "title": "熊本県の25年宿泊者数、外国人は20%増 国際線増便が追い風",
@@ -294,14 +254,6 @@
    "source_domain": "47news.jp",
    "published": "2026-12-18 10:03",
    "published_iso": "2026-12-18T01:03:29+00:00"
-  },
-  {
-   "title": "【地域の注目企業図鑑 “エール”】「北の酒蔵」海外に活路、明治15年創業 増毛町・国稀酒造、外国人材を採用",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VUXlyYTRlaGUwaUNBSkJfSnZWcTZ4UnRMQnBTbzhvTUNVTmtfN2E1OTlicV8tYzZGdjFhbld5QmZ6VXBnU3h5RFptUS0wenI4QnVtaQ?oc=5",
-   "source": "OVO [オーヴォ]",
-   "source_domain": "kyodo.co.jp",
-   "published": "2026-12-18 10:00",
-   "published_iso": "2026-12-18T01:00:00+00:00"
   },
   {
    "title": "米国の移民、１９５４年以来の流出超過",
@@ -352,14 +304,6 @@
    "published_iso": "2026-12-17T21:00:00+00:00"
   },
   {
-   "title": "満州事変以降、開拓移民政策が急展開＜強い国と東北 近代再考・第2部開拓(3)＞",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4xcGhIa3lkQVgxTlJTeS1zM0Z0Y3FVcDhtb3VuVEN0aWZnQzU4ZTItUXYyTGx1M0RBRGtDaFJWUWJkbUQ2bXBGRmt2WjJiZkhiMmdka1RlRnRXNEE?oc=5",
-   "source": "河北新報オンライン",
-   "source_domain": "kahoku.news",
-   "published": "2026-12-18 06:00",
-   "published_iso": "2026-12-17T21:00:00+00:00"
-  },
-  {
    "title": "WSJ日本版：米国の人口、伸び急減速 移民が流出超",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1GckE3Y3ZBNV90WWdTQUJLVHgwNEJuTy1ETWV1X0NXNEFoQkxOSVVfdWhWYzRBRXl2cTkwb29iTTB5aHB1TmFGMHEyOURjNDBFNjZUWmhyVEZ6cktsU2RtRXg1NGRHZldQ?oc=5",
    "source": "毎日新聞",
@@ -406,6 +350,62 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-17 19:11",
    "published_iso": "2026-12-17T10:11:02+00:00"
+  },
+  {
+   "title": "秋葉原の違法客引き防止へ 外国人観光客などに注意呼び掛け 警視庁",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBjYXhDRWZOOE13bkwxQmtULWZLT19vMDluWHFraExNNm8yWmNmVjVQYkJQTjEwOFRmMDh3T2ZxclFRTVlIdUVlajU3Y1JpRnRoQm13LUVONEFBaEdYOGV6c1JsRko2a29STDgyQ20zTWw1UQ?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-17 18:30",
+   "published_iso": "2026-12-17T09:30:41+00:00"
+  },
+  {
+   "title": "馬喰町駅事件 入管庁と文科省、日本語教育機関へ生活指導を要請",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96SGRUTEU0NTZqeVVIWHN6RF81VzJYamdCeVB3T3V2UFJabldYZFN6THhpWXlYY25MUzN2OHcyakJHSHRncFIxOHpKNFYwcTBBbzc2TnNwQUdRbWFjNTYyelVUWTNXLVZz?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-17 16:59",
+   "published_iso": "2026-12-17T07:59:31+00:00"
+  },
+  {
+   "title": "外国人の在留資格「特定技能」と「育成就労」について、ルールの一部が変わります",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUE5DYUFodURMZTg5MkhfNWNwbnNZSWgwWTZaeVBPREZ2b2szWTVIZmtlaURBbjVOQWN0RXdjOHYwd1lmTFk0cHdMaFFGVndkdzNjdUhPQ1REQ0wxc29EYjNjS1FDN28?oc=5",
+   "source": "やさしい朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-17 13:01",
+   "published_iso": "2026-12-17T04:01:01+00:00"
+  },
+  {
+   "title": "在留資格「経営・管理」厳格化 不法在留の封じ込めと真面目な経営者保護、両立が課題",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43YW8zMDhnZTB2a1FKZDd5UkNGU0JYTE9BUkgza0cyUDZ2azRVTHlNMHR1eUVoTl9UbzByWTNnT01JVzB5dWkycTBaUDRGOUd0OW1KQw?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-12-17 12:00",
+   "published_iso": "2026-12-17T03:00:00+00:00"
+  },
+  {
+   "title": "NYで中国移民の暴行死、人種対立あおる言説 背景にあるのは何か",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xWjlxMkxVeEMyWUlTRFJnbDEtX18xTDhqTzVmZml4OGhhRXhDZURMSXdSVjE4dWlJUk1pdlUtMXYtRzE5NThwUm1zQURaSkNZMmpwS1oxU1NvMEpzeTBhYVZBZFhQLWc?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-17 12:00",
+   "published_iso": "2026-12-17T03:00:00+00:00"
+  },
+  {
+   "title": "東京23区で賃貸難民？ ワンルーム激減、3LDKは一部狭小化",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb2trTnRzc2xqMmc0YXczbjFXNlR4N3VvV2ZGQnhUcXFPWTBpV1hrbXJfdzRPNzN3RllNN2h2VlJDRkp1eG9WQ3I0ZVF1RUpYdTBHSnlIUkwyeUpNNDUtWGRpWnotNXppbmNSSA?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-17 04:00",
+   "published_iso": "2026-12-16T19:00:00+00:00"
+  },
+  {
+   "title": "ＮＹ中国人移民殺害、アジア系への暴力の長い歴史を想起「いいカモだと思われている」",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WTm1Ub0d1ZlBhM1drRHN3WGF2TERFWFlkbjk2bTdTaFFqdGZVYmFkWU1GLW1TYXhKRGZYQVBJOGIyRnZucmFrZkhQLU9XNl9tUmFaWlVnendyci0zNG1Bd2IyVEFidw?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-16 17:29",
+   "published_iso": "2026-12-16T08:29:00+00:00"
   }
  ]
 }
