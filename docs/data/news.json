@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T11:37:36+00:00",
+ "generated_at": "2026-12-20T16:48:42+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,12 +8,44 @@
  ],
  "items": [
   {
+   "title": "包丁突き刺し逃走のベトナム人技能実習生（２４）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NcUtSbUxpSHlCREM2X1p1cDk2cEFkN2M4c0R1bElHZG1hMEFSclRHa0MxS1oxQXBjNVNUVjMwcmNmcXFrbWw4VngwOVpMdw?oc=5",
+   "source": "FNNプライムオンライン",
+   "source_domain": "fnn.jp",
+   "published": "2026-12-20 21:46",
+   "published_iso": "2026-12-20T12:46:00+00:00"
+  },
+  {
+   "title": "ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XdW9FcERJOU9xZlRNTmVVODdzTzRJcW1xMmJ4UFd3NTVmSUc2THB2QUpxZVp3bjZ6UWVjTm1PX2hfa0pKakFRaUFZSm4wOWJ0Sk5BMUZwWjZuT3ZTSm13Nk1OTjRPSEYwRUpVVV9lM2tNa0ZIVVE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-20 21:26",
+   "published_iso": "2026-12-20T12:26:26+00:00"
+  },
+  {
+   "title": "母国の踊り、料理で大盛り上がり 特定技能職員を対象にＸマス会、慈恵会",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96ZWg3MHFFNDh5Ynl0N3JESkFVVGZSSHhxemZ6Uzd4TU8ydUpldGtfOUJYejJtMHZ5YWRONFBrTXl2VFd1a1R2WUk4Zw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-20 21:00",
+   "published_iso": "2026-12-20T12:00:00+00:00"
+  },
+  {
    "title": "外国人市民を対象に「バスの乗り方講座」 知多市と愛知県が初開催、降車ボタン押す体験も",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1idWtIaGtUaEpWR1doSWEyQWVwRG04MDljYUJyUUM5SnpyOV96RGF1Nmk3bE1kUDAycVliMWEtazlfVlU3VEIzSHR6d2kyZElIWTN1NTZicDZ0enpybWMwRldB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02WlM2VW9iSW1Ob2hzOXN2ZUpTX0ZrQlNHYThOd19LcUw1clpmNjNLbnV1VkZNeEJCanBsUnc4NzUxQ21uZmdhWFhRV1ZRQXY5R0VaVA?oc=5",
    "source": "中日新聞Web",
    "source_domain": "chunichi.co.jp",
    "published": "2026-12-20 20:11",
    "published_iso": "2026-12-20T11:11:16+00:00"
+  },
+  {
+   "title": "介護現場の外国人、書道やかるたで交流 松本市で正月遊びを楽しむ",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LN2lQM2xDaktGOG52V0ZrSVJMaE5lYnRlOGxfZEM2eWsxNTg2UnBvcUMxVGRMXzNJYTZadHFZXzRZTTJ2WTl1ZUw5bUFxTUZhbDdWT0JJdkRLQ3BSd3JJcmYtamFwSjZpNkJzT21jOVU?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "source_domain": "shinmai.co.jp",
+   "published": "2026-12-20 18:11",
+   "published_iso": "2026-12-20T09:11:00+00:00"
   },
   {
    "title": "特定技能人材1万人を日本就労へ ウズベク移民庁長官、ロシア偏重の就労先を多角化",
@@ -86,14 +118,6 @@
    "source_domain": "hokkaido-np.co.jp",
    "published": "2026-12-19 17:16",
    "published_iso": "2026-12-19T08:16:51+00:00"
-  },
-  {
-   "title": "あなたはがれきの中の人を助けるか 「難民」体験授業、高校生が考案 [福井県]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE90R1dXaGVJYzlJcUZwLUFIc2NHajdqVjdoYTVoeXJfSzFkdEFHN0t4VVhXQmlSNW5TZlNzSWFsal9tczFBU3E5eUxTUWdpSV8zLThBME9kb3VvVy1faG85OFVUQzRTc1k?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-19 16:00",
-   "published_iso": "2026-12-19T07:00:00+00:00"
   },
   {
    "title": "在留資格求め移民デモ パリ 1万人が参加",
@@ -248,12 +272,12 @@
    "published_iso": "2026-12-18T01:03:29+00:00"
   },
   {
-   "title": "米国の移民、１９５４年以来の流出超過",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RYkFIR2lYd3kyTnhmVWRneUdYWG9BeERlejVYQk9uMllwT3ozRlFCMVhVS3lMVmVSQzZCQ1BWcGRvV1pEMVBINW9TaTdTSDd3bnhjdDlpZDU?oc=5",
-   "source": "京都新聞デジタル",
-   "source_domain": "kyoto-np.co.jp",
-   "published": "2026-12-18 09:08",
-   "published_iso": "2026-12-18T00:08:53+00:00"
+   "title": "【地域の注目企業図鑑 “エール”】「北の酒蔵」海外に活路、明治15年創業 増毛町・国稀酒造、外国人材を採用",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odUFUcmZwUm9HNURvQWlfSlVRdlJ0NlUyOXdRU083Sy1vTGhQdldRQk1ySzFnQW1ETE9uaGF5eWZWQlExLXhmSF94RW5sSjJFdEs1cEVqVlFHTkJl?oc=5",
+   "source": "株式会社共同通信社",
+   "source_domain": "kyodo.co.jp",
+   "published": "2026-12-18 10:00",
+   "published_iso": "2026-12-18T01:00:00+00:00"
   },
   {
    "title": "【速報】米国の移民、1954年以来の流出超過",
@@ -262,14 +286,6 @@
    "source_domain": "47news.jp",
    "published": "2026-12-18 09:08",
    "published_iso": "2026-12-18T00:08:53+00:00"
-  },
-  {
-   "title": "「適切な医療提供あれば死ななかった」ウィシュマさん入管死で国に賠償命令 体重20キロ減で餓死状態も…届かなかった命のSOS【報道特集】",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wUUYtVUVJLVpPb2Jaa29FSUw3cmd6V3N1eFdfRE9fd2lPbHpLYVppS1puZHctS19Ud09ZYXgwOWdxR3RnMkhfUVFmR2NKVkxGYTJEUTlMdw?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-18 07:37",
-   "published_iso": "2026-12-17T22:37:37+00:00"
   },
   {
    "title": "米国の人口、伸び率が史上最低に トランプ政権の移民強硬策が影響",
@@ -302,6 +318,14 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-18 02:01",
    "published_iso": "2026-12-17T17:01:33+00:00"
+  },
+  {
+   "title": "京極町議への辞職勧告決議案を全会一致で可決 特定技能のミャンマー人への暴行問題で刑事告訴 法的拘束力なく本人は進退明言せず 北海道京極町",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pRUdOWUR6LUhaSGdsVFZuR2NMVlNBWENtaEthaDZ1NHdGd0N5QnRNZEJKNnpOM1ZCekwtV0p2ZzNQYmZENUpTeWVOV2tPZ2NwNVJDQURwdTVPelNRMW9fOUZIdmdlZjQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-17 20:55",
+   "published_iso": "2026-12-17T11:55:00+00:00"
   },
   {
    "title": "司法判断ないまま長期収容…入管のやり方を認めた高裁判決を不服として上告 「自由権規約を無視」と原告側",
@@ -368,14 +392,6 @@
    "published_iso": "2026-12-16T19:00:00+00:00"
   },
   {
-   "title": "訪日外国人客数 11月として過去最高 韓国からは年間初1000万人超に",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DdnB3WEtERmpOd0lPb0FTcUc5MjNFbmlFUEZuYXlPR3MxbVFZSjA1OG1BNElsVjdTYndjZXJoTDVKeXNTNkxWMXdiX1VoSDY4MHJCYlpwNHgtc3RaZ2J1Ql9laFd6cHJxZHhNdFlsVnZYZw?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-16 23:56",
-   "published_iso": "2026-12-16T14:56:17+00:00"
-  },
-  {
    "title": "外国人労働者の育成就労に「空港グラハン」など追加 井林国交相",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE11Y25oTkdfMUREWjQwTU9FdGh5bFhrRUNuUUdSckZBNFFrUWpyOS0xNFZWOXBmU3FuQjFLOVBDRjlNc3YzY0VVaUdDSE1vVWNUN00taVZwZEtGWVFzblBKY0x4NDV0STB3?oc=5",
    "source": "毎日新聞",
@@ -390,22 +406,6 @@
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-15 11:07",
    "published_iso": "2026-12-15T02:07:00+00:00"
-  },
-  {
-   "title": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yYUt3cFhxQzVKMGRud2lVaFNzX2hXdllLLXVEcE1PZ1VvZlZPWmJLWENKcmtueS1Nb3NyaVNMWHpkZS1hYWEtNGRBVEVkVkxCbXNSWFVUb25vR083QXg3UG84TEZPRVk?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-15 10:02",
-   "published_iso": "2026-12-15T01:02:14+00:00"
-  },
-  {
-   "title": "特定技能1号の対象分野 - 「給食」は別分野で受け入れ 特定技能、外食業上限は据え置き - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WOGxVb2hhNlJ2bjRwSVU3bWlyYmxWOThzeWk2czE4SmFHLVlrUm01TUR1S3QyQmtJc1hnRjcwdTlpZDhsaEU2cldOS2RKTTBPN05zbjgydw?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-15 10:00",
-   "published_iso": "2026-12-15T01:00:44+00:00"
   }
  ]
 }
