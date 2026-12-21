@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T20:26:40+00:00",
+ "generated_at": "2026-12-21T00:10:57+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,8 +8,48 @@
  ],
  "items": [
   {
-   "title": "米移民 ７２年ぶり 流出超過に 労働力不足・消費減速も",
+   "title": "入管収容者死亡 国の責任認めた判決は重い",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fWEtnNW1xcjFpV29JS0xMZ2RhRWhoeFdqNzQ4Wll3dW5sZXAzRXRBa0VqeVF5OU12T3IzRlI3bDQ4TFB4ak9rd2UxYw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-21 07:00",
+   "published_iso": "2026-12-20T22:00:00+00:00"
+  },
+  {
+   "title": "イタリアもルワンダに移民施設か",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MdllwVFNhbU5PQy0wNG9GZHBsT2lQQmRteUppMjZaem5rLU1aeTZhQWVkYjFCajFVRVlzaEd0WTB2MFpoQ3RpdkljbEVNTXhBalo3Q2xkVnk?oc=5",
+   "source": "京都新聞デジタル",
+   "source_domain": "kyoto-np.co.jp",
+   "published": "2026-12-21 05:23",
+   "published_iso": "2026-12-20T20:23:19+00:00"
+  },
+  {
+   "title": "イタリアもルワンダに移民施設か 送還促進、欧州各国に続き",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zZGM0WXR5alRxQmw1aWwxMEgwT09xSXQ2M3RBRVJjSkdWVGZQc2JoYzE1Q1M5QnQ4SVF4akJKY0YyZEVBczMwUmFrSQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-21 05:23",
+   "published_iso": "2026-12-20T20:23:17+00:00"
+  },
+  {
+   "title": "「地下水」大量採取の事業者、届け出義務づけへ…外国人らの水源地取得「不安」受け法制化",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xZ1RrZkYxd0x0dVJVNEFadHZQV0o4TmxpY0diNzh4SGREU2RQbXk0UmpPMHlOeVkyRFdvUmxiTUlUNlBlWUZyMnFDZDMzVjZBZGtBVWV2WjE2UXlKQXkzSVEyY0dZZw?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-21 05:00",
+   "published_iso": "2026-12-20T20:00:00+00:00"
+  },
+  {
+   "title": "アメリカの移民、７２年ぶり「流出超過」に…労働力不足や消費減速を懸念の声高まる",
    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rX2hCSVMzaFVfbjF4MDlKNkJOR0hLQXhsTUxsRTVPcUhzOXd5S2JxTEVXX2huejE3Ql9nU2xpNzRHdE12Q2dOSlFCRzF2aEtITmVkcHJKemlJbW9QZ0wxbkRB?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-21 05:00",
+   "published_iso": "2026-12-20T20:00:00+00:00"
+  },
+  {
+   "title": "米移民 流出超過に ７２年ぶり 労働力不足・消費減速も",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1XOHgyaUZQOWg5T2xkOHZHeDlPRG1OS1I5a0ppX29KdHVhYWRzU1NhY0Y3Rlo3NUoyRXJxbDJ4Y1NNem5rZXhJS0R0dVBJc2lsMS1XdkpFNzRMTVV6R0FSQmhIRQ?oc=5",
    "source": "読売新聞",
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-21 05:00",
@@ -48,20 +88,28 @@
    "published_iso": "2026-12-20T11:11:16+00:00"
   },
   {
-   "title": "特定技能人材1万人を日本就労へ ウズベク移民庁長官、ロシア偏重の就労先を多角化",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1peTFYV2kwYXVXRk9GQUMyeUJVbGRLNkFjMEhDLTlEVjdmM2ZWUUFnSnlJeXEyeFpZa2pQZGgxbTRpNE9ncVhxRXlXLVVCUW9mU3hGdnhZcFVJUF8wUGJlSkJldGU5al9FMDR2NERwNkFTMUY0TFE?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-20 16:19",
-   "published_iso": "2026-12-20T07:19:32+00:00"
+   "title": "介護現場の外国人、書道やかるたで交流 松本市で正月遊びを楽しむ",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1LN2lQM2xDaktGOG52V0ZrSVJMaE5lYnRlOGxfZEM2eWsxNTg2UnBvcUMxVGRMXzNJYTZadHFZXzRZTTJ2WTl1ZUw5bUFxTUZhbDdWT0JJdkRLQ3BSd3JJcmYtamFwSjZpNkJzT21jOVU?oc=5",
+   "source": "信濃毎日新聞デジタル",
+   "source_domain": "shinmai.co.jp",
+   "published": "2026-12-20 18:11",
+   "published_iso": "2026-12-20T09:11:00+00:00"
   },
   {
    "title": "ウズベキスタン移民庁のアブドゥラフモノフ長官＝10月、タシケント（共同） - 技能人材1万人、日本で就労へ ウズベキスタン移民庁長官明かす - 写真・画像(1/1)",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1mQ2pxU0t5dDdDejZfcTdSYTJRYkFxYkc0M3UtcUhWdXRZNmcxRVVzZVRhRjNGS2dCSkNPdzM0REsyTkhzUFhXU0dEdmx6VWhRc3NFOWJudw?oc=5",
    "source": "西日本新聞me",
    "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-20 16:00",
-   "published_iso": "2026-12-20T07:00:00+00:00"
+   "published": "2026-12-20 16:33",
+   "published_iso": "2026-12-20T07:33:29+00:00"
+  },
+  {
+   "title": "特定技能人材1万人を日本就労へ ウズベク移民庁長官、ロシア偏重の就労先を多角化",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1peTFYV2kwYXVXRk9GQUMyeUJVbGRLNkFjMEhDLTlEVjdmM2ZWUUFnSnlJeXEyeFpZa2pQZGgxbTRpNE9ncVhxRXlXLVVCUW9mU3hGdnhZcFVJUF8wUGJlSkJldGU5al9FMDR2NERwNkFTMUY0TFE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-20 16:19",
+   "published_iso": "2026-12-20T07:19:32+00:00"
   },
   {
    "title": "技能人材1万人、日本で就労へ ウズベキスタン移民庁長官明かす",
@@ -78,14 +126,6 @@
    "source_domain": "tbs.co.jp",
    "published": "2026-12-20 12:07",
    "published_iso": "2026-12-20T03:07:30+00:00"
-  },
-  {
-   "title": "人口減少が目前に迫る――米国経済にとっての意味とは",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE42Y2s3bGQ4NXpsVjFRNVN4V3QwTGF0SmhwT1JXMmVPb19XbU9MZkNnWmFpa2cxdWdRS25qQ2pTSlpVMnNkWEVSQmRLS0xtQQ?oc=5",
-   "source": "バロンズ・ダイジェスト",
-   "source_domain": "jiji.com",
-   "published": "2026-12-20 11:43",
-   "published_iso": "2026-12-20T02:43:15+00:00"
   },
   {
    "title": "イタリア南部で移民ボートが岩に衝突 女性や子どもら19人死亡",
@@ -182,14 +222,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-18 22:58",
    "published_iso": "2026-12-18T13:58:41+00:00"
-  },
-  {
-   "title": "外国人市民が住むこと「好意的に感じない」５年で２倍近く増 多文化共生推進図る大垣市のアンケート",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LVFhEejJKUTZINUs4YW8zdGlSMFNxQUhRTDl5a09rOVJJN3AwYVNNcS1DRE9sbXFpVE9XREdKcUVJTW1kOGRRZ0t2WHVaLTA0UmRPMA?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-18 19:25",
-   "published_iso": "2026-12-18T10:25:46+00:00"
   },
   {
    "title": "いかめし・日本酒…道南の魅力、外国人にPR 倶知安のスキー場でイベント",
@@ -312,12 +344,28 @@
    "published_iso": "2026-12-17T11:55:00+00:00"
   },
   {
+   "title": "司法判断ないまま長期収容…入管のやり方を認めた高裁判決を不服として上告 「自由権規約を無視」と原告側",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqN2loR0tsaEJ4Tm9UUFJtMElxZmJYRXpBM0tuZ2JqYzUtcTFtM1phQkdnWUgyVGdBTmhsZmJFbFFVYTZNT2dmazFwS2hRYnZrZUJR?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-12-17 19:44",
+   "published_iso": "2026-12-17T10:44:53+00:00"
+  },
+  {
    "title": "「特定技能」外国人への暴行問題 町議の辞職勧告決議案を可決",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ibHhoUlM2Z0pUVUN0cnZDQmdBOUdnZ3VBSDJEWG9Nak9IWTNKTW5YTEt2UmxhNThodDJGWEpqWDRfd1R0Ukd5STF2d3ZnV19lTHdHSjJaNzhrNTZkZVlNMkNDN2JGcVRF?oc=5",
    "source": "毎日新聞",
    "source_domain": "mainichi.jp",
    "published": "2026-12-17 19:11",
    "published_iso": "2026-12-17T10:11:02+00:00"
+  },
+  {
+   "title": "雪道に慣れない外国人観光客 空港で安全運転呼びかけ シミュレーターで交通ルール伝える 北海道",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93U0RGMFpRWDBReGx3OHlBaFREWThDUlZqTDFGRi0yT3VlRFVXbnEyYTNFdk4wNk83bGVsR3oxX1N2OTBSX3hCZHUyWXFMVzFTVE45T09Qck13Q3JqVExCMlBVSGhNbmFNR3RKTEpPYWZJR0w4VWEzQUxjVzB5cHc?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-17 17:19",
+   "published_iso": "2026-12-17T08:19:00+00:00"
   },
   {
    "title": "馬喰町駅事件 入管庁と文科省、日本語教育機関へ生活指導を要請",
@@ -336,44 +384,12 @@
    "published_iso": "2026-12-17T04:01:01+00:00"
   },
   {
-   "title": "在留資格「経営・管理」厳格化 不法在留の封じ込めと真面目な経営者保護、両立が課題",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE43YW8zMDhnZTB2a1FKZDd5UkNGU0JYTE9BUkgza0cyUDZ2azRVTHlNMHR1eUVoTl9UbzByWTNnT01JVzB5dWkycTBaUDRGOUd0OW1KQw?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-17 12:00",
-   "published_iso": "2026-12-17T03:00:00+00:00"
-  },
-  {
-   "title": "NYで中国移民の暴行死、人種対立あおる言説 背景にあるのは何か",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9xWjlxMkxVeEMyWUlTRFJnbDEtX18xTDhqTzVmZml4OGhhRXhDZURMSXdSVjE4dWlJUk1pdlUtMXYtRzE5NThwUm1zQURaSkNZMmpwS1oxU1NvMEpzeTBhYVZBZFhQLWc?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-17 12:00",
-   "published_iso": "2026-12-17T03:00:00+00:00"
-  },
-  {
    "title": "東京23区で賃貸難民？ ワンルーム激減、3LDKは一部狭小化",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBHb2trTnRzc2xqMmc0YXczbjFXNlR4N3VvV2ZGQnhUcXFPWTBpV1hrbXJfdzRPNzN3RllNN2h2VlJDRkp1eG9WQ3I0ZVF1RUpYdTBHSnlIUkwyeUpNNDUtWGRpWnotNXppbmNSSA?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
    "published": "2026-12-17 04:00",
    "published_iso": "2026-12-16T19:00:00+00:00"
-  },
-  {
-   "title": "訪日外国人客数 11月として過去最高 韓国からは年間初1000万人超に",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DdnB3WEtERmpOd0lPb0FTcUc5MjNFbmlFUEZuYXlPR3MxbVFZSjA1OG1BNElsVjdTYndjZXJoTDVKeXNTNkxWMXdiX1VoSDY4MHJCYlpwNHgtc3RaZ2J1Ql9laFd6cHJxZHhNdFlsVnZYZw?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-16 23:56",
-   "published_iso": "2026-12-16T14:56:17+00:00"
-  },
-  {
-   "title": "エヌビディアCEO、さらに複数の外国人女性と性的関係 米紙報道 [AIの時代][トランプ再来]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EUGsxUmJnVkJzcnRaRFNSREZJcDA5UnZnVjM3ZkNMcnNEM055UFptN1p4cjNkWlBYNDJMLVlyMmZJbUlIdzE2OXV6U2FmNzZlWjhGWDM2SWdsbFhHSHgyczk0TjY5bTQ?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-16 19:00",
-   "published_iso": "2026-12-16T10:00:00+00:00"
   },
   {
    "title": "外国人労働者の育成就労に「空港グラハン」など追加 井林国交相",
@@ -390,22 +406,6 @@
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-15 11:07",
    "published_iso": "2026-12-15T02:07:00+00:00"
-  },
-  {
-   "title": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yYUt3cFhxQzVKMGRud2lVaFNzX2hXdllLLXVEcE1PZ1VvZlZPWmJLWENKcmtueS1Nb3NyaVNMWHpkZS1hYWEtNGRBVEVkVkxCbXNSWFVUb25vR083QXg3UG84TEZPRVk?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-15 10:02",
-   "published_iso": "2026-12-15T01:02:14+00:00"
-  },
-  {
-   "title": "特定技能1号の対象分野 - 「給食」は別分野で受け入れ 特定技能、外食業上限は据え置き - 写真・画像(1/1)",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WOGxVb2hhNlJ2bjRwSVU3bWlyYmxWOThzeWk2czE4SmFHLVlrUm01TUR1S3QyQmtJc1hnRjcwdTlpZDhsaEU2cldOS2RKTTBPN05zbjgydw?oc=5",
-   "source": "西日本新聞me",
-   "source_domain": "nishinippon.co.jp",
-   "published": "2026-12-15 10:00",
-   "published_iso": "2026-12-15T01:00:44+00:00"
   }
  ]
 }
