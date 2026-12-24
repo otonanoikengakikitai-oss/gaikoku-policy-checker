@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T02:13:46+00:00",
+ "generated_at": "2026-12-24T09:49:25+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,20 +8,92 @@
  ],
  "items": [
   {
+   "title": "ウィシュマさん入管収容死めぐる訴訟、国が控訴 地裁判決を不服 [愛知県] [外国人]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBRUk1DdlF3OC1obmQtTDR3Z3RFQllfNjNrNHpqZkJETXZhSEt5UVVFMmI3R0ZSUGVCLXhUaEFDcjBoNUZia25XYXJYN2VfYlFiX3lLX3p6YnFPTWZGZkNJYkp1b0R6VU0?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-24 18:19",
+   "published_iso": "2026-12-24T09:19:04+00:00"
+  },
+  {
+   "title": "ウィシュマさん死亡訴訟、賠償命じられた国側が控訴 一審は入管の過失を認定、計2635万円支払い命令",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJZHh2S01MRWMwcUhzUTV1cG8zRVpvM2U2enJLaUdnNTB5MXJHdWJDRVJOZjVCZ05sZzNMU2NpaHgwZkJNYURlSGRrcDctZG9KeV9n?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-12-24 17:57",
+   "published_iso": "2026-12-24T08:57:27+00:00"
+  },
+  {
+   "title": "名古屋地裁 - ウィシュマさん訴訟、国控訴 入管の責任認定、賠償判決に不服 - 写真・画像(1/1)",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9MemJXX003ZU9hdEFzQXdYQXVCYy03WmNGRXd3Y0wtejNicWVUV1RHT0tVbGx0MWgybVlNY0RoOUFrbkMwOE0zZUU5NVlJTHhHR3pCUm1Tdw?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-24 17:45",
+   "published_iso": "2026-12-24T08:45:55+00:00"
+  },
+  {
+   "title": "ウィシュマさん訴訟、国控訴 入管の責任認定、賠償判決に不服",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YOFhrR1FsMmJmRXZ2RV9qckZCeHd4MFR3MmdaSXd0ckxTa2lObWtwQ0lxSVdhQXdoNEpfU1VDWEdEcXp1MEkyUXBtYjkxQ09CeWlRSExvWFhtUQ?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-24 17:44",
+   "published_iso": "2026-12-24T08:44:10+00:00"
+  },
+  {
+   "title": "ウィシュマさん遺族の損賠訴訟で国側が控訴 入管側の過失と死亡との因果関係認めた名古屋地裁判決に不服",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIbFA1QkgyaW16UENkZGgyclJKZi03VjIxUm9ZVW9hRzBRNjBnSGdCUGRTRWtldTRzbDU0WkN0WnhrR2VCVFdGeEZqeHVvYUxsU3ZLNg?oc=5",
+   "source": "中日新聞Web",
+   "source_domain": "chunichi.co.jp",
+   "published": "2026-12-24 17:40",
+   "published_iso": "2026-12-24T08:40:47+00:00"
+  },
+  {
+   "title": "北海道の病院で外国人診療費の値上げ加速、3倍や4倍も、背景にコスト増",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12S2dhNF9oY3pvX3ZSMElJUC1tN3Bhd1pKbmQ5MVhtMHp2X1VVZ1ZVaExyVFQ3N202RkRaZTFOS2hyb0FCZXZJclNTWFRodVV0bWVWdUkxY0lIZw?oc=5",
+   "source": "北海道新聞デジタル",
+   "source_domain": "hokkaido-np.co.jp",
+   "published": "2026-12-24 17:39",
+   "published_iso": "2026-12-24T08:39:20+00:00"
+  },
+  {
+   "title": "外国人技能実習から育成就労へ4月から制度変更、ブローカー排除へ政府の関与強めた韓国を参考…「財政的支出は膨大」と課題も",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdUlXeE8yNWtMVnZ1VVZFNDgxUG5BdDNtOWZrV1ZNMTZENi1iNzItbHpIV0lrMnBpd0o1Sm03NGN1bGVvYjc4dGpPcmdMQ3RwYmloS1Z3b05pcXk0WVB4bkxXanBuaUNCNktYVTBUbnFYdw?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-24 16:30",
+   "published_iso": "2026-12-24T07:30:00+00:00"
+  },
+  {
+   "title": "アキヤ、累計2,000人を超える外国人材を支援するFuntocoと業務提携 支援先企業へ外国人材向け社宅を優先提供",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rRFBHd1pvTW8yODhiNDdZR0ZqbTBYbXJyV002U3hIRlVkOEZiNVJMc0RCc3Z6TFdiZWtfdTZSdzJmeEx5Z284Y0swM0xXRlk0TjRmWkZCVUlVdXRYOXZTUlZSc29VNVM2ekxv?oc=5",
+   "source": "時事ドットコム",
+   "source_domain": "jiji.com",
+   "published": "2026-12-24 14:46",
+   "published_iso": "2026-12-24T05:46:00+00:00"
+  },
+  {
+   "title": "プレスリリース：［農業×特定技能セミナー］MIRAI X holdings、1月21日に農業の人手不足と特定技能・育成就労の活用を解説するオンラインセミナーを無料開催！（PR TIMES）",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5hMGlXU285NnBBX29FY1U1NWY2MlhINUxlYnlzbklpakM2VUY1MXViUlBvVXhGZjNUM1gtYVV3S3Q1Tk5DVi12XzRzWjhXbUV2SEROak5acXBKVEVKWWtKcDBrLTd6RWRl?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-24 14:23",
+   "published_iso": "2026-12-24T05:23:04+00:00"
+  },
+  {
+   "title": "【広島修道大学】広島の基町保育園で多文化共生学ぶ 人文学部ゼミの学生6人 キャンパスリポーター",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBNWnIzS2w4SHhya3hkaG16WFcwVGZIUzRkV2VHbDhFZWVWemtqM1JHRWY2Z1B2WnVBUVpCQWpuWXdvVWhvWDktRVQ0dw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-24 13:58",
+   "published_iso": "2026-12-24T04:58:48+00:00"
+  },
+  {
    "title": "中国の宇宙船初の外国人が帰還会見 「宇宙探査は全人類のもの」パキスタン宇宙飛行士",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WT2g3bnZzT2NUaWNNaXRZMzFXeVJnSEV1amxzZDhCZFU0dnFfUXV3eUFzQkstR0ppakhZOG9oM2RtYXlOT094UHc2bHlUOFIyZFhxU2EyZ1JHVlpUWUp3Zy05SzV3TGNzbFIxVjBpSU0zSE5yTGFxNGZB?oc=5",
    "source": "テレ朝NEWS",
    "source_domain": "tv-asahi.co.jp",
    "published": "2026-12-24 10:42",
    "published_iso": "2026-12-24T01:42:39+00:00"
-  },
-  {
-   "title": "参政党vs茨城知事「外国人に選ばれる県」巡り応酬 初の議席獲得、県議会での論戦に注目",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT3dWQnotQUdnZXV0Qk9rYU1KNFczNWxLZi1YMWFHWmduN3lrbWR6NTlsS2pSOGgxUU50SHNQd29RYzZtQmNPS3d0N2JNYzQyZjFHREY0XzRCbEJKUE8xNmNUeWNmX3d1dGcyRmoyRlRPSi1WazdwMC0tVllXb0NfU1NYSmRnbUZrTFJPVw?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-24 08:30",
-   "published_iso": "2026-12-23T23:30:00+00:00"
   },
   {
    "title": "外国人住民が除雪・ごみ出しルール発信 地域との橋渡し役 北海道江別市「えべコネ」始動",
@@ -64,30 +136,6 @@
    "published_iso": "2026-12-23T10:57:22+00:00"
   },
   {
-   "title": "外国人の愛知県内周遊促進 ATグループなど電動モビリティ貸し出し：ニュース",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50RDQ2ZTM5MVFFM1ZBVEd2SGZHT3gxMVhwZmluRV83UTk1QmFfNzFpcnp2QU1uYmhjNXprcmRnbTFJdlBwTUEyanhSRGVaUkh3V3hLemRQS05FNzA2YVNv?oc=5",
-   "source": "中日BIZナビ",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-23 19:52",
-   "published_iso": "2026-12-23T10:52:42+00:00"
-  },
-  {
-   "title": "県議選期間中の参政党発信 「間違った方向に誘導」茨城・大井川知事 [茨城県]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96bjFWT1hFZ2dXVThyclNWcnlSVm9rSlgwYTFEUlBGUkozUmtSUlRsUGF3Yk05cXBvR2wxenhHT3hoZXpzSmU1eUxhbWJ5LU0xbWhiRDdpU3BKYU9QVlh0S3RuYXdLTlE?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-23 19:45",
-   "published_iso": "2026-12-23T10:45:00+00:00"
-  },
-  {
-   "title": "外国人の結核予防、地域で支援を 中標津町で初の研修会",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WTlItelBRQ3ZCOTg4ZmNENDlBb28xS00zd3dLOXlJdDlRdE1kYVZUaTZGZ285dEpmM3dxZkZaZUVKa1dfeG1yTkkxSi04M3BIZWtrWDZNME0?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-23 17:19",
-   "published_iso": "2026-12-23T08:19:59+00:00"
-  },
-  {
    "title": "～書道～ 外国人から見えた奥深い魅力 \"書くこと\"に重点置かない国もある中でユネスコ無形文化遺産に登録",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qeXFIOGZNMU9Zam1jUHRjcktkVTlJVDc2Q0VPRGNBVlVhNlBPTnNTeDY5VV82T1lrTlZqd05IVU1kOWZONl9EeEw2RGdWWjJSaEFSMlFMLXhBRG5KeW1HQ0JlUHRrYkk?oc=5",
    "source": "TBS NEWS DIG",
@@ -112,36 +160,12 @@
    "published_iso": "2026-12-23T07:26:41+00:00"
   },
   {
-   "title": "特定技能「宿泊分野」に外国人留学生200名以上が受験、2027年2月2日にオンライン採用マッチングイベントを開催（PR TIMES）",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZZHVXS19oWUQwUVB2c3VPUUFhM1NmaDBfMnBWR2JtZ2JyWnIxRUxkbEwxZ1dDYW1yYWczNlkxQ1lYckhHOE9mODNxWnRyNVhwUWRZNm5MWV85MFYxQ2hoSWs2Vi1qNXJ2?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-23 16:23",
-   "published_iso": "2026-12-23T07:23:23+00:00"
-  },
-  {
    "title": "自転車が軽バンにはねられる ミャンマー国籍の技能実習生の女性が重傷 県道と市道が交わる信号機のない交差点 長野・佐久市 | SBC NEWS | 長野のニュース | SBC信越放送",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9GazdSbXhWckhMT0RPM2I2VlgwQWI2TjNNYWlFUWRvWVpzQzVSUUV4Vk9ibFFTUEJiUU9ua2lWSTdUZ3RZaVY4bXhTUjU0Q0lidkVYdWFtUEtXQQ?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-23 13:26",
    "published_iso": "2026-12-23T04:26:00+00:00"
-  },
-  {
-   "title": "ラーメンでもスシでもない！ 「焼き魚定食」に外国人客が行列 チャットGPTも勧める“日本の伝統的な朝食”の魅力とは〈2026年特選スペシャル〉",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QWVVldTlKOHlTRXAxUXB3bXQ0VEFObVV6YUl0eUJ3VVpHVkpwSF9lSlpLdTRqaUowT1gwY0JROEpnWjN3SXAyX29yMjVwcDVkZFIyaEdaNzUydw?oc=5",
-   "source": "AERA DIGITAL",
-   "source_domain": "asahi.com",
-   "published": "2026-12-23 13:00",
-   "published_iso": "2026-12-23T04:00:00+00:00"
-  },
-  {
-   "title": "東京スター銀行、セブン銀行ATMを活用した在留外国人向け口座開設サービスを拡充",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aMFQwQ0RxTWRrQXlxVVRLNDhDMkhOVU1CYlduT1J4eW5PZlkzSlREbUNaMEtHR0MySDZPa19Ob0RhYTVuLXB3dU5KY25mX2FGdjZRQjFHQTYzM1RjelJNT3BPY1FDaDM2Vk1qeA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-23 12:16",
-   "published_iso": "2026-12-23T03:16:01+00:00"
   },
   {
    "title": "留学生リーダーが地域と外国人つなぐ 神戸・兵庫区の試み",
@@ -168,6 +192,14 @@
    "published_iso": "2026-12-22T23:23:31+00:00"
   },
   {
+   "title": "【社説】入管収容死判決 希薄な人権意識の改革を",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByNElNRjVLbTFYcUYxTlR6cElPVFB4VkhrYnhDaTNnbkNhNWdBRXl3WUVmUzlaQ2xCcnNqU1U2RGljMFRIcHR5dVM4bzJycEZqM1VxNmtn?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-23 06:00",
+   "published_iso": "2026-12-22T21:00:00+00:00"
+  },
+  {
    "title": "人身取引 ネット相談窓口…性的搾取など 入管庁、外国人向け",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HR1dsRXQ5RnBEeENna2V0OGJOY2ZPOVpMdkZ1WUJCRTA3aG5XbnVlODNyU2ZRTV9rUEhGaWN5RGlvRWhYWG4tcTdUNjBOampIOU9vNjV1Ql9vWTRCNjM5ZlBVTDROUQ?oc=5",
    "source": "読売新聞",
@@ -192,6 +224,14 @@
    "published_iso": "2026-12-22T19:00:00+00:00"
   },
   {
+   "title": "移民と社会：夜間中学、外国人が6割以上（その2止） 日本語教育の場に",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE92ZWNDdV9lWFlscWJsZktEZElRdFJSWlhRZUo0NWxtZURxZVcwQWF1NmQ3bGpOWWh3MUh4TFNXZHU0akpIam5CclB3N3pFVTFVWEFsX1IzNlhsYjZhSDJiTk5NdVZ1dk1m?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-23 02:05",
+   "published_iso": "2026-12-22T17:05:23+00:00"
+  },
+  {
    "title": "阿波銀行、大阪の森興産と業務提携 外国人材紹介・定着支援で",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lanZnYmlZMldfQ2JwRnJjcDl0eEc4dEctYzM2OWNObFR2a2VGQU9hcnFaWFhnbHp5LXpFTUJOWm85LXotU2NuclNLM3o5YWJUcmkxdGRDOEdxUFgzdG1IM0JtR1Y5WWQtMmVBWQ?oc=5",
    "source": "日本経済新聞",
@@ -206,6 +246,14 @@
    "source_domain": "jiji.com",
    "published": "2026-12-22 18:33",
    "published_iso": "2026-12-22T09:33:00+00:00"
+  },
+  {
+   "title": "安全保障上重要な土地などの取得者 “外国人3％” 中国が最多の1688件",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE10ei1KYnE4MWJrZmt0cnh4QUpDMjY2RXhpRXV0SnVvWVlfcDFOM1BtUVhOcjJ1anRaYzRQbWZpT2hlRlJZcDFuMHRra0Q3Z3A1MFBmTUFJc1Z3OUc0YmdNemstb2EtMUZRTVJJUm1WRi1XUQ?oc=5",
+   "source": "テレ朝NEWS",
+   "source_domain": "tv-asahi.co.jp",
+   "published": "2026-12-22 18:21",
+   "published_iso": "2026-12-22T09:21:21+00:00"
   },
   {
    "title": "北見で外国人材共生シンポ 介護職のミャンマー人女性が交流の重要性語る",
@@ -232,14 +280,6 @@
    "published_iso": "2026-12-22T04:49:48+00:00"
   },
   {
-   "title": "自衛隊の基地など重要施設周辺の土地・建物取得 外国人、外国系法人の取得が3％に 昨年度の調査 中国が最多",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBzUWJrbFNndk8zanRkbDE0MS11OUx1NFRJdmdILWE0ZFBOQllUM1dNR01XbEN0WlBDM0E3RGxKUFJ2N2VvLTlZUFVrMWZ0a3FSakdsYzY4c1pDQ2NGLUZxdzRtVTlEeTZJLVpRbzN6U3BKYmpITjh6OFNYYkc?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-22 13:24",
-   "published_iso": "2026-12-22T04:24:01+00:00"
-  },
-  {
    "title": "重要土地の外国人による取得3649件、昨年から横ばい 内閣府調査",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84NV8ycVlWSFdTZ0hsSVh1S0diTlhFaHYzMkxXRGZlSUNEOVRSTnRxQmd1OFh5VGFrNGtxeUU0MjdUT0VaYWVITThnZU1kT1hHVlJqbktwOHU1X3ZuSDhhdGNBSGFjQ3F5N01FMg?oc=5",
    "source": "日本経済新聞",
@@ -264,60 +304,12 @@
    "published_iso": "2026-12-21T20:43:05+00:00"
   },
   {
-   "title": "11月の長期債、外国人が1年半ぶり買越額 株安でリスクオフの動き",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2WHNoV0pTd1RGWVBUSEpJdm1vRkEzY20tTGEwN3QtMXVDM2R3dWpHQzBxeWxjZE50TEljRGU0OEl1UXJWWEtJalVrYTZJVmI1LW1DZ0RHYmRucG1zMXJVTTRfSTIwcC05RVYzZA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-21 18:01",
-   "published_iso": "2026-12-21T09:01:20+00:00"
-  },
-  {
-   "title": "豪州への移民流入、さらに減少－住宅不足などで政府が受け入れ抑制 | TBS CROSS DIG with Bloomberg",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhWTI5R3Q0Zkw2VmdyYjhFelhBd1RQUjdSVjFGQmRidjlrZFl6TXAxRnh4eHdBN19tbFdiV1hkMS1HYzRJZjdNSzRoVHVmbmY4ZmtOV3FXeXgtVTJJZ1VUdHhLWTZHU3M?oc=5",
-   "source": "TBS NEWS DIG",
-   "source_domain": "tbs.co.jp",
-   "published": "2026-12-21 16:01",
-   "published_iso": "2026-12-21T07:01:00+00:00"
-  },
-  {
-   "title": "ＵＲ賃貸住宅に入居する外国人、５年ごとに在留資格確認へ…不法残留防ぐ狙い",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1XTmM5Y1g1aHRDYmpIZWdYX3ZSZmlTeHdIZktvUjdDcXVDRDJiWE8wRmdHV0hlU3VrVWRLMTROOXd6WE5feGJCM2xBZnB3NnNWOTY5cFJzR05UdlIzakQ5OGc3OW9mQQ?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-21 15:00",
-   "published_iso": "2026-12-21T06:00:00+00:00"
-  },
-  {
    "title": "NY地下鉄暴行死事件 中国人移民の料理人の葬儀に数百人 市長も参列",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VUDlQRFVybHpSck5ZTlF6Z0dac0c4RFBJa3J4OU5tNEJUdHZpWmt1cHRzN2xiYUNzWFhWTENDY1ZQdVNTQTlLRVBNTFFvOUpYWFc3dGc0SzY5Zk90ZWJodWZjUFR1MHIzaUFla25NeWtYWkt1OFlXTjBn?oc=5",
    "source": "テレ朝NEWS",
    "source_domain": "tv-asahi.co.jp",
    "published": "2026-12-21 11:14",
    "published_iso": "2026-12-21T02:14:44+00:00"
-  },
-  {
-   "title": "イタリアもルワンダに移民施設か",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5MdllwVFNhbU5PQy0wNG9GZHBsT2lQQmRteUppMjZaem5rLU1aeTZhQWVkYjFCajFVRVlzaEd0WTB2MFpoQ3RpdkljbEVNTXhBalo3Q2xkVnk?oc=5",
-   "source": "京都新聞デジタル",
-   "source_domain": "kyoto-np.co.jp",
-   "published": "2026-12-21 05:23",
-   "published_iso": "2026-12-20T20:23:19+00:00"
-  },
-  {
-   "title": "アメリカの移民、７２年ぶり「流出超過」に…労働力不足や消費減速を懸念の声高まる",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rX2hCSVMzaFVfbjF4MDlKNkJOR0hLQXhsTUxsRTVPcUhzOXd5S2JxTEVXX2huejE3Ql9nU2xpNzRHdE12Q2dOSlFCRzF2aEtITmVkcHJKemlJbW9QZ0wxbkRB?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-21 05:00",
-   "published_iso": "2026-12-20T20:00:00+00:00"
-  },
-  {
-   "title": "包丁突き刺し逃走のベトナム人技能実習生（24）を殺人未遂で逮捕 神戸三宮駅近くのベトナム料理店で 「身を守るために包丁を振り回した」と容疑を否認",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1NcUtSbUxpSHlCREM2X1p1cDk2cEFkN2M4c0R1bElHZG1hMEFSclRHa0MxS1oxQXBjNVNUVjMwcmNmcXFrbWw4VngwOVpMdw?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-20 21:46",
-   "published_iso": "2026-12-20T12:46:00+00:00"
   },
   {
    "title": "ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか",
@@ -368,14 +360,6 @@
    "published_iso": "2026-12-18T21:00:00+00:00"
   },
   {
-   "title": "米、７２年ぶり移民流出超過 人口増加率、過去最低０．１５％",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wVDZoTHE0ZUtJQ0VPVUx1MUdjSnczX0RkNEpaZ294N3lPVTRuYmJ1Qm85dzNOYVpqbnNWOTdXakUwR1c0RVpWRE5FMkhCdWlsTVd0UmY5ZU94Rk8td0RHaVo1NA?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-18 14:46",
-   "published_iso": "2026-12-18T05:46:00+00:00"
-  },
-  {
    "title": "特定技能・育成就労、運用見直し 給食業の受け入れ再開へ",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nY3FXeTdhOXFGUFFTQW9ZbTJzSGdPX1ZoUXQyaHZGQ2VFYjdYZm1jVVFSN0FnSHMyVUx2Z3dfYjk0dW5lbFJrTW9BY005MFp0UllOLTZKTUQwbTBKa3NRbXViVQ?oc=5",
    "source": "時事ドットコム",
@@ -406,6 +390,14 @@
    "source_domain": "asahi.com",
    "published": "2026-11-30 17:00",
    "published_iso": "2026-11-30T08:00:00+00:00"
+  },
+  {
+   "title": "消えた技能実習生、今も6600人不明 5年で3.6万人が失踪",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yb2h0NExkNmJOVFdFYWVKZ0c3c2ZMVkx1dEdDS1FaTjR5YmlYMWs3QWtUODBNOWhDb3lSTkYwaWQxWE1qb2xnUktlTnI4MVNhWmlQVzczN1pQRXBQV0hKQ3k4MWxUVC1H?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-11-25 17:00",
+   "published_iso": "2026-11-25T08:00:00+00:00"
   }
  ]
 }
