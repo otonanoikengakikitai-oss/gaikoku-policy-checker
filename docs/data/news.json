@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T17:02:40+00:00",
+ "generated_at": "2026-12-25T22:27:56+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,54 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "差別のない社会を街頭で訴えた3年半 「声を上げないと届かない」 [千葉県] [外国人政策 高市早苗総理 自民党]",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSC04cmZ0ejlfdUNNX2hkMTllZDAzRFNyNUMzdG9vWDgwTXYtUERxeEM3R1FvYmhiYmpFUzgxckxsdVh6Q3FmeHMxMjBPQUlXUFd0eV95d2x1eFp0am5pczdnZWtGMXhtR29wRG9SMDVyMXFmTTZXQlZTYXZ0UnFIVGJudXZBQQ?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-26 07:00",
+   "published_iso": "2026-12-25T22:00:00+00:00"
+  },
+  {
+   "title": "移民と社会：労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiM0RLOXZxbG1GTGpyNUsxMlBQZmtta3lPRjM4UlFmdHNNYnl5eUVKZDNrYnVGWVdJQjBQNGtvUEZDTzNMOVNHSHNHTk1fa3h4N1N6c2llV3hkZzdob19zSTE5WnlsVnFE?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-26 06:01",
+   "published_iso": "2026-12-25T21:01:00+00:00"
+  },
+  {
+   "title": "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？ [高市早苗首相 自民党総裁]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UY2xRVUhRT24yY05KRkxwY1lpZ2Z0SHU3MzVadF9yMGczR2JXMXJNYzA4UDU0NFB1RkdLY2d5TU9oT0dTczBnNTFmb0o3aEFIOHZJT0d0bjJqSHUtMGFBV2lGWUVaSmM?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-26 06:00",
+   "published_iso": "2026-12-25T21:00:00+00:00"
+  },
+  {
+   "title": "移民と社会：スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOF9wWk43YTlQUVVhN3RsZnhlbERXakpZaC1tZkVDMk1PMHFSS083aGl3eGg4Z0tiMkgxTUJxMzdJTmpjQWMyZ0pjZ3UwbWcxQjZPTEtSakZ5U0pKdEJIb3FxMFFYQmEx?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-26 06:00",
+   "published_iso": "2026-12-25T21:00:00+00:00"
+  },
+  {
+   "title": "永住希望外国人に日本語・生活学習 政府WG案 最長620時間",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9oYy02UzRQTG5BWkRPNUpEYXBhNmtWVlVUMktDUy1iT1l2cTBDRldSVC1KbkwyYl9kZjV6eGd0UWt3czVkZ3h1UXZXVDdrQS1nODdaYlQzcHJnRWdfZ2Ryb0UyaVN1RF8w?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-26 02:01",
+   "published_iso": "2026-12-25T17:01:16+00:00"
+  },
+  {
+   "title": "育成就労の日本語講習提供は「年間5万人」 受け入れ上限は8倍",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aNFI5ZWo3RjRaX19lUzUzcnJ6RVg3U25wc3NHVlRGQnhERjhrR21aSjdnZEVPRm0wczZpYUJqeUhiZmV6SU1xOW5XbGR5bHZ0U3M0dkVvcHFyOXhlVU5YeGFWdEZ4RUlU?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-25 20:12",
+   "published_iso": "2026-12-25T11:12:19+00:00"
+  },
   {
    "title": "特定技能・育成就労の運用方針を改定 「給食」は来年4月再開へ [写真特集1/3]",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzUEpzRVU0NldVWmNDdHdGVTlEMkdkd3h3N0I5Z1RzZ0stLWhqdzlsSVhtZ0swODJ1ekVQUERVcVl2OWlobHFxYTBmS3l1THc3WmxSdW5HVlNEemRKZmE0VXozRmNxUQ?oc=5",
@@ -62,14 +110,6 @@
    "source_domain": "jiji.com",
    "published": "2026-12-25 15:44",
    "published_iso": "2026-12-25T06:44:00+00:00"
-  },
-  {
-   "title": "日本語・生活ルールの学習、在留審査に反映へ 有識者会議が報告書 [外国人政策 高市早苗総理 自民党]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XZ2xnVjRyTTNQOHk4OV9EUXNZUkVvNnNqUDBHN1JKcGVVSTJ0ZXVONVJxQ2pHM3BmbnItUTBnQUtNX0V3T2hFY0hHVEtmcVRHWEhOcHc1aFIxTXVHSVg0ZzlPT1diU0U?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-25 15:15",
-   "published_iso": "2026-12-25T06:15:34+00:00"
   },
   {
    "title": "外国人の日本語・生活学習状況、在留5年申請時などに確認 有識者提言",
@@ -160,14 +200,6 @@
    "published_iso": "2026-12-25T01:53:00+00:00"
   },
   {
-   "title": "社会受容範囲で外国人受け入れを 政府の有識者会議が意見書",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5adFNtUTZvOEJrQjJ6bHo1dDMyYVVqSnJvQmRLYlc5bTNJRzFpWE1IejBZM3FfSnVoemlOLW80VUJLRS1KUDdnS0hXLVBWdFBBZ0hDd09zamxBUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-25 10:49",
-   "published_iso": "2026-12-25T01:49:38+00:00"
-  },
-  {
    "title": "高度外国人材の採用を目指す企業約８０社が参加 1月25日から「ジェトロ オンライン合同企業説明会 2027冬」開催",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDcDlJeFdlX3dBYXIzcjV3WU9FbVhhaDJUS0tvS0hsUVg2dTFydnNDX3o0WlVSR1VBcC1mWlgtcHc3Q2w1WHpGNDhGbzVqa1pza0hyMkVlVWlOZnlody1TcjV1YnlETUtaR1Nz?oc=5",
    "source": "時事ドットコム",
@@ -190,14 +222,6 @@
    "source_domain": "sankei.com",
    "published": "2026-12-25 07:30",
    "published_iso": "2026-12-24T22:30:00+00:00"
-  },
-  {
-   "title": "【外国人ジョッキーの有馬記念】初の外国馬ゴリアット参戦で騎乗するクリストフ・スミヨン騎手 16年前の写真判定〝2センチ差〟2着の雪辱なるか",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE01T3ZPSEJpY2lTcVRIakJYLUVaVUxxbUpydE5RVWZoMWQwUTJBQ250WmJDaENSU0JpSDc1b1BrUDBsckxBeG83WW5tUU5oMHF0eDE4MQ?oc=5",
-   "source": "中日新聞Web",
-   "source_domain": "chunichi.co.jp",
-   "published": "2026-12-25 07:00",
-   "published_iso": "2026-12-24T22:00:00+00:00"
   },
   {
    "title": "愛知の外国人「20人に1人」目前 増える南アジア系、自治体は対応急ぐ",
@@ -272,14 +296,6 @@
    "published_iso": "2026-12-24T04:58:48+00:00"
   },
   {
-   "title": "中国の宇宙船初の外国人が帰還会見 「宇宙探査は全人類のもの」パキスタン宇宙飛行士",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WT2g3bnZzT2NUaWNNaXRZMzFXeVJnSEV1amxzZDhCZFU0dnFfUXV3eUFzQkstR0ppakhZOG9oM2RtYXlOT094UHc2bHlUOFIyZFhxU2EyZ1JHVlpUWUp3Zy05SzV3TGNzbFIxVjBpSU0zSE5yTGFxNGZB?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-24 10:42",
-   "published_iso": "2026-12-24T01:42:39+00:00"
-  },
-  {
    "title": "外国人住民が除雪・ごみ出しルール発信 地域との橋渡し役 北海道江別市「えべコネ」始動",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtSGRsTktpNW9WbDg5TVdDeGwxT3lSN085dmZFX0hyWVlMLU1VckxNRk5DY3pSTVA5T1N0RnEwU3I1WHNDdUt5MUR2bkJqYXpXc0pUTFQyRVRBVmNaZHRKb194NWhfSHk0MnRpX0Y1cy1jMnRYR3c?oc=5",
    "source": "産経ニュース",
@@ -296,14 +312,6 @@
    "published_iso": "2026-12-23T16:19:01+00:00"
   },
   {
-   "title": "＜あのころ＞難民救援部隊が解散式 32年前の12月24日",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9LTXdidjBmSVRnQnQyekNCYjNqTFdXcjliZHJTMFd5eGphNFFPZW1iQ29wYWFYdmVnYmVOaHJNZ0drR0dFTzZJU3RzRQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-24 00:01",
-   "published_iso": "2026-12-23T15:01:22+00:00"
-  },
-  {
    "title": "ホテル運営の北広島・スクイーズ、外国人材紹介の札幌・ニナイテと資本提携",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UaFN2Z1JrTVJJQVR4NjhWWnBsdkw1Qk9zR2NDR1RHVFpxVTltdTZtQTNxWU1mWkFkOFBJaDZ1V2J6ekU0YU84OGlrTWVtenZMT1QzZWJ5RmNEZw?oc=5",
    "source": "北海道新聞デジタル",
@@ -312,12 +320,28 @@
    "published_iso": "2026-12-23T10:57:22+00:00"
   },
   {
+   "title": "初の餅つきに「楽しかった！」地域で暮らす外国人が日本文化体験 剣道にも挑戦 山梨",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RHBrN0NnWTh0OFdpNFQ0bFBpalIxUnY5NlQ2a2tPS0FyLVVQVC1jZWxYbDdxZXpabFRxUmtSdVpLdTBOWmJuczk5RTRET1huWUdSc0ZaZHRQQWxGRVYzT09wbjFHeC1RTGNWSnFfZXc5UnlNaU9iNGhNNklDSzg?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-23 19:55",
+   "published_iso": "2026-12-23T10:55:00+00:00"
+  },
+  {
    "title": "技能実習生や留学生が餅つき体験 日本の正月の味を楽しむ 警察官の指導で剣道体験も 山梨・甲斐警察署",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZRXFwcnQwcDNSQXNrUWNwVVlMTlpqbjliOFV2NVdfLVA0clhpS05QckRUTXRqSjAwMG9LUVlOZmRUck8zaDB2Y2ZFZjh5OHM3b1dEeWlOOXJzVjJ3TnhleDV5dVM5eTg?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-23 17:00",
    "published_iso": "2026-12-23T08:00:00+00:00"
+  },
+  {
+   "title": "博報堂DYHD、訪日外国人行動を意識データで分析 自治体に観光支援",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yQXJ2MHVjMXh6dm9naHUwbXFKVGJnZEphdFREZDUzb3cwczhFcm5FdDRtcERSeHZMdmxLbVJ5N0ptSlJsRm1XaW8xbTJ0eXYtaU50Xy1rNnJ1UkQ2azVJYzFrNE40ZnhWNV9CVA?oc=5",
+   "source": "日本経済新聞",
+   "source_domain": "nikkei.com",
+   "published": "2026-12-23 16:26",
+   "published_iso": "2026-12-23T07:26:41+00:00"
   },
   {
    "title": "自転車が軽バンにはねられる ミャンマー国籍の技能実習生の女性が重傷 県道と市道が交わる信号機のない交差点 長野・佐久市 | 長野のニュース | SBC信越放送 | SBC NEWS",
@@ -368,14 +392,6 @@
    "published_iso": "2026-12-22T09:33:00+00:00"
   },
   {
-   "title": "北見で外国人材共生シンポ 介護職のミャンマー人女性が交流の重要性語る",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Yc2JSM2FTM0pROWhYZHBCdHhqOC04MWNHTkMwMFhxTVM3ZllodWx0Vk9iQ3FnNjlmRmgzUXEtSmxJLXo4SUZUUU92UHdxNGhZZlhBRGM4TC1PUQ?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-22 17:59",
-   "published_iso": "2026-12-22T08:59:33+00:00"
-  },
-  {
    "title": "ウズベキスタン「日本で1万人以上の就労」目指す ロシアの移民規制で行き先多角化",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wZG9DcTQ2V3FsR2NESDB2bDZQeWo0STYzQ1Q0Mm9uVmxzemVkRUgzN1M1SWtMcXprSHBVa1R6TDJyS0hnYmxXOUxINWhBNVhneV91ZVdRRU9sY1FwNFhBb0hRZ183blJJcm00RWFadVcxU1NkYnc?oc=5",
    "source": "産経ニュース",
@@ -390,22 +406,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-22 13:49",
    "published_iso": "2026-12-22T04:49:48+00:00"
-  },
-  {
-   "title": "居住地域の外国人比率によって、外国人への意識は異なるのか ～「国際化と外国人に関する意識調査」の結果から ①～ #745",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1FQkpRMFBNelh1TV81dFBvc2M4YTVhRGk3aFJGbVA5RlNTUDRhZHM2TzNCR0cxcjRnM2tHbHZzeURsOWRTTFZYZ3FpQkl0UklFMHA2QlNOT010SGNzREE?oc=5",
-   "source": "NHK",
-   "source_domain": "nhk.or.jp",
-   "published": "2026-12-22 05:43",
-   "published_iso": "2026-12-21T20:43:05+00:00"
-  },
-  {
-   "title": "NY地下鉄暴行死事件 中国人移民の料理人の葬儀に数百人 市長も参列",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VUDlQRFVybHpSck5ZTlF6Z0dac0c4RFBJa3J4OU5tNEJUdHZpWmt1cHRzN2xiYUNzWFhWTENDY1ZQdVNTQTlLRVBNTFFvOUpYWFc3dGc0SzY5Zk90ZWJodWZjUFR1MHIzaUFla25NeWtYWkt1OFlXTjBn?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-21 11:14",
-   "published_iso": "2026-12-21T02:14:44+00:00"
   }
  ]
 }
