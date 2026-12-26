@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:00:14+00:00",
+ "generated_at": "2026-12-26T20:37:55+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,22 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "高市政権のゼロプランで進む強制送還と外国人ヘイト 2027年春に控える統一地方選挙への恐れも",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5VOTNWQ0ZQUURpalJDVHM0ZS1nQXAxMThpWnBTOTg1WHVpWkJJR0lheTZkTTJFQmwxZFh0SWwwbEgtYWs2LUtiSlBubWlpbjJUeWtv?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-12-27 05:00",
+   "published_iso": "2026-12-26T20:00:00+00:00"
+  },
+  {
+   "title": "＜社説＞原発被災地の外国人 サポート体制の確立早急に",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05c1gtWjhSQjN0UkFlOWJtSXNwX0tEMjctWXJvYW41ZExhWnd3WHA5c0xBSjRXNEtFZzhLNkRiWWNtZlo5X1o3MXc1YnpIYjU3Wi1oR0Z0bmNqTVU?oc=5",
+   "source": "河北新報オンライン",
+   "source_domain": "kahoku.news",
+   "published": "2026-12-27 05:00",
+   "published_iso": "2026-12-26T20:00:00+00:00"
+  },
   {
    "title": "外国人市民も防犯呼びかけ 四街道署が年末警戒出動式",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qT05WQXFxbTJ5ekpCQlVFeUdhcl9zdVRJWldfWEp0a3pZYnVObmZGZ1BrM0ZLQ2xsQ09wNEdWaDZGeXZtWkxWUk9ERQ?oc=5",
@@ -264,14 +280,6 @@
    "published_iso": "2026-12-23T10:57:22+00:00"
   },
   {
-   "title": "【阪神】マイナーでもプレーした外国人右腕3選手と育成契約 背番号も決定 それぞれが喜びと意気込み語る",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9iNDV3UWJyZVNCbGJHME5CZGpLaXJsZ0NCQ21EajZCSDNxMkd6cWl1Z3RrSlY2MVBHMmlkT2ZqOVotbTlOeVB6Yll0TE5wZlRIWFNDaTZONVdISG4wa1VaNDVoQXhBS3FzdFJlLU56WGxuQ01LVktIYWwtTQ?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-23 13:19",
-   "published_iso": "2026-12-23T04:19:00+00:00"
-  },
-  {
    "title": "反移民「極右」政党潰しに向けた部会設置で独上院決議 メルツ氏は反対、問われる民主主義",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNVRGNFkxdlhucWo0bGQ0WTJYdEZyRXgxa2toT1B4SW9BTm5LMF90Z0pGSFVnQ0hnVG1nTnF5RU8zT3BFUWppdGhxenZfUk91NDJORkVnZkRuWXZCeW9yY0FabTlwbWx0VVJkRXl4SGVxZWEteW5DU0xjU2F2cnF0cE9vTV9mUk1uTGdYSg?oc=5",
    "source": "産経ニュース",
@@ -304,12 +312,12 @@
    "published_iso": "2026-12-22T04:49:48+00:00"
   },
   {
-   "title": "NY地下鉄暴行死事件 中国人移民の料理人の葬儀に数百人 市長も参列",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9VUDlQRFVybHpSck5ZTlF6Z0dac0c4RFBJa3J4OU5tNEJUdHZpWmt1cHRzN2xiYUNzWFhWTENDY1ZQdVNTQTlLRVBNTFFvOUpYWFc3dGc0SzY5Zk90ZWJodWZjUFR1MHIzaUFla25NeWtYWkt1OFlXTjBn?oc=5",
-   "source": "テレ朝NEWS",
-   "source_domain": "tv-asahi.co.jp",
-   "published": "2026-12-21 11:14",
-   "published_iso": "2026-12-21T02:14:44+00:00"
+   "title": "平野啓一郎のリアルトーク・ｉｎ・ＮＹ：中国系移民死亡事件の余波 根底に人種的偏見か",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xM1ZXWTZxR0RIWlFXVEk4NmNtazVGUnpoTm5jbXZfU2F4bFdBQnR3bWxUT0lBZGpmM2ZUSXIyejRoRGlIcldUdVhrc05aN08xX1ZTR2gwOEpGT2RfZHdtdm8xRG85UHg3?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-22 02:00",
+   "published_iso": "2026-12-21T17:00:59+00:00"
   },
   {
    "title": "アメリカの移民、７２年ぶり「流出超過」に…労働力不足や消費減速を懸念の声高まる",
@@ -320,14 +328,6 @@
    "published_iso": "2026-12-20T20:00:00+00:00"
   },
   {
-   "title": "ベトナム国籍の技能実習生を殺人未遂で逮捕、容疑は否認 神戸・三宮で男性を刺したか",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5XdW9FcERJOU9xZlRNTmVVODdzTzRJcW1xMmJ4UFd3NTVmSUc2THB2QUpxZVp3bjZ6UWVjTm1PX2hfa0pKakFRaUFZSm4wOWJ0Sk5BMUZwWjZuT3ZTSm13Nk1OTjRPSEYwRUpVVV9lM2tNa0ZIVVE?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-20 21:26",
-   "published_iso": "2026-12-20T12:26:26+00:00"
-  },
-  {
    "title": "特定技能人材1万人を日本就労へ ウズベク移民庁長官、ロシア偏重の就労先を多角化",
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1peTFYV2kwYXVXRk9GQUMyeUJVbGRLNkFjMEhDLTlEVjdmM2ZWUUFnSnlJeXEyeFpZa2pQZGgxbTRpNE9ncVhxRXlXLVVCUW9mU3hGdnhZcFVJUF8wUGJlSkJldGU5al9FMDR2NERwNkFTMUY0TFE?oc=5",
    "source": "産経ニュース",
@@ -336,12 +336,12 @@
    "published_iso": "2026-12-20T07:19:32+00:00"
   },
   {
-   "title": "イタリア南部で移民ボートが岩に衝突 女性や子どもら19人死亡",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tWU9VUHVqOTNXd1Nva0JIVDNfY3ZKdnVUSFhBMy1VcmktMGtIdUFpa2NjaEdiclR2WkdmNzdQN3UxenVKUF9UWElocDFDVnFUSmtzUjRGQlZaMGY1eXo1NmtvLVl1YlNfQnBSRg?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-20 06:45",
-   "published_iso": "2026-12-19T21:45:07+00:00"
+   "title": "【事件】技能実習生として入国のベトナム国籍の男 不法残留で現行犯逮捕 東広島署",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE44QVRrcy1xcm9zQW1IREUzNWNyVUh1M2s5WnM3eW80Z0dJRXhvZGJxeEFNamxHVHpIeVBqdnF0SzZfd2ZGTmRzcEl1OA?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-18 17:00",
+   "published_iso": "2026-12-18T08:00:00+00:00"
   },
   {
    "title": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更",
