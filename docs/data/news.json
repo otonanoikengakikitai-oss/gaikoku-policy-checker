@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T04:45:43+00:00",
+ "generated_at": "2026-12-28T13:53:48+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,12 +8,60 @@
  ],
  "items": [
   {
+   "title": "ルビオ米国務長官「的絞った攻撃に成功」 両親はキューバ系移民",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5aTkNJanpsY1lmY0tZc2pGSU41dnJMMVBCNDB2bmlPbWZXWGU4SkFBWTRTU3JLMUFvQmN6akstUjdGNHdvQXBaZHZQNEhUalFyQUxjOTlrQk9EUkZWbnBPQndsdl9paEVZ?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-28 21:54",
+   "published_iso": "2026-12-28T12:54:02+00:00"
+  },
+  {
+   "title": "伊極右党首、ウクライナ支援停止を公約に 「移民送還強化を」",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA3b01tS2xBLTNlM1BpNldNdXFLSkE5TER4T0R5Zl9OMktfa09ZVVhIVGJ3Y2ZxdlJzZU9EQm93RVlocTNnZUVqVkFBZw?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2026-12-28 17:34",
+   "published_iso": "2026-12-28T08:34:20+00:00"
+  },
+  {
+   "title": "ウクライナ支援停止を公約 イタリア極右党首 来年の総選挙見据え 移民の強制送還拡大も",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UMjlhc0RxMXZwWmRzVXVJaDJUekdWOUh5d3ZSRWI2QTNnalpPNTlyUHliWnZqSDlOM2phRXliM0RQc3JFSVdXMFRBaGE2ZW1obTZ4OFh0cXlMTlBtandMR1lVMzdPWG9IS0c1elduWHE2QktjNVE?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-28 16:53",
+   "published_iso": "2026-12-28T07:53:08+00:00"
+  },
+  {
+   "title": "ウクライナ支援停止を公約 イタリア極右党首、移民送還強化",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVTFpUndwMVV3UG9YY2NBbnBqWFZCQWtjdWYyU0paWkhQZUlpbXFOeWp0UUc1OVJxU2lvbzA2U1RPOVZfQnkxNkQ3SXhYVUJIS0s4LXFn?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
+   "published": "2026-12-28 15:33",
+   "published_iso": "2026-12-28T06:33:39+00:00"
+  },
+  {
    "title": "「外国人いらない」「黒人ダメ」と4回断られても 長野のりんご農家に嫁いだタンザニア人女性 差別乗り越え「価値は一緒」貫く【2026年読まれた記事】",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5YWGtTZ1Z6S25RQmFNWEJJcWJiN0pXRWNveXR4RUJYX0ZicnRVY2tNdDhCMHRubndsd2hNV2VMakxxbzlDQ0RzdUViemt4dw?oc=5",
    "source": "FNNプライムオンライン",
    "source_domain": "fnn.jp",
    "published": "2026-12-28 12:00",
    "published_iso": "2026-12-28T03:00:00+00:00"
+  },
+  {
+   "title": "防衛費を独自試算、「ダサい」簗氏、外国人問題…記者が見た令和8年下半期の国会質疑5選",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNblE4elJDcU9nOW15cFhTd0FTZVJRQXpuOTVsVE5MSUI1OW1uUUlvZXRocGJNUDhpUFg1ZjA1Y19jXzFURkozWU44NElVOHFwYlBBek9yT1JpSW1hUWNDSjhFcmwwUlAzOTljN0JMS21tQVBYS0tWb0kwX2k2LVFIamNLUjRqTzNnUmdFMg?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-28 11:00",
+   "published_iso": "2026-12-28T02:00:00+00:00"
+  },
+  {
+   "title": "【日本で学びたい】外国人受け入れに国は“数値目標”検討…共生の現場から見えた課題",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUNaT3J0VzVQNm9oOG5jMldPQUwwRGowU0NKcTVUcGZVeEZPeUlZa1FsTGZzeWN6TC1aZXlnWDVpVm8zQXJTQnpyVzAtMXdwOGdrWmF3VXRNajhFeWRJSGV4Sk5VRkx5Mks2WFBKQUQyUjl6OV91ZlZHcVQ1Uzh4T3ZKcXFrNHM?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-28 07:00",
+   "published_iso": "2026-12-27T22:00:00+00:00"
   },
   {
    "title": "在留資格、運用一部改定",
@@ -40,14 +88,6 @@
    "published_iso": "2026-12-27T20:03:24+00:00"
   },
   {
-   "title": "外国人の「日本語・生活学習プログラム」導入へ、政府有識者会議の報告書…在留資格審査の判断材料に",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xRjRKRWJ5cUdOd1UtQXZRTHBuYko5bDZjVnNfcm4wbGtEX1FVaEdIdEtjeWt2QXc2WE9ncUc3SlVWbXBfc2pxTFZqMWlNemg2MFVhMGp4QTR3S0o2bGlnSFQ0cFlCdw?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-28 05:00",
-   "published_iso": "2026-12-27T20:00:00+00:00"
-  },
-  {
    "title": "外国人に「法令、守りますか」 入国カードに質問新設、なぜ今",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbm9iSktaZG1QZlJnSjd0ZW9aTlZ5dGkwNXg1T1g4ajl4U081UUt1Q1ViRW44MGNxUFlxeGEzaFQxUHI4S0p2eUNMV2Jnakp0NGxUQVh1dFh4VzFl?oc=5",
    "source": "朝日新聞",
@@ -56,8 +96,8 @@
    "published_iso": "2026-12-27T20:00:00+00:00"
   },
   {
-   "title": "「日本語学習」導入へ報告書 政府有識者会議 在留資格要件に提案",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1rRGFPd1piU2ljampkSkprYVpMNkVYRWJETVRZQ1VQX3l1R24xc25wRy14SVlNQkhNdHpLS2NBcnpBeGNiNEFQejhpUHNBcjJ0bmxPYlYxaXFuT25Pb3VvQnJLRQ?oc=5",
+   "title": "外国人の「日本語・生活学習プログラム」導入へ、政府有識者会議の報告書…在留資格審査の判断材料に",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xRjRKRWJ5cUdOd1UtQXZRTHBuYko5bDZjVnNfcm4wbGtEX1FVaEdIdEtjeWt2QXc2WE9ncUc3SlVWbXBfc2pxTFZqMWlNemg2MFVhMGp4QTR3S0o2bGlnSFQ0cFlCdw?oc=5",
    "source": "読売新聞",
    "source_domain": "yomiuri.co.jp",
    "published": "2026-12-28 05:00",
@@ -136,16 +176,16 @@
    "published_iso": "2026-12-27T02:00:00+00:00"
   },
   {
-   "title": "外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１）",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iZG1NdnhuWmh6bVh2UWMwQ2FKc3NCa1F2Slg1dy1FZm5UbmFzRE1ERmlTLWNzOEp2aklxanplWnRqdW9rSmMxMW42NFhsRXlvWk1uYnRfbGJES185RXlqbHFkbw?oc=5",
+   "title": "外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２）",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRmNONTRUSDJWZTZSZGd5UWJRWDFsWG53T2NXMEJqYk9RbkJsa3h5dk5LcWlMY2pmWDduN2x2OG1aS1ZlZTFtakdHc052SjdZaWJLY2VoVkh6VEl3eWhoSGM5TQ?oc=5",
    "source": "時事ドットコム",
    "source_domain": "jiji.com",
    "published": "2026-12-27 07:14",
    "published_iso": "2026-12-26T22:14:00+00:00"
   },
   {
-   "title": "外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２）",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRmNONTRUSDJWZTZSZGd5UWJRWDFsWG53T2NXMEJqYk9RbkJsa3h5dk5LcWlMY2pmWDduN2x2OG1aS1ZlZTFtakdHc052SjdZaWJLY2VoVkh6VEl3eWhoSGM5TQ?oc=5",
+   "title": "外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１）",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iZG1NdnhuWmh6bVh2UWMwQ2FKc3NCa1F2Slg1dy1FZm5UbmFzRE1ERmlTLWNzOEp2aklxanplWnRqdW9rSmMxMW42NFhsRXlvWk1uYnRfbGJES185RXlqbHFkbw?oc=5",
    "source": "時事ドットコム",
    "source_domain": "jiji.com",
    "published": "2026-12-27 07:14",
@@ -170,6 +210,14 @@
   {
    "title": "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？ [高市早苗首相 自民党総裁]",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UY2xRVUhRT24yY05KRkxwY1lpZ2Z0SHU3MzVadF9yMGczR2JXMXJNYzA4UDU0NFB1RkdLY2d5TU9oT0dTczBnNTFmb0o3aEFIOHZJT0d0bjJqSHUtMGFBV2lGWUVaSmM?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-26 06:00",
+   "published_iso": "2026-12-25T21:00:00+00:00"
+  },
+  {
+   "title": "物価高、外国人増加が不安な若い親 高市氏への期待は「イメージ」？ 動画",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVjJtekROVUtfWUVuMEJRZ2VlVWJud29ZaFJ4RE5Ma2lXeTVsaTBBbXNyUkd2UGRqT0Z2TWpyZ0RiNmxqeklGa1VNSHFMTXhicG15dFlCZUd3dHFPa2dzUU91ZjEtZnZhSHB1UWt2WDVJYTUybUZaeWhMWk41cDRzem8zSnIwR0RFazVVeGZTQTRPcDJ3?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
    "published": "2026-12-26 06:00",
@@ -224,6 +272,14 @@
    "published_iso": "2026-12-25T08:33:51+00:00"
   },
   {
+   "title": "免許証情報で外国人ＤＢを作成 静岡県警が不正流用",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kREJTSHFiaGpUMEVLM0dkQnlyRGNkN3BBUFRfcFMyZ2FveWd1YnVYcnFKbmFRQzQtR1VrUjRRY1FLcXc5QzdUMEZhWWdVWFpzMHN3?oc=5",
+   "source": "東京新聞",
+   "source_domain": "tokyo-np.co.jp",
+   "published": "2026-12-25 15:59",
+   "published_iso": "2026-12-25T06:59:39+00:00"
+  },
+  {
    "title": "外国人受け入れ「社会受容範囲で」 「量的管理」巡り政府ＷＧ意見書",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5TWDhZT2xuTy13VGhFdk9lSzFTV0M2WFNOd3RhM3h3VWpLN01WbmlJbGRQdnA2aEZlN3k1TUxidzZaQ0VxMHVHZEtTNDlIbUE0VWdyTFlqMURMdDI0czJXcVRCUQ?oc=5",
    "source": "時事ドットコム",
@@ -232,28 +288,12 @@
    "published_iso": "2026-12-25T06:44:00+00:00"
   },
   {
-   "title": "外国人受け入れ、社会受容範囲で 有識者会議WGが意見書 量的管理導入是非には言及せず",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPczVlaThsODBNWmJCYzM2Yk5HamFEWkwtX25rRXlwcWllMHVRcWxuY1QtNENUVUlmTEJ1cGRBOTh6VTIwbEhZMHFoT0VlazczQWlSbktKZUoyanV4Ui1nVkhHYm40Z3k1T0FfNElLWmNGZUQ0SzlqY0VfVWs3T0JHdDZyc3duOUUyZHR2Qg?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-25 14:29",
-   "published_iso": "2026-12-25T05:29:19+00:00"
-  },
-  {
    "title": "外国人受け入れ企業「生活支援の費用負担を」 政府有識者WGが提起",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HU0lBR0h2VG04ZU44ZU45LWN4UWtzYmMtbFlCODNSRVRldENpWjk2Nm5ZblFwZVFFYThpZVpLakF6dF85Q09DTmRNaXBRbkkybE9Ha19NQnpxQzNORWlXSmFXb0F2Z0lOS28xdA?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
    "published": "2026-12-25 11:01",
    "published_iso": "2026-12-25T02:01:22+00:00"
-  },
-  {
-   "title": "岡田将生が5年ぶりの舞台「移民」 土居志央梨と二人芝居「夫婦のすれ違いに共感」",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qMlVUTzlUMl9YVG96d3M0UDU3Q2dQZGEzOHFSQUxGY0dRdHFlOFNqSHlmckZINUJlbkFMbmNXb1FMN3NMekZOd0p2TjBpTHk2QnJOS2J3cEVtbUxjTHdJclhWZGxqVzNQbnlOcllfM0xzeE1VNUE?oc=5",
-   "source": "産経ニュース",
-   "source_domain": "sankei.com",
-   "published": "2026-12-25 07:30",
-   "published_iso": "2026-12-24T22:30:00+00:00"
   },
   {
    "title": "愛知の外国人「20人に1人」目前 増える南アジア系、自治体は対応急ぐ",
@@ -288,12 +328,12 @@
    "published_iso": "2026-12-24T07:30:00+00:00"
   },
   {
-   "title": "ホテル運営の北広島・スクイーズ、外国人材紹介の札幌・ニナイテと資本提携",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UaFN2Z1JrTVJJQVR4NjhWWnBsdkw1Qk9zR2NDR1RHVFpxVTltdTZtQTNxWU1mWkFkOFBJaDZ1V2J6ekU0YU84OGlrTWVtenZMT1QzZWJ5RmNEZw?oc=5",
-   "source": "北海道新聞デジタル",
-   "source_domain": "hokkaido-np.co.jp",
-   "published": "2026-12-23 19:57",
-   "published_iso": "2026-12-23T10:57:22+00:00"
+   "title": "技能実習生や留学生が餅つき体験 日本の正月の味を楽しむ 警察官の指導で剣道体験も 山梨・甲斐警察署",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZRXFwcnQwcDNSQXNrUWNwVVlMTlpqbjliOFV2NVdfLVA0clhpS05QckRUTXRqSjAwMG9LUVlOZmRUck8zaDB2Y2ZFZjh5OHM3b1dEeWlOOXJzVjJ3TnhleDV5dVM5eTg?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-23 17:00",
+   "published_iso": "2026-12-23T08:00:00+00:00"
   },
   {
    "title": "（Ｑｕｅｓｔｉｏｎ）米で中国人移民暴行死、ヘイトクライムでは？ ビバリー・ユエン・トンプソンさん",
@@ -316,8 +356,8 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bWRuRmNYUHduaEtPY2NUYmUyVTFSTWhjbkdUbVRXNUlXRDFDUXJ3S1doNnQzeThvcTJBUE1fTXFDTFNobVhUMjI1c1kyUS1oMW9VS1ZIMHdlRE82S3BjYmlSU0RlcVZQ?oc=5",
    "source": "毎日新聞",
    "source_domain": "mainichi.jp",
-   "published": "2026-12-19 06:00",
-   "published_iso": "2026-12-18T21:00:00+00:00"
+   "published": "2026-12-19 17:00",
+   "published_iso": "2026-12-19T08:00:00+00:00"
   },
   {
    "title": "外国人の在留資格「特定技能」と「育成就労」について、ルールの一部が変わります",
@@ -332,6 +372,14 @@
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yYUt3cFhxQzVKMGRud2lVaFNzX2hXdllLLXVEcE1PZ1VvZlZPWmJLWENKcmtueS1Nb3NyaVNMWHpkZS1hYWEtNGRBVEVkVkxCbXNSWFVUb25vR083QXg3UG84TEZPRVk?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
+   "published": "2026-12-15 17:00",
+   "published_iso": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "特定技能・育成就労の運用方針を改定 「給食」は来年4月再開へ",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TVDFYbXVJZmI3aWJ0NFFyYlU0c2tJaFdpMHcwUWdmUEFkSUQyWk5KakhpamV2b3JMQnFrUnBRNkVvQmE3MW9JNDlCOGpkZFJBWGZSZEdSc2JSTW1KZFF5bDB0RHlVZFFM?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
    "published": "2026-12-15 17:00",
    "published_iso": "2026-12-15T08:00:00+00:00"
   },
@@ -358,38 +406,6 @@
    "source_domain": "nhk.or.jp",
    "published": "2026-12-08 17:00",
    "published_iso": "2026-12-08T08:00:00+00:00"
-  },
-  {
-   "title": "「日本の法令、守る意思ある？」入国カードに新質問、なぜ外国人だけ",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA2dU5lYmFrdDQtWlZuZVJTY1VWNnA0SlNJQUpMS2JISnVWUjNLQWl2ODdyQWNZVUYtdkZwSk05b2FZSVVKblBWQS0zREJKYk0yZ3pPQUZZZzZyNDBkQ0czaTN0enhBbEE?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-30 17:00",
-   "published_iso": "2026-11-30T08:00:00+00:00"
-  },
-  {
-   "title": "消えた技能実習生、今も6600人不明 5年で3.6万人が失踪",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yb2h0NExkNmJOVFdFYWVKZ0c3c2ZMVkx1dEdDS1FaTjR5YmlYMWs3QWtUODBNOWhDb3lSTkYwaWQxWE1qb2xnUktlTnI4MVNhWmlQVzczN1pQRXBQV0hKQ3k4MWxUVC1H?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-11-25 17:00",
-   "published_iso": "2026-11-25T08:00:00+00:00"
-  },
-  {
-   "title": "技能実習生の逸失利益「67歳まで日本水準」判決 専門家「画期的」 [千葉県] [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13bi1RU2hnbWlyN3pBcGpnVjBiQ3RNVWJEMm1EdVlsaDRhYm13eVZZZzJwT2JoZXlMUFRXYkNWVXVQekFEYXRQSm1UY0hNOU1kR1hPSkFzOUpxRlRva01lTXFiTE5XTXM?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-09 17:00",
-   "published_iso": "2026-11-09T08:00:00+00:00"
-  },
-  {
-   "title": "育成就労の日本語教育、認定校は3校のみ 来春開始も教員確保進まず [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QZ0JOaGI5RVBaNllQYlVUTnY0RFlWVnFDdzJTbmV5YUktQjZrQnNmM1FzQmhxdXAwSUQ0LTBZZUJmSEhPU0Y2dGNTbjRNNzJGMzZVb3JZZ0lqdVZ2YlAwRmE1NVRuZ2s?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-01 16:00",
-   "published_iso": "2026-11-01T07:00:00+00:00"
   }
  ]
 }
