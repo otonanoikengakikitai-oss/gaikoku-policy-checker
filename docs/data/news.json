@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T02:25:14+00:00",
+ "generated_at": "2026-12-30T10:17:21+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,54 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "国民・玉木氏「これはもう移民」特定技能2号に受け入れ上限規制を 統一地方選のテーマに",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYl83ZG1KMjFSaWkwV0U1QkNNOXpQeUo0UWRPNVoteGJBRlNTRHFNSVR4bWRwdlh6OVIzcFF1OFplNWExblpWR1FIRHF5dWdFNjBFRzVnamVPYUZVNHhzbGZWbXpzQVlvaUxiaXBOZHIxQ2FwVGUycXllM1p5MVVYNHRaaWF2RlJWVmxNVQ?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-30 15:48",
+   "published_iso": "2026-12-30T06:48:52+00:00"
+  },
+  {
+   "title": "熊本県の観光消費額、２０２５年は過去最高４１９６億円…外国人観光客の増加や物価高騰が影響",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9HdkxMa0ZKRTlJRWlDTndscGl6S2tBWmY4RTdCNGFIZE9IRU9zamtkUGZEdFp0cFZpNi1WVUxhZXBfMjJtaXJWaVM5MGgzTnYzLXZPeGFSMkhJaVVnUGNfRXpHN01XWm1NMmh0cEhPcUxMQQ?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-30 14:39",
+   "published_iso": "2026-12-30T05:39:00+00:00"
+  },
+  {
+   "title": "東国原氏、外国人政策は喫緊の課題 中国は「厄介な隣人」も「宮崎牛を中国に売りたい」",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZGxZNW05Z0RXQkZiY1p4U295M2loX1Q2eV8xdm9XY0ZaTUw2QlhseFJXdmVuR2xvMTg4dGIzQ1BpT2FORlZ2MVVHSUM2OEJxWWdTcUxIU252c2E0QUttemxhdkN4NF9uRTBhX1lmcmE4cHgxSWFLZnZJREdnbGFZcjduNFZsY2JKSW1kag?oc=5",
+   "source": "産経ニュース",
+   "source_domain": "sankei.com",
+   "published": "2026-12-30 14:05",
+   "published_iso": "2026-12-30T05:05:59+00:00"
+  },
+  {
+   "title": "移民政策に翻弄された人々の「その後」“歴史的敗北”中間選挙でアメリカは変わるのか（2026年12月29日掲載）",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNEhiMFBQZ25oMTJ2RWJGUWpwQjJwS3JrZGhqLXVUN2Y3VWxIN2NDQUJLbDJkQzQyamVxYWJtbkx4b1JjUUNJd2l0ajhsTFVYTnVicFJMaDNJa2pCQ3hyalVkX1c4SlRHQm1veEFDd2MyQnVrNUR2Tkl5MlZMb1hDczJ2Q2o?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2026-12-30 13:40",
+   "published_iso": "2026-12-30T04:40:00+00:00"
+  },
+  {
+   "title": "ベトナム人労働者の送り出し先、台湾が日本抜き首位に 5年ぶり逆転",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lOVdHSW01WF92ZVpHRDlRU2JGU25VMFpxV2NXU0hsY21JOTZ5SUFtZms3QTRKRGdZbXhKdDJfRnV6WU1QMEZ5dk9uMkUtYU5IOXdtMmRoUjZCRTBxM2xFd202ZmgxbE0?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-30 13:00",
+   "published_iso": "2026-12-30T04:00:00+00:00"
+  },
+  {
+   "title": "東国原英夫氏、外国人政策「日本語教育や文化・ルールを守ることを徹底」「刑法犯認知件数のチェック必要」",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wTlJnWE9MRjEtY1U1UzZTcHljb0ktVlhHS1JVdHpGOWI1WHJydUk2aXZYc0NqcXFXQW9qMUNTS1EwUVR6MFRVbDNiOHQ5UXBhNkNhNzdQUkhLaHVyNUNGYVMtZjRyN1pxQXJadHBkMndYZw?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-30 10:26",
+   "published_iso": "2026-12-30T01:26:00+00:00"
+  },
   {
    "title": "『国家の品格』日本は圧倒的に道徳心が高い 移民を減らさなきゃ、伝統を守るためにね 話の肖像画 数学者・作家 藤原正彦＜29",
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQalN3cER4VEFhSmR0enE2T3VtbUFfbkVCLVFwazN4UHJ3TTZVeXBxcWdTWVFKVTktSmJSeVVlYmxKdnpXMlYxbFJISGJFRWRjSUNNd244eUNYRTRXd2RkMHFORElEZXBYTFpxQjc4bjNHemlmeVp5c0hPRzl6THpKaV9xdlhwTk4tMFVXWXlJT19ldHZWVE9nWUxpVEhsNE9q?oc=5",
@@ -25,7 +73,15 @@
   },
   {
    "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変更し外国人労働者を受け入れ再開 北海道京極町",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTFBabjVkaWk4WTZBZkxVNFNFZWFmQV9XcnRFVjhtYzhhaEpTOWxhbFJLUGdhUlNUY3l0TXUxamY0a2prRG5nR0x3ZVRwQVZRRktvYmF0UUl2b3VwdXZyQklqaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zejRUN3pqekR4a1JIU180dEdYWnduNy1pMHRMWjNFc1hsYThGemNfY3B6TVZ4OFFTTWVieGdvd0xkbWRxOExJaDBtTFVoOENfRm5nN2FXMA?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-30 07:15",
+   "published_iso": "2026-12-29T22:15:00+00:00"
+  },
+  {
+   "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変更し外国人労働者を受け入れ再開 北海道京極町 | 北海道のニュース｜HBC北海道放送 (3ページ)",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZTJmbWczTFdYUHhEa0pWRm91ZFZGT3NKVkdIVDVFeUJmUjNfbloySjEyQWd2UEl5NU00R1R1ZkVERDNnUjg4ZUxKVVVoLWY5QWtHcVdXbnpSallESUx6WjJtVQ?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-30 07:15",
@@ -73,7 +129,7 @@
   },
   {
    "title": "【特集】ミャンマー人技能実習生 サッカー大会で国際交流 新たな一歩を踏み出した青年と地域とのつながり《新潟》",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOR0x1dTRzWnVMYzBwZ2l1TVdFTUQtVVdhSWx6eUdSMlJJcXI4dHlQUldQVEZPZ0JxZFVKSlBwYnlnX2hIVnhscTlHbFlsV3k5ald4eUlrQ3BuUWRRbXFwWHd1SUF2UF9LS0h5eTVNREtYTDllRFN0WXNXbWxjUGtzRmQ1LXJQU09sU1d1dW5R?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc01TZEtIYXdKbHUxaUNaaUIzYnNFd01QTEpzYnh5SDBPNks0WU53ZEtOWk9mTXFwcE02aWZIM2FxNzNNVi1mNnM2TnNtazNyeTY0Y3NDTzJ0dDZZaXVwSTVPNlprUUpXQUlCcW9hbEpjaEhwMVE4VnhWUzFqSHBZc0FwY1V4b25xV3VMZmVn?oc=5",
    "source": "日テレNEWS NNN",
    "source_domain": "ntv.co.jp",
    "published": "2026-12-29 20:00",
@@ -224,6 +280,14 @@
    "published_iso": "2026-12-27T20:03:00+00:00"
   },
   {
+   "title": "外国人に「法令、守りますか」 入国カードに質問新設、なぜ今",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbm9iSktaZG1QZlJnSjd0ZW9aTlZ5dGkwNXg1T1g4ajl4U081UUt1Q1ViRW44MGNxUFlxeGEzaFQxUHI4S0p2eUNMV2Jnakp0NGxUQVh1dFh4VzFl?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-12-28 05:00",
+   "published_iso": "2026-12-27T20:00:00+00:00"
+  },
+  {
    "title": "外国人の「日本語・生活学習プログラム」導入へ、政府有識者会議の報告書…在留資格審査の判断材料に",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xRjRKRWJ5cUdOd1UtQXZRTHBuYko5bDZjVnNfcm4wbGtEX1FVaEdIdEtjeWt2QXc2WE9ncUc3SlVWbXBfc2pxTFZqMWlNemg2MFVhMGp4QTR3S0o2bGlnSFQ0cFlCdw?oc=5",
    "source": "読売新聞",
@@ -246,14 +310,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-28 02:01",
    "published_iso": "2026-12-27T17:01:21+00:00"
-  },
-  {
-   "title": "帰国できない外国人と食卓囲む「地域食堂」 仙台のNPO主催",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DX2g1Qk94N25NM1h2bnA1akxsNXRIRWJGSlhEWVhuM21xeEhGRU5xOTZ2ZVNJQjN4eDJZQTdOMnU3TkxQRmVDQU1VZWpkZV9tNWMxTHhnN1JLeHc?oc=5",
-   "source": "河北新報オンライン",
-   "source_domain": "kahoku.news",
-   "published": "2026-12-27 20:40",
-   "published_iso": "2026-12-27T11:40:00+00:00"
   },
   {
    "title": "韓国 外国人が半数を占める町では 日本と重なる事情も…",
@@ -280,20 +336,12 @@
    "published_iso": "2026-12-27T02:00:00+00:00"
   },
   {
-   "title": "外国人増加、影響分析が先決 国立社会保障・人口問題研究所の是川夕国際関係部長―外国人政策・インタビュー（２）",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1PRmNONTRUSDJWZTZSZGd5UWJRWDFsWG53T2NXMEJqYk9RbkJsa3h5dk5LcWlMY2pmWDduN2x2OG1aS1ZlZTFtakdHc052SjdZaWJLY2VoVkh6VEl3eWhoSGM5TQ?oc=5",
+   "title": "外国人「抑制方向の量的管理を」 日本維新の会の藤田文武共同代表―外国人政策・インタビュー（１）",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1iZG1NdnhuWmh6bVh2UWMwQ2FKc3NCa1F2Slg1dy1FZm5UbmFzRE1ERmlTLWNzOEp2aklxanplWnRqdW9rSmMxMW42NFhsRXlvWk1uYnRfbGJES185RXlqbHFkbw?oc=5",
    "source": "時事ドットコム",
    "source_domain": "jiji.com",
    "published": "2026-12-27 07:14",
    "published_iso": "2026-12-26T22:14:00+00:00"
-  },
-  {
-   "title": "鳥取県内の外国人技能実習生受け入れ事業所７５・４％で法令違反 鳥取労働局調査",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1rMmlic3dncGNCZUo1YjlGYUF2UG9CSlllTFZJaGRUOU9iWVdHZWdoR1JhR0c1alk3WjVhbDdSN0JqYnhEZ2NPcVZzVQ?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-27 05:00",
-   "published_iso": "2026-12-26T20:00:00+00:00"
   },
   {
    "title": "移民と社会：労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
@@ -337,7 +385,7 @@
   },
   {
    "title": "技能実習生や留学生が餅つき体験 日本の正月の味を楽しむ 警察官の指導で剣道体験も 山梨・甲斐警察署",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZRXFwcnQwcDNSQXNrUWNwVVlMTlpqbjliOFV2NVdfLVA0clhpS05QckRUTXRqSjAwMG9LUVlOZmRUck8zaDB2Y2ZFZjh5OHM3b1dEeWlOOXJzVjJ3TnhleDV5dVM5eTg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ZRUR3Z0JlM3ZvSWhkYzFfc0Z1UVg4R015YUE3aVBLTTNGTnMyN1V0YjFWMV9Ua095QmtrakZGTzFfb1gwNFhqVnV0VUZnRkZxaDIyVDl4aw?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-23 17:00",
@@ -358,54 +406,6 @@
    "source_domain": "nikkei.com",
    "published": "2026-12-23 10:00",
    "published_iso": "2026-12-23T01:00:00+00:00"
-  },
-  {
-   "title": "町議側が謝罪申し出も「不誠実」 特定技能の外国人への暴行問題",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RUXVPYllTdHAxbnBINTdFUFNuMV9kYndPeXk1cnl0T1N0THdkTmV5VGZBTnZycTkzODRCOERFZW5tamUxVnluQXJ4c3QzT3RXczA4S3AzVFpWSG1zY0VJSVhxTUdoNEtS?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-22 13:49",
-   "published_iso": "2026-12-22T04:49:48+00:00"
-  },
-  {
-   "title": "移民と社会：日本は「住んでよし」の国になれるか 岐路に立つ外国人受け入れ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bWRuRmNYUHduaEtPY2NUYmUyVTFSTWhjbkdUbVRXNUlXRDFDUXJ3S1doNnQzeThvcTJBUE1fTXFDTFNobVhUMjI1c1kyUS1oMW9VS1ZIMHdlRE82S3BjYmlSU0RlcVZQ?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-19 17:00",
-   "published_iso": "2026-12-19T08:00:00+00:00"
-  },
-  {
-   "title": "外国人の在留資格「特定技能」と「育成就労」について、ルールの一部が変わります",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IUE5DYUFodURMZTg5MkhfNWNwbnNZSWgwWTZaeVBPREZ2b2szWTVIZmtlaURBbjVOQWN0RXdjOHYwd1lmTFk0cHdMaFFGVndkdzNjdUhPQ1REQ0wxc29EYjNjS1FDN28?oc=5",
-   "source": "やさしい朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-16 17:00",
-   "published_iso": "2026-12-16T08:00:00+00:00"
-  },
-  {
-   "title": "在留資格「特定技能」「育成就労」、介護や建設など7分野の運用変更",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yYUt3cFhxQzVKMGRud2lVaFNzX2hXdllLLXVEcE1PZ1VvZlZPWmJLWENKcmtueS1Nb3NyaVNMWHpkZS1hYWEtNGRBVEVkVkxCbXNSWFVUb25vR083QXg3UG84TEZPRVk?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-15 17:00",
-   "published_iso": "2026-12-15T08:00:00+00:00"
-  },
-  {
-   "title": "特定技能・育成就労の運用方針を改定 「給食」は来年4月再開へ",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TVDFYbXVJZmI3aWJ0NFFyYlU0c2tJaFdpMHcwUWdmUEFkSUQyWk5KakhpamV2b3JMQnFrUnBRNkVvQmE3MW9JNDlCOGpkZFJBWGZSZEdSc2JSTW1KZFF5bDB0RHlVZFFM?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-15 17:00",
-   "published_iso": "2026-12-15T08:00:00+00:00"
-  },
-  {
-   "title": "特定技能・育成就労、運用見直し 給食業の受け入れ再開へ",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9nY3FXeTdhOXFGUFFTQW9ZbTJzSGdPX1ZoUXQyaHZGQ2VFYjdYZm1jVVFSN0FnSHMyVUx2Z3dfYjk0dW5lbFJrTW9BY005MFp0UllOLTZKTUQwbTBKa3NRbXViVQ?oc=5",
-   "source": "時事ドットコム",
-   "source_domain": "jiji.com",
-   "published": "2026-12-15 17:00",
-   "published_iso": "2026-12-15T08:00:00+00:00"
   }
  ]
 }
