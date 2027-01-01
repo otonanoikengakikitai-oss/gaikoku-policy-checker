@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T21:46:11+00:00",
+ "generated_at": "2027-01-01T02:25:45+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,14 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "Book Review：移民を巡る欧州の苦闘を元に日本の移民政策に貴重な知見を提供 評者・黒木亮",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZ2x3NVZWeTVyT2RiNlNWcTJ5OFJrSTNBQVJvdkNZejZodE5zWTZwc1diY1Uza2p5RVNvbUlBUnprZ1hCSXZfLVdTYmFnS2JwMWFhTHZZZjJua0hNUEZLUlZvLTY0UzNldXpCNXl6TGc1eXBwMEdFdWxLMHRiak0?oc=5",
+   "source": "週刊エコノミスト Online",
+   "source_domain": "mainichi.jp",
+   "published": "2027-01-01 09:33",
+   "published_iso": "2027-01-01T00:33:45+00:00"
+  },
   {
    "title": "サッカー日本代表・大岩剛新監督が語った『自分にしかない強み』 異例の外国人コーチ招聘「日本がさらに大きくなるための刺激にしたい」",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tNVVheXg4ZE1FZ1RRMlBKU0pBVmI2VDlVMnlOSHR6NVIxWVkxT3ZRamtWNVY5VWxEcjdlWVdYdmpKV20wX2EybGFWU3FpQjNNNEo3aw?oc=5",
@@ -30,14 +38,6 @@
    "source_domain": "hokkaido-np.co.jp",
    "published": "2027-01-01 05:00",
    "published_iso": "2026-12-31T20:00:00+00:00"
-  },
-  {
-   "title": "上板町の社員寮2室焼ける 外国人技能実習生が食事中に出火【徳島】（2026年12月31日掲載）｜JRT NEWS NNN",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEhFdlJfeWFlbi11bEdGczZzdXhJTmRrUXVTVE5fOHFHUUM1cHJUdm5fc0FpRlhTMFlyc19FV2FkTGxvZm1HbHhlX2ppNTl2NkN6ZVlpU2lFM3QySGlOREkyT2gwektvU2tiZ09obG9ZXzI1QXFWV0NpNkpTWFVLSzktMVRRazA?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2027-01-01 02:28",
-   "published_iso": "2026-12-31T17:28:00+00:00"
   },
   {
    "title": "【2026ながさき回顧】「行くべき52か所」選出で外国人観光客が増加 観光地長崎の1年《長崎》",
@@ -256,14 +256,6 @@
    "published_iso": "2026-12-28T08:57:25+00:00"
   },
   {
-   "title": "【日本で学びたい】外国人受け入れに国は“数値目標”検討…共生の現場から見えた課題",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNLUNaT3J0VzVQNm9oOG5jMldPQUwwRGowU0NKcTVUcGZVeEZPeUlZa1FsTGZzeWN6TC1aZXlnWDVpVm8zQXJTQnpyVzAtMXdwOGdrWmF3VXRNajhFeWRJSGV4Sk5VRkx5Mks2WFBKQUQyUjl6OV91ZlZHcVQ1Uzh4T3ZKcXFrNHM?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-28 07:00",
-   "published_iso": "2026-12-27T22:00:00+00:00"
-  },
-  {
    "title": "トランプ大統領 ソマリアへの送金禁止を表明 移民の母国への送金が「テロリストに渡っている」と一方的に主張",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TY3FOcE1KdHRlM3lFNm1KUml6UXdyX0VtRGpTRkxlc0ZzNG9GbUR3VVpodFZlY2Y5VWt1eGlMczc4dnJ6M2plWWpJRjhjbThGU1JMZWhEbw?oc=5",
    "source": "TBS NEWS DIG",
@@ -274,14 +266,6 @@
   {
    "title": "外国人に「法令、守りますか」 入国カードに質問新設、なぜ今",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbm9iSktaZG1QZlJnSjd0ZW9aTlZ5dGkwNXg1T1g4ajl4U081UUt1Q1ViRW44MGNxUFlxeGEzaFQxUHI4S0p2eUNMV2Jnakp0NGxUQVh1dFh4VzFl?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-28 05:00",
-   "published_iso": "2026-12-27T20:00:00+00:00"
-  },
-  {
-   "title": "ロヒンギャ、細る支援 子ども４人、月１２ドル「食料、２０日でなくなる」",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kSTFjSTJoOGFSbHNkaE43ZzZ5SEdZVDI0LVVMRHNVdzVTaWNKLUZvdnItRkV0TWpabTJpMllVSVRha0daRVh4LXlackZBWWVjWjA0b3V5WU5ZbERS?oc=5",
    "source": "朝日新聞",
    "source_domain": "asahi.com",
    "published": "2026-12-28 05:00",
@@ -326,14 +310,6 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-26 06:01",
    "published_iso": "2026-12-25T21:01:00+00:00"
-  },
-  {
-   "title": "移民と社会：スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOF9wWk43YTlQUVVhN3RsZnhlbERXakpZaC1tZkVDMk1PMHFSS083aGl3eGg4Z0tiMkgxTUJxMzdJTmpjQWMyZ0pjZ3UwbWcxQjZPTEtSakZ5U0pKdEJIb3FxMFFYQmEx?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-26 06:00",
-   "published_iso": "2026-12-25T21:00:00+00:00"
   },
   {
    "title": "育成就労の日本語講習提供は「年間5万人」 受け入れ上限は8倍",
@@ -406,6 +382,30 @@
    "source_domain": "tbs.co.jp",
    "published": "2026-12-10 17:00",
    "published_iso": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "title": "消えた技能実習生、今も6600人不明 5年で3.6万人が失踪",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yb2h0NExkNmJOVFdFYWVKZ0c3c2ZMVkx1dEdDS1FaTjR5YmlYMWs3QWtUODBNOWhDb3lSTkYwaWQxWE1qb2xnUktlTnI4MVNhWmlQVzczN1pQRXBQV0hKQ3k4MWxUVC1H?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-11-25 17:00",
+   "published_iso": "2026-11-25T08:00:00+00:00"
+  },
+  {
+   "title": "技能実習生の逸失利益「67歳まで日本水準」判決 専門家「画期的」 [千葉県] [外国人]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE13bi1RU2hnbWlyN3pBcGpnVjBiQ3RNVWJEMm1EdVlsaDRhYm13eVZZZzJwT2JoZXlMUFRXYkNWVXVQekFEYXRQSm1UY0hNOU1kR1hPSkFzOUpxRlRva01lTXFiTE5XTXM?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-11-09 17:00",
+   "published_iso": "2026-11-09T08:00:00+00:00"
+  },
+  {
+   "title": "育成就労の日本語教育、認定校は3校のみ 来春開始も教員確保進まず [外国人]",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QZ0JOaGI5RVBaNllQYlVUTnY0RFlWVnFDdzJTbmV5YUktQjZrQnNmM1FzQmhxdXAwSUQ0LTBZZUJmSEhPU0Y2dGNTbjRNNzJGMzZVb3JZZ0lqdVZ2YlAwRmE1NVRuZ2s?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2026-11-01 16:00",
+   "published_iso": "2026-11-01T07:00:00+00:00"
   }
  ]
 }
