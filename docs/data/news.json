@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T02:25:45+00:00",
+ "generated_at": "2027-01-01T10:40:40+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -8,12 +8,36 @@
  ],
  "items": [
   {
+   "title": "【国籍を超えて（３）】外国人住民、全国で初の400万人超 福島県人口割合は1.23％ 外国人住民増加続く 「やさしい日本語」も紹介【新年特集・歩み寄って福島】",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5ab1ZERHBBNzNYTDU0T3BHM2pSTnh2eTZnQlVjWGEzUDk3U0lPVzhFckZVaE0wQWpiWXN5d29ldGpGdlhJTHFzY0g4QQ?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2027-01-01 19:00",
+   "published_iso": "2027-01-01T10:00:00+00:00"
+  },
+  {
+   "title": "【国籍を超えて（２）】祭りが原点 飯坂ＲＣ、外国人みこし 新白河国際教育学院（西郷）、新白河異文化祭り【新年特集・歩み寄って福島】",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrd2Fhckw2RDBtMFFiODVzZGU2MlZWM3R5cTl6UmFhU21vMXRrbFprMm8wZEhnNktHYjhpVFkxQ1lxREVrZUlSc1V4NA?oc=5",
+   "source": "47NEWS",
+   "source_domain": "47news.jp",
+   "published": "2027-01-01 19:00",
+   "published_iso": "2027-01-01T10:00:00+00:00"
+  },
+  {
+   "title": "岡田将生さんと土居志央梨さん 2人芝居で「おもろい夫婦」を [写真特集1/9]",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pODhVNjVNcmhVcEFQMXRoYmh2eGdybm9PTzlKcFA4dUJralpvM3ExZ0ZuZG1XY2V1RDl2ZkRLWkdQSE1OTm41NlFYNFJzd1dsaXN6WDNYYlFkTFlTUGRRNmVOVndNZw?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2027-01-01 15:59",
+   "published_iso": "2027-01-01T06:59:00+00:00"
+  },
+  {
    "title": "Book Review：移民を巡る欧州の苦闘を元に日本の移民政策に貴重な知見を提供 評者・黒木亮",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxZ2x3NVZWeTVyT2RiNlNWcTJ5OFJrSTNBQVJvdkNZejZodE5zWTZwc1diY1Uza2p5RVNvbUlBUnprZ1hCSXZfLVdTYmFnS2JwMWFhTHZZZjJua0hNUEZLUlZvLTY0UzNldXpCNXl6TGc1eXBwMEdFdWxLMHRiak0?oc=5",
    "source": "週刊エコノミスト Online",
    "source_domain": "mainichi.jp",
-   "published": "2027-01-01 09:33",
-   "published_iso": "2027-01-01T00:33:45+00:00"
+   "published": "2027-01-01 09:40",
+   "published_iso": "2027-01-01T00:40:20+00:00"
   },
   {
    "title": "サッカー日本代表・大岩剛新監督が語った『自分にしかない強み』 異例の外国人コーチ招聘「日本がさらに大きくなるための刺激にしたい」",
@@ -40,14 +64,6 @@
    "published_iso": "2026-12-31T20:00:00+00:00"
   },
   {
-   "title": "【2026ながさき回顧】「行くべき52か所」選出で外国人観光客が増加 観光地長崎の1年《長崎》",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTUhKQTVUUjZtTnJKNHhISnpwM1IxVG5fUDBvZlUxU2hMRnQ2S2VZeXpjUDdnelJfVXZjakxDdjhLN096dGVPWmNtQ2JRRzBoTzNxSEdtUkhkNWRMN1JqTTZXT1hVMlQ1eVlvdjZXeHVtOXVjbnc1STlNdjJsOF9IRzVOXzkyTk0?oc=5",
-   "source": "日テレNEWS NNN",
-   "source_domain": "ntv.co.jp",
-   "published": "2026-12-31 09:00",
-   "published_iso": "2026-12-31T00:00:00+00:00"
-  },
-  {
    "title": "育成就労、日本語講習枠５万人分 政府「足りるか予断許さず」―外国人政策",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1UTDZmMWxsR3FOZTBKZkc4MlJ5SktqTXRtcW14QzIyLXZHdzJkNEpxdEttb05FdHlMbUtncDRjcGRtZU5VMzU3TWw0RVNfTGFRZ0VncENUWUIxSkViVU9FSzZfaw?oc=5",
    "source": "時事ドットコム",
@@ -57,9 +73,9 @@
   },
   {
    "title": "中村哲さんのサツマイモで難民支援 アフガニスタン帰還難民に配布",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NTE9IQ2JXc0FPRG1FbGxNRDhhVERWRWlJZ19sN3pkejZ5eG9nakxRWUl0cFNIbm9GMTM4ZE1vNWlRVHNkSzQ0ODdVYw?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xZDIwdk51aGhlanZOc0RFelJSZUtTdFdmY2E4T19PZFdHUHV2VFB6eEpuM1RocUxFV1hHb0tmdnZ0Z1pRa2VKU3kyQTRQaVdsT3Fyd3R3?oc=5",
+   "source": "西日本新聞me",
+   "source_domain": "nishinippon.co.jp",
    "published": "2026-12-31 06:00",
    "published_iso": "2026-12-30T21:00:00+00:00"
   },
@@ -128,16 +144,16 @@
    "published_iso": "2026-12-30T00:34:31+00:00"
   },
   {
-   "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変更し外国人労働者を受け入れ再開 北海道京極町",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5zejRUN3pqekR4a1JIU180dEdYWnduNy1pMHRMWjNFc1hsYThGemNfY3B6TVZ4OFFTTWVieGdvd0xkbWRxOExJaDBtTFVoOENfRm5nN2FXMA?oc=5",
+   "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変更し外国人労働者を受け入れ再開 北海道京極町 | 北海道のニュース｜HBC北海道放送 (1ページ)",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE96bnB0VzdlaUtiNHItQWs5ZERXbkt5WGFvZW1tNDYxb3plVkhkaTVqcERyT2tzWFZlZFBGYm82MHFOcHpvZ1VjT05RclE0MEJnaTRiRGxncFRPeUhENnhVY2syallVeEk?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-30 07:15",
    "published_iso": "2026-12-29T22:15:00+00:00"
   },
   {
-   "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変更し外国人労働者を受け入れ再開 北海道京極町 | 北海道のニュース｜HBC北海道放送 (3ページ)",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE54ZTJmbWczTFdYUHhEa0pWRm91ZFZGT3NKVkdIVDVFeUJmUjNfbloySjEyQWd2UEl5NU00R1R1ZkVERDNnUjg4ZUxKVVVoLWY5QWtHcVdXbnpSallESUx6WjJtVQ?oc=5",
+   "title": "人権侵害で認定取り消しの現職町議が47日後に別法人設立 技能実習から特定技能へ変更し外国人労働者を受け入れ再開 北海道京極町",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5oTFBabjVkaWk4WTZBZkxVNFNFZWFmQV9XcnRFVjhtYzhhaEpTOWxhbFJLUGdhUlNUY3l0TXUxamY0a2prRG5nR0x3ZVRwQVZRRktvYmF0UUl2b3VwdXZyQklqaw?oc=5",
    "source": "TBS NEWS DIG",
    "source_domain": "tbs.co.jp",
    "published": "2026-12-30 07:15",
@@ -216,14 +232,6 @@
    "published_iso": "2026-12-29T02:15:50+00:00"
   },
   {
-   "title": "外国人との共生「食」通じ考える 通報報奨金制度の背景や影響 茨大で集会 「人権尊重が基本の社会に」",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BTTJNNURfc0xVUFl6TWJYbWZacHg2azNBNjljdEQ3bWF1WXFkdGFDWDduYVVTRDZITmJ4VGF0MHE2Znk2dncwYzJLTGFkMGdUdERj?oc=5",
-   "source": "東京新聞",
-   "source_domain": "tokyo-np.co.jp",
-   "published": "2026-12-29 08:01",
-   "published_iso": "2026-12-28T23:01:34+00:00"
-  },
-  {
    "title": "外国人差別 2年越し抗議 「入管法改悪反対アクション」 新宿駅の活動ひと区切り 問題意識は絶やさず",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LT3A5Sjc4dXIyU0UxX3ZaUDNsZndpdk5leGpIeU1aN0dyU0l5bnZTSGstcERLMmY4Z01CRzU2Q2U4R3k0X0hoZ2ZfOTJkS01KTDZZ?oc=5",
    "source": "東京新聞",
@@ -264,30 +272,6 @@
    "published_iso": "2026-12-27T20:03:00+00:00"
   },
   {
-   "title": "外国人に「法令、守りますか」 入国カードに質問新設、なぜ今",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFbm9iSktaZG1QZlJnSjd0ZW9aTlZ5dGkwNXg1T1g4ajl4U081UUt1Q1ViRW44MGNxUFlxeGEzaFQxUHI4S0p2eUNMV2Jnakp0NGxUQVh1dFh4VzFl?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-28 05:00",
-   "published_iso": "2026-12-27T20:00:00+00:00"
-  },
-  {
-   "title": "ともに・共生社会へ：MOTTAINAI 大学生から中学生へ 出前授業 環境問題、世代リレー",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9CYlBYdWsyd3MxNWNzMVZnbzBnSU9Vbm1fQWs2U0Z2bGctbFBDMHV1cEliSmk2dGdCMmVJMDAwNmRkcXdzcEZKVGpSUDBacG5MTDNZMm9qTE5FS1N0Wmg5c21nMmx0RXV6?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-28 02:02",
-   "published_iso": "2026-12-27T17:02:21+00:00"
-  },
-  {
-   "title": "ともに・共生社会へ：MOTTAINAI 大学生から中学生へ 出前授業 環境問題、世代リレー 井藤元 東京理科大教授",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tXzFDU3ZPaUd2VW5wX0tZLVYwelU3SWNESDhHR0hBSXpCeDd1ZHBJbTBPVHJOYnhoM29wT1gtUkI3eXh5eWdkZTFXLV8yTHFXQWtORzZLWEpjNGx1WnJRWmZtNTFCVlhi?oc=5",
-   "source": "毎日新聞",
-   "source_domain": "mainichi.jp",
-   "published": "2026-12-28 02:02",
-   "published_iso": "2026-12-27T17:02:18+00:00"
-  },
-  {
    "title": "「ドンロー主義」の現在地：ベネズエラ作戦1年 米移民の賛否交錯 南部フロリダ州「リトル・ベネズエラ」",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OdXFibFFmWExYY1RveTBab1d1eTdjOWIxamU3Y25DQWlyU2puZEtTMUJYZmhDRXVyOVBHUHAzV3JORlozLXhrREp1cDVZOUJ0QXlrTlBITW94dDh4eUVWTXhBZmp5U21Q?oc=5",
    "source": "毎日新聞",
@@ -304,12 +288,28 @@
    "published_iso": "2026-12-27T02:00:00+00:00"
   },
   {
+   "title": "技能実習生の受け入れ事業所の６割で「労基法違反」、安全基準違反・賃金支払いの違反多く…アーク溶接で特殊健康診断を実施していなかったケースも",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9STS11bmNnRzRTcTFkb2pJUzBvbmJ1dVBmTnpack8wYU1OS2VKemx0SFFFb3FBRFR4d3JXNFh6UE9rcGpXUXhDNUhDRE5RdkFfaTNpaFFmVEY4eWY1VzNxY3Y3cEVXTVlCT1ZBQnNmM3h1UQ?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-26 17:05",
+   "published_iso": "2026-12-26T08:05:00+00:00"
+  },
+  {
    "title": "移民と社会：労働力不足、差別…移民政策の厳格化が生むひずみ 日本への教訓",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBiM0RLOXZxbG1GTGpyNUsxMlBQZmtta3lPRjM4UlFmdHNNYnl5eUVKZDNrYnVGWVdJQjBQNGtvUEZDTzNMOVNHSHNHTk1fa3h4N1N6c2llV3hkZzdob19zSTE5WnlsVnFE?oc=5",
    "source": "毎日新聞",
    "source_domain": "mainichi.jp",
    "published": "2026-12-26 06:01",
    "published_iso": "2026-12-25T21:01:00+00:00"
+  },
+  {
+   "title": "移民と社会：スウェーデン、欧州の「犯罪の首都」に 元ギャングが明かす事情",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5EOF9wWk43YTlQUVVhN3RsZnhlbERXakpZaC1tZkVDMk1PMHFSS083aGl3eGg4Z0tiMkgxTUJxMzdJTmpjQWMyZ0pjZ3UwbWcxQjZPTEtSakZ5U0pKdEJIb3FxMFFYQmEx?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-26 06:00",
+   "published_iso": "2026-12-25T21:00:00+00:00"
   },
   {
    "title": "育成就労の日本語講習提供は「年間5万人」 受け入れ上限は8倍",
@@ -334,6 +334,14 @@
    "source_domain": "asahi.com",
    "published": "2026-12-25 17:33",
    "published_iso": "2026-12-25T08:33:51+00:00"
+  },
+  {
+   "title": "外国人技能実習から育成就労へ4月から制度変更、ブローカー排除へ政府の関与強めた韓国を参考…「財政的支出は膨大」と課題も",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBPdUlXeE8yNWtMVnZ1VVZFNDgxUG5BdDNtOWZrV1ZNMTZENi1iNzItbHpIV0lrMnBpd0o1Sm03NGN1bGVvYjc4dGpPcmdMQ3RwYmloS1Z3b05pcXk0WVB4bkxXanBuaUNCNktYVTBUbnFYdw?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2026-12-24 17:00",
+   "published_iso": "2026-12-24T08:00:00+00:00"
   },
   {
    "title": "移民と社会：日本は「住んでよし」の国になれるか 岐路に立つ外国人受け入れ",
@@ -398,14 +406,6 @@
    "source_domain": "asahi.com",
    "published": "2026-11-09 17:00",
    "published_iso": "2026-11-09T08:00:00+00:00"
-  },
-  {
-   "title": "育成就労の日本語教育、認定校は3校のみ 来春開始も教員確保進まず [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QZ0JOaGI5RVBaNllQYlVUTnY0RFlWVnFDdzJTbmV5YUktQjZrQnNmM1FzQmhxdXAwSUQ0LTBZZUJmSEhPU0Y2dGNTbjRNNzJGMzZVb3JZZ0lqdVZ2YlAwRmE1NVRuZ2s?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-11-01 16:00",
-   "published_iso": "2026-11-01T07:00:00+00:00"
   }
  ]
 }
