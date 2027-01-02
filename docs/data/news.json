@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T00:27:19+00:00",
+ "generated_at": "2027-01-02T07:29:00+00:00",
  "source_note": "Google ニュースの検索結果から、全国大手メディア・通信社・NHK等の信頼できる発信元の記事のみをホワイトリストで抽出（ポータル・個人サイトは除外）。見出し・リンク・配信時刻・媒体名は原文のまま、当アプリの論評は加えていません。リンクは各媒体の記事へ転送されます。",
  "queries": [
   "外国人 OR 入管 OR 出入国在留管理庁 OR 在留資格 OR 在留外国人",
@@ -7,6 +7,22 @@
   "多文化共生 OR 難民 OR 移民 OR 日本語教育 OR 外国人住民 OR 共生社会"
  ],
  "items": [
+  {
+   "title": "モーテルの隣室で響く罵声 移民が繕うアメリカ社会のほつれ",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RbW93eWJxQzJZZmZvTzdSbkVvLTRPLTZKTzZ6cktIOEplNl80VU5ZNW5fckltcFM2NG1zWlB1ZkdOWUstNHJGajlabGE5MDgwZ21EQzQ3NEhxTUt5eENEMWJQQ1dsdFk?oc=5",
+   "source": "朝日新聞",
+   "source_domain": "asahi.com",
+   "published": "2027-01-02 10:00",
+   "published_iso": "2027-01-02T01:00:00+00:00"
+  },
+  {
+   "title": "政治資金パーティー券、外国人・企業の購入を禁止…公開基準額２０万円超から５万円超に引き下げ",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IQmJvUGtqSkVUa3puUHlnZlkzcmlENWNxd1c0eFZzajJoTElMX1cwelUySUlzZV9Xd091N0JNQ1NhcmdaQVRabEtFOVgxVXVBTGlOZmR1UVVkTTh3ZTcxTzFPdjlEQQ?oc=5",
+   "source": "読売新聞",
+   "source_domain": "yomiuri.co.jp",
+   "published": "2027-01-02 09:47",
+   "published_iso": "2027-01-02T00:47:00+00:00"
+  },
   {
    "title": "【国籍を超えて（２）】祭りが原点 飯坂ＲＣ、外国人みこし 新白河国際教育学院（西郷）、新白河異文化祭り【新年特集・歩み寄って福島】",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBrd2Fhckw2RDBtMFFiODVzZGU2MlZWM3R5cTl6UmFhU21vMXRrbFprMm8wZEhnNktHYjhpVFkxQ1lxREVrZUlSc1V4NA?oc=5",
@@ -32,12 +48,12 @@
    "published_iso": "2027-01-01T00:40:20+00:00"
   },
   {
-   "title": "パーティー券公開「５万円超」 外国人の購入禁止…改正規正法施行",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IQmJvUGtqSkVUa3puUHlnZlkzcmlENWNxd1c0eFZzajJoTElMX1cwelUySUlzZV9Xd091N0JNQ1NhcmdaQVRabEtFOVgxVXVBTGlOZmR1UVVkTTh3ZTcxTzFPdjlEQQ?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2027-01-01 05:00",
-   "published_iso": "2026-12-31T20:00:00+00:00"
+   "title": "上板町の社員寮2室焼ける 外国人技能実習生が食事中に出火【徳島】（2026年12月31日掲載）｜JRT NEWS NNN",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEhFdlJfeWFlbi11bEdGczZzdXhJTmRrUXVTVE5fOHFHUUM1cHJUdm5fc0FpRlhTMFlyc19FV2FkTGxvZm1HbHhlX2ppNTl2NkN6ZVlpU2lFM3QySGlOREkyT2gwektvU2tiZ09obG9ZXzI1QXFWV0NpNkpTWFVLSzktMVRRazA?oc=5",
+   "source": "日テレNEWS NNN",
+   "source_domain": "ntv.co.jp",
+   "published": "2027-01-01 02:28",
+   "published_iso": "2026-12-31T17:28:00+00:00"
   },
   {
    "title": "【2026ながさき回顧】「行くべき52か所」選出で外国人観光客が増加 観光地長崎の1年《長崎》",
@@ -80,14 +96,6 @@
    "published_iso": "2026-12-30T20:00:00+00:00"
   },
   {
-   "title": "米大学スポーツ、外国人選手20%以下に制限 トランプ氏が法案署名へ",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93NDI5Yzh3ZXM4QksxekpnQ1VTLUozQ0dVZWpMY1FzTWFIQzI1R0dnVXBaTl9PY0hFRk9BeGJwamg2eWUwbFZWS2wzRlduaUQtZ3ZIMXU2Z1ZiWU9vcXRqZWNiYXdPN09mend0VA?oc=5",
-   "source": "日本経済新聞",
-   "source_domain": "nikkei.com",
-   "published": "2026-12-30 17:31",
-   "published_iso": "2026-12-30T08:31:01+00:00"
-  },
-  {
    "title": "国民・玉木氏「これはもう移民」特定技能2号に受け入れ上限規制を 統一地方選のテーマに",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPYl83ZG1KMjFSaWkwV0U1QkNNOXpQeUo0UWRPNVoteGJBRlNTRHFNSVR4bWRwdlh6OVIzcFF1OFplNWExblpWR1FIRHF5dWdFNjBFRzVnamVPYUZVNHhzbGZWbXpzQVlvaUxiaXBOZHIxQ2FwVGUycXllM1p5MVVYNHRaaWF2RlJWVmxNVQ?oc=5",
    "source": "産経ニュース",
@@ -102,30 +110,6 @@
    "source_domain": "sankei.com",
    "published": "2026-12-30 14:05",
    "published_iso": "2026-12-30T05:05:59+00:00"
-  },
-  {
-   "title": "ベトナム人労働者の送り出し先、台湾が日本抜き首位に 5年ぶり逆転",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1lOVdHSW01WF92ZVpHRDlRU2JGU25VMFpxV2NXU0hsY21JOTZ5SUFtZms3QTRKRGdZbXhKdDJfRnV6WU1QMEZ5dk9uMkUtYU5IOXdtMmRoUjZCRTBxM2xFd202ZmgxbE0?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-30 13:00",
-   "published_iso": "2026-12-30T04:00:00+00:00"
-  },
-  {
-   "title": "外国人女性の妊娠・出産、悲劇を生まないために 神戸でセミナー [兵庫県] [外国人]",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmZ3pkMW5yV0tSU0J2c0Z0aERKcGxDWmQ0ZGp4TVY5TDJmYTdUdVd0MjZjWV85dkJxSXU2WmxoN05QYjg1dGhQWnpTdXpKZ0o0NHlvYThHMWJVQWpCRE15REJxM2sxU3M?oc=5",
-   "source": "朝日新聞",
-   "source_domain": "asahi.com",
-   "published": "2026-12-30 10:45",
-   "published_iso": "2026-12-30T01:45:00+00:00"
-  },
-  {
-   "title": "東国原英夫氏、外国人政策「日本語教育や文化・ルールを守ることを徹底」「刑法犯認知件数のチェック必要」",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5wTlJnWE9MRjEtY1U1UzZTcHljb0ktVlhHS1JVdHpGOWI1WHJydUk2aXZYc0NqcXFXQW9qMUNTS1EwUVR6MFRVbDNiOHQ5UXBhNkNhNzdQUkhLaHVyNUNGYVMtZjRyN1pxQXJadHBkMndYZw?oc=5",
-   "source": "読売新聞",
-   "source_domain": "yomiuri.co.jp",
-   "published": "2026-12-30 10:26",
-   "published_iso": "2026-12-30T01:26:00+00:00"
   },
   {
    "title": "『国家の品格』日本は圧倒的に道徳心が高い 移民を減らさなきゃ、伝統を守るためにね 話の肖像画 数学者・作家 藤原正彦＜29",
@@ -200,36 +184,12 @@
    "published_iso": "2026-12-29T11:17:04+00:00"
   },
   {
-   "title": "佳子さまのこの1年 宮中晩餐会で悠仁さまを英語で紹介 姉として支えられ 共生社会へ積極的な活動",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE51RDQwT2E3eG1ISG1tQzVRZ0U2NmxJMndETWFNam1jck9pdHBfNkowTjR4U0czQS1aLUg3NVdiRUpQdmJwVjRUOHRXd1NfZw?oc=5",
-   "source": "FNNプライムオンライン",
-   "source_domain": "fnn.jp",
-   "published": "2026-12-29 19:07",
-   "published_iso": "2026-12-29T10:07:00+00:00"
-  },
-  {
    "title": "［社説］相模原殺傷事件 共生社会の重み忘れずに",
    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03ZWtzZF9nWll0Z090WFFyRlQzaXhudjFiVFRpaWhJTFVCcHpRb2czdkktSHdMNUJXVnl2LTdFUmlWU3Z4eThjZFNXaThqVUtZdmZLSC1YeXBFbUx6VHZCVzl0QTZkUW9YeVlsSw?oc=5",
    "source": "日本経済新聞",
    "source_domain": "nikkei.com",
    "published": "2026-12-29 19:00",
    "published_iso": "2026-12-29T10:00:00+00:00"
-  },
-  {
-   "title": "外国人監視員の設置検討 東国原次期宮崎知事",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9XVjg2WUN1dmpSYVhTTXFoQUtqbno1YmhraTkxb2JOU0g1cUxnTy1HQ2FvX1dyYUs5MW51d19tVFVJdVdiMG8zREhtOA?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-29 16:27",
-   "published_iso": "2026-12-29T07:27:00+00:00"
-  },
-  {
-   "title": "【速報】外国人の生活監視員設置検討と東国原氏",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9FTTJjRUFVYmUzYWZxbW52VU5tbURmckdGb01hRjBkRV9VRU5nVi1OblVsdEt2SzMxMDFhb3RNRVFuWWp3WGpjSm5HYw?oc=5",
-   "source": "47NEWS",
-   "source_domain": "47news.jp",
-   "published": "2026-12-29 15:13",
-   "published_iso": "2026-12-29T06:13:00+00:00"
   },
   {
    "title": "「自由への一歩」米南部マイアミの移民からは“喜び”の声も 「武力で応じる覚悟」キューバ大統領 米との“外交断絶”発表 緊迫続く",
@@ -272,6 +232,14 @@
    "published_iso": "2026-12-28T08:57:25+00:00"
   },
   {
+   "title": "在留資格、運用一部改定",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GUms4STh2dmctVlY4SUhRX2J5cGFvQ2kyOWdWRWZoSjhPTURoTHZzazZ3TDcwbk1VeHFHQUpFNW5lWW40b1pxc1pSQnVKSXlhTkxaakc4ejlRZF9BWEpWOHFTWWZUcXB5NjJXZVNVVkE?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-28 06:00",
+   "published_iso": "2026-12-27T21:00:00+00:00"
+  },
+  {
    "title": "トランプ大統領 ソマリアへの送金禁止を表明 移民の母国への送金が「テロリストに渡っている」と一方的に主張",
    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9TY3FOcE1KdHRlM3lFNm1KUml6UXdyX0VtRGpTRkxlc0ZzNG9GbUR3VVpodFZlY2Y5VWt1eGlMczc4dnJ6M2plWWpJRjhjbThGU1JMZWhEbw?oc=5",
    "source": "TBS NEWS DIG",
@@ -294,6 +262,22 @@
    "source_domain": "mainichi.jp",
    "published": "2026-12-28 02:02",
    "published_iso": "2026-12-27T17:02:21+00:00"
+  },
+  {
+   "title": "ともに・共生社会へ：インフォメーション フラワーロス減へサイト開設",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUTQzT0IxQl9XeEo1Z0lNRlRPVDU1Ykt2cHVyUU9xSFJtUndDOGQ5QUdueXBOcmFYaG1BeEpadnM1Wk10M21VZUZMTklWS2ZWc3NKR2FzYUtEaEk3cFQxbXlqaFJXcUc4?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-28 02:02",
+   "published_iso": "2026-12-27T17:02:18+00:00"
+  },
+  {
+   "title": "ともに・共生社会へ：MOTTAINAI 大学生から中学生へ 出前授業 環境問題、世代リレー 井藤元 東京理科大教授",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tXzFDU3ZPaUd2VW5wX0tZLVYwelU3SWNESDhHR0hBSXpCeDd1ZHBJbTBPVHJOYnhoM29wT1gtUkI3eXh5eWdkZTFXLV8yTHFXQWtORzZLWEpjNGx1WnJRWmZtNTFCVlhi?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-12-28 02:02",
+   "published_iso": "2026-12-27T17:02:18+00:00"
   },
   {
    "title": "「ドンロー主義」の現在地：ベネズエラ作戦1年 米移民の賛否交錯 南部フロリダ州「リトル・ベネズエラ」",
@@ -406,6 +390,22 @@
    "source_domain": "jiji.com",
    "published": "2026-12-15 17:00",
    "published_iso": "2026-12-15T08:00:00+00:00"
+  },
+  {
+   "title": "国内で働く外国人をめぐって「制度」が変わります…2027年4月から「技能実習制度」が「育成就労制度」に…国内の人手不足に対応、人材確保と育成が主な目的「前向きにとらえています…」",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rX1B2blRtLUJXVlczQjhFcnBRRXppS1MzY05wQlBWTi1LYVBKQXBqWDdmQjVUVkxGT0JiLWdpODhZclZLS1FyVlhMZ0J2NzBJTC1sNFp2UQ?oc=5",
+   "source": "TBS NEWS DIG",
+   "source_domain": "tbs.co.jp",
+   "published": "2026-12-10 17:00",
+   "published_iso": "2026-12-10T08:00:00+00:00"
+  },
+  {
+   "title": "消えた技能実習生、今も6600人不明 5年で3.6万人が失踪",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Yb2h0NExkNmJOVFdFYWVKZ0c3c2ZMVkx1dEdDS1FaTjR5YmlYMWs3QWtUODBNOWhDb3lSTkYwaWQxWE1qb2xnUktlTnI4MVNhWmlQVzczN1pQRXBQV0hKQ3k4MWxUVC1H?oc=5",
+   "source": "毎日新聞",
+   "source_domain": "mainichi.jp",
+   "published": "2026-11-25 17:00",
+   "published_iso": "2026-11-25T08:00:00+00:00"
   }
  ]
 }
